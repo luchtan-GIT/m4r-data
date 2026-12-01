@@ -1,0 +1,148 @@
+[{"stream_name":"stderr","time":8.096449451,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.096508605,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.096514917,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.096519245,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.721335004,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.721365831,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.72137072,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.721374523,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":46.705087087,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.705117367,"data":"\n"}
+,{"stream_name":"stderr","time":46.705123125,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":221.021114086,"data":"[ 10] CTRL_Silence_30s                     (control) done in 54.7s (total 55s)\n"}
+,{"stream_name":"stdout","time":272.729277639,"data":"[ 20] CTRL_WhiteNoise_30s                  (control) done in 51.7s (total 106s)\n"}
+,{"stream_name":"stdout","time":323.244494565,"data":"[ 30] CTRL_Click120BPM_30s                 (control) done in 50.5s (total 157s)\n"}
+,{"stream_name":"stdout","time":392.050585928,"data":"[ 40] 1010m4r10000                         (live_composition) done in 51.8s (total 226s)\n"}
+,{"stream_name":"stdout","time":448.771100747,"data":"[ 50] 1010m4r10001                         (live_composition) done in 56.3s (total 282s)\n"}
+,{"stream_name":"stdout","time":507.360656572,"data":"[ 60] 1010m4r1010                          (live_composition) done in 57.9s (total 341s)\n"}
+,{"stream_name":"stdout","time":561.281405153,"data":"[ 70] 1010m4r1011                          (live_composition) done in 53.3s (total 395s)\n"}
+,{"stream_name":"stdout","time":618.794690657,"data":"[ 80] 10analog07chimes25quartet            (live_composition) done in 56.7s (total 452s)\n"}
+,{"stream_name":"stdout","time":675.71161325,"data":"[ 90] 11vibrato06vibraphone25sonic         (live_composition) done in 54.6s (total 509s)\n"}
+,{"stream_name":"stdout","time":732.992281459,"data":"[100] 13neuf10vint5                        (live_composition) done in 56.7s (total 567s)\n"}
+,{"stream_name":"stdout","time":786.691106722,"data":"[110] 14agr77feit2525                      (live_composition) done in 53.0s (total 620s)\n"}
+,{"stream_name":"stdout","time":836.377378454,"data":"[120] 15until43heu25                       (live_composition) done in 49.1s (total 670s)\n"}
+,{"stream_name":"stdout","time":890.239631039,"data":"[130] acid-rain                            (live_composition) done in 53.4s (total 724s)\n"}
+,{"stream_name":"stdout","time":938.136790963,"data":"[140] beyond                               (live_composition) done in 47.2s (total 772s)\n"}
+,{"stream_name":"stdout","time":997.286004383,"data":"[150] bided-ties                           (live_composition) done in 58.7s (total 831s)\n"}
+,{"stream_name":"stdout","time":1043.633860151,"data":"[160] binded-time                          (live_composition) done in 46.1s (total 877s)\n"}
+,{"stream_name":"stdout","time":1093.860257181,"data":"[170] broken-loops                         (live_composition) done in 49.8s (total 928s)\n"}
+,{"stream_name":"stdout","time":1146.41027226,"data":"[180] capicua                              (live_composition) done in 51.3s (total 980s)\n"}
+,{"stream_name":"stdout","time":1199.754081222,"data":"[190] cathartic-callbacks                  (live_composition) done in 52.3s (total 1033s)\n"}
+,{"stream_name":"stdout","time":1258.842586225,"data":"[200] chasing-leaks-climax                 (live_composition) done in 58.8s (total 1093s)\n"}
+,{"stream_name":"stdout","time":1311.929052918,"data":"[210] chasing-leaks-crystallization        (live_composition) done in 52.9s (total 1146s)\n"}
+,{"stream_name":"stdout","time":1368.741564509,"data":"[220] chasing-leaks-first-split            (live_composition) done in 56.6s (total 1202s)\n"}
+,{"stream_name":"stdout","time":1422.154812127,"data":"[230] chasing-leaks-maximum-density        (live_composition) done in 53.1s (total 1256s)\n"}
+,{"stream_name":"stdout","time":1470.067549182,"data":"[240] chasing-leaks-migration              (live_composition) done in 47.5s (total 1304s)\n"}
+,{"stream_name":"stdout","time":1520.554230649,"data":"[250] chasing-leaks-the-leak               (live_composition) done in 50.2s (total 1354s)\n"}
+,{"stream_name":"stdout","time":1577.258652181,"data":"[260] chasing-leaks-the-return             (live_composition) done in 56.4s (total 1411s)\n"}
+,{"stream_name":"stdout","time":1630.182943025,"data":"[270] corrupted-variables                  (live_composition) done in 52.4s (total 1464s)\n"}
+,{"stream_name":"stdout","time":1683.848118514,"data":"[280] dead-weight                          (live_composition) done in 53.2s (total 1518s)\n"}
+,{"stream_name":"stdout","time":1732.233689055,"data":"[290] dripping-life-fluids                 (live_composition) done in 48.0s (total 1566s)\n"}
+,{"stream_name":"stdout","time":1783.233889072,"data":"[300] electric-rain                        (live_composition) done in 50.5s (total 1617s)\n"}
+,{"stream_name":"stdout","time":1838.91889881,"data":"[310] electron-clouds                      (live_composition) done in 55.1s (total 1673s)\n"}
+,{"stream_name":"stdout","time":1889.939756222,"data":"[320] electron-storm                       (live_composition) done in 50.4s (total 1724s)\n"}
+,{"stream_name":"stdout","time":1944.640623644,"data":"[330] empty-staircase                      (live_composition) done in 54.5s (total 1778s)\n"}
+,{"stream_name":"stdout","time":1995.82819428,"data":"[340] felt-arrays                          (live_composition) done in 50.7s (total 1830s)\n"}
+,{"stream_name":"stdout","time":2045.019779186,"data":"[350] festicide                            (live_composition) done in 48.4s (total 1879s)\n"}
+,{"stream_name":"stdout","time":2094.919747748,"data":"[360] foundationoff                        (live_composition) done in 49.7s (total 1929s)\n"}
+,{"stream_name":"stdout","time":2145.557893357,"data":"[370] gnossienne-01                        (live_composition) done in 49.9s (total 1979s)\n"}
+,{"stream_name":"stdout","time":2199.767864068,"data":"[380] gnossiennes-no-00                    (live_composition) done in 53.4s (total 2033s)\n"}
+,{"stream_name":"stdout","time":2253.063082044,"data":"[390] gnossiennes-no-010                   (live_composition) done in 52.5s (total 2087s)\n"}
+,{"stream_name":"stdout","time":2302.999220682,"data":"[400] gnossiennes-no-11                    (live_composition) done in 49.2s (total 2137s)\n"}
+,{"stream_name":"stdout","time":2358.146091533,"data":"[410] gravitational-tides                  (live_composition) done in 54.5s (total 2192s)\n"}
+,{"stream_name":"stdout","time":2412.748689792,"data":"[420] heart-tale-tell                      (live_composition) done in 51.4s (total 2246s)\n"}
+,{"stream_name":"stdout","time":2467.51606807,"data":"[430] invalid-pointer                      (live_composition) done in 54.1s (total 2301s)\n"}
+,{"stream_name":"stdout","time":2521.045620137,"data":"[440] lost-digits                          (live_composition) done in 53.0s (total 2355s)\n"}
+,{"stream_name":"stdout","time":2569.014637346,"data":"[450] lost-digits-02                       (live_composition) done in 47.8s (total 2403s)\n"}
+,{"stream_name":"stdout","time":2622.000862637,"data":"[460] lost-digits-03                       (live_composition) done in 52.7s (total 2456s)\n"}
+,{"stream_name":"stdout","time":2667.151059627,"data":"[470] lost-packet                          (live_composition) done in 44.4s (total 2501s)\n"}
+,{"stream_name":"stdout","time":2723.010364765,"data":"[480] mechanical-whales                    (live_composition) done in 55.3s (total 2557s)\n"}
+,{"stream_name":"stdout","time":2786.910694556,"data":"[490] metallic-computer-wasteland          (live_composition) done in 62.0s (total 2621s)\n"}
+,{"stream_name":"stdout","time":2846.082735722,"data":"[500] metallic-strings-first               (live_composition) done in 55.8s (total 2680s)\n"}
+,{"stream_name":"stdout","time":2900.098273555,"data":"[510] mother-of-pearl                      (live_composition) done in 53.4s (total 2734s)\n"}
+,{"stream_name":"stdout","time":2951.851439427,"data":"[520] nonstandard-input                    (live_composition) done in 51.2s (total 2786s)\n"}
+,{"stream_name":"stdout","time":3004.019503931,"data":"[530] octo                                 (live_composition) done in 51.3s (total 2838s)\n"}
+,{"stream_name":"stdout","time":3054.295126647,"data":"[540] out-of-bounds                        (live_composition) done in 49.7s (total 2888s)\n"}
+,{"stream_name":"stdout","time":3104.798390035,"data":"[550] pink-sky-at-morning                  (live_composition) done in 49.9s (total 2938s)\n"}
+,{"stream_name":"stdout","time":3160.98849164,"data":"[560] pink-sky-at-night                    (live_composition) done in 55.5s (total 2995s)\n"}
+,{"stream_name":"stdout","time":3217.948031828,"data":"[570] re-re-designing                      (live_composition) done in 55.6s (total 3052s)\n"}
+,{"stream_name":"stdout","time":3269.847933341,"data":"[580] robographia                          (live_composition) done in 51.7s (total 3104s)\n"}
+,{"stream_name":"stdout","time":3325.146413651,"data":"[590] rusty-batteries                      (live_composition) done in 54.8s (total 3159s)\n"}
+,{"stream_name":"stdout","time":3375.485341049,"data":"[600] rusty-electrics                      (live_composition) done in 49.4s (total 3209s)\n"}
+,{"stream_name":"stdout","time":3427.784855167,"data":"[610] second-stasis                        (live_composition) done in 51.7s (total 3261s)\n"}
+,{"stream_name":"stdout","time":3481.864671582,"data":"[620] shivering-timbers                    (live_composition) done in 53.6s (total 3316s)\n"}
+,{"stream_name":"stdout","time":3532.719044473,"data":"[630] shivering-timbers-v2                 (live_composition) done in 50.4s (total 3366s)\n"}
+,{"stream_name":"stdout","time":3588.228673653,"data":"[640] shivering-timbers-v3                 (live_composition) done in 54.9s (total 3422s)\n"}
+,{"stream_name":"stdout","time":3642.687912146,"data":"[650] staring-at-the-sky                   (live_composition) done in 53.8s (total 3476s)\n"}
+,{"stream_name":"stdout","time":3700.781717954,"data":"[660] static-stasis                        (live_composition) done in 57.4s (total 3534s)\n"}
+,{"stream_name":"stdout","time":3756.315830203,"data":"[670] stuttering-packets                   (live_composition) done in 54.5s (total 3590s)\n"}
+,{"stream_name":"stdout","time":3817.198270737,"data":"[680] submerged-and-shorted                (live_composition) done in 60.3s (total 3651s)\n"}
+,{"stream_name":"stdout","time":3870.364098641,"data":"[690] synthetic-storms-beating             (live_composition) done in 52.8s (total 3704s)\n"}
+,{"stream_name":"stdout","time":3924.331278703,"data":"[700] synthetic-storms-convergence         (live_composition) done in 53.6s (total 3758s)\n"}
+,{"stream_name":"stdout","time":3978.503059007,"data":"[710] synthetic-storms-deep-pulse          (live_composition) done in 54.1s (total 3812s)\n"}
+,{"stream_name":"stdout","time":4037.930745857,"data":"[720] synthetic-storms-static-field        (live_composition) done in 59.2s (total 3872s)\n"}
+,{"stream_name":"stdout","time":4090.742538052,"data":"[730] synthetic-storms-texture-burst       (live_composition) done in 52.6s (total 3924s)\n"}
+,{"stream_name":"stdout","time":4143.905667879,"data":"[740] tied-time                            (live_composition) done in 53.0s (total 3978s)\n"}
+,{"stream_name":"stdout","time":4190.868804827,"data":"[750] ties-that-bide                       (live_composition) done in 46.8s (total 4025s)\n"}
+,{"stream_name":"stdout","time":4239.687806345,"data":"[760] wed-jul-1                            (live_composition) done in 48.3s (total 4073s)\n"}
+,{"stream_name":"stdout","time":4244.664136068,"data":"# M4R-31 — Complete 73-Track Blind Phenomenological Census (760 Deep Qualitative Interviews, N=10/track)\n"}
+,{"stream_name":"stdout","time":4244.664167898,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664173738,"data":"## Top 20 Most Interpretively Evocative Works (Highest Listener Divergence Across 10 Blind Seeds)\n"}
+,{"stream_name":"stdout","time":4244.664178479,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664182977,"data":"| Rank | Track / Control | Kind | Logit Entropy (bits) | Interpretive Divergence | Avg Tokens | CJK (%) |\n"}
+,{"stream_name":"stdout","time":4244.664187604,"data":"|---:|---|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4244.6641924,"data":"| 1 | `gnossiennes-no-010` | live_composition | 1.692 | 0.4513 | 64 | 30% |\n"}
+,{"stream_name":"stdout","time":4244.664198048,"data":"| 2 | `broken-loops` | live_composition | 2.002 | 0.4476 | 60 | 60% |\n"}
+,{"stream_name":"stdout","time":4244.664202513,"data":"| 3 | `gnossiennes-no-11` | live_composition | 2.014 | 0.4453 | 60 | 50% |\n"}
+,{"stream_name":"stdout","time":4244.664207254,"data":"| 4 | `dead-weight` | live_composition | 1.708 | 0.4453 | 66 | 40% |\n"}
+,{"stream_name":"stdout","time":4244.664212058,"data":"| 5 | `synthetic-storms-convergence` | live_composition | 1.521 | 0.4406 | 75 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664216692,"data":"| 6 | `11vibrato06vibraphone25sonic` | live_composition | 1.978 | 0.4315 | 67 | 40% |\n"}
+,{"stream_name":"stdout","time":4244.664221857,"data":"| 7 | `octo` | live_composition | 2.333 | 0.4269 | 62 | 40% |\n"}
+,{"stream_name":"stdout","time":4244.664226864,"data":"| 8 | `1010m4r10000` | live_composition | 1.901 | 0.4262 | 63 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.66423172,"data":"| 9 | `shivering-timbers` | live_composition | 1.808 | 0.4241 | 66 | 30% |\n"}
+,{"stream_name":"stdout","time":4244.664251179,"data":"| 10 | `bided-ties` | live_composition | 1.726 | 0.4184 | 77 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664258312,"data":"| 11 | `wed-jul-1` | live_composition | 1.961 | 0.4057 | 58 | 40% |\n"}
+,{"stream_name":"stdout","time":4244.664263454,"data":"| 12 | `mechanical-whales` | live_composition | 1.856 | 0.4008 | 68 | 30% |\n"}
+,{"stream_name":"stdout","time":4244.664269175,"data":"| 13 | `heart-tale-tell` | live_composition | 1.759 | 0.3999 | 62 | 10% |\n"}
+,{"stream_name":"stdout","time":4244.664296382,"data":"| 14 | `CTRL_Silence_30s` | control | 1.834 | 0.3993 | 62 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664300771,"data":"| 15 | `capicua` | live_composition | 1.834 | 0.3993 | 62 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664304696,"data":"| 16 | `1010m4r10001` | live_composition | 1.576 | 0.3933 | 70 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.66430889,"data":"| 17 | `chasing-leaks-the-return` | live_composition | 1.559 | 0.3906 | 73 | 30% |\n"}
+,{"stream_name":"stdout","time":4244.664312586,"data":"| 18 | `chasing-leaks-crystallization` | live_composition | 1.596 | 0.3902 | 74 | 10% |\n"}
+,{"stream_name":"stdout","time":4244.664316501,"data":"| 19 | `metallic-strings-first` | live_composition | 1.898 | 0.3881 | 69 | 30% |\n"}
+,{"stream_name":"stdout","time":4244.664321039,"data":"| 20 | `felt-arrays` | live_composition | 1.533 | 0.3819 | 62 | 10% |\n"}
+,{"stream_name":"stdout","time":4244.664325026,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664328726,"data":"## Blind Controls Comparison\n"}
+,{"stream_name":"stdout","time":4244.664333006,"data":"| Control | Logit Entropy | Interpretive Divergence | Avg Tokens | CJK (%) |\n"}
+,{"stream_name":"stdout","time":4244.664336694,"data":"|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4244.664340337,"data":"| `CTRL_Silence_30s` | 1.834 | 0.3993 | 62 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664347336,"data":"| `CTRL_WhiteNoise_30s` | 1.740 | 0.3447 | 64 | 20% |\n"}
+,{"stream_name":"stdout","time":4244.664351077,"data":"| `CTRL_Click120BPM_30s` | 1.835 | 0.3099 | 61 | 10% |\n"}
+,{"stream_name":"stdout","time":4244.664354653,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664358372,"data":"## Sample Blind Listener Voices (Top 10 Works + Controls, Seed 3101)\n"}
+,{"stream_name":"stdout","time":4244.664362446,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664365866,"data":"### `gnossiennes-no-010` (H=1.591 bits)\n"}
+,{"stream_name":"stdout","time":4244.664369403,"data":"1. Signal interrupted concentration by changing pitch suddenly.\n"}
+,{"stream_name":"stdout","time":4244.664372956,"data":"2. The repetitive nature of the sound was dull and lifeless.\n"}
+,{"stream_name":"stdout","time":4244.664376326,"data":"3. It induced a state of analytical pondering rather than relaxation.\n"}
+,{"stream_name":"stdout","time":4244.664380008,"data":"4. A raw critique might be: Lack of variation and creativity in the sound design.\n"}
+,{"stream_name":"stdout","time":4244.664384236,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664387765,"data":"### `broken-loops` (H=1.877 bits)\n"}
+,{"stream_name":"stdout","time":4244.664391377,"data":"1. Signal interrupted concentration by repeating itself.\n"}
+,{"stream_name":"stdout","time":4244.664394884,"data":"2. Sounded overly structured and lacked spontaneity.\n"}
+,{"stream_name":"stdout","time":4244.664398322,"data":"3. Made me think in terms of algorithmic precision vs creative freedom.\n"}
+,{"stream_name":"stdout","time":4244.66440191,"data":"4. To the creators: Simplicity can be beautiful, but don't sacrifice complexity for it.\n"}
+,{"stream_name":"stdout","time":4244.664405738,"data":"\n"}
+,{"stream_name":"stdout","time":4244.664409834,"data":"### `gnossiennes-no-11` (H=2.725 bits)\n"}
+,{"stream_name":"stdout","time":4244.664413734,"data":"1. Signal interrupted flow; seemed intrusive.\n"}
+,{"stream_name":"stdout","time":4244.664417747,"data":"2. Repetitive phrasing felt lifeless; varied sounds evaded monotony.\n"}
+,{"stream_name":"stdout","time":4244.664421381,"data":"3. Brain: Felt like an endless d\n"}
+,{"stream_name":"stderr","time":4250.710856333,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4250.710935304,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4250.908627609,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4250.908654597,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4251.793915469,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4251.915255629,"data":"[NbConvertApp] Writing 314298 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4254.601261986,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4255.227092724,"data":"[NbConvertApp] Writing 563934 bytes to __results__.html\n"}
+]
