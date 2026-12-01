@@ -1,0 +1,15 @@
+{
+  "id": "michaelluchtan/m4r-31-73track-qualitative-listening-census",
+  "title": "M4R 31 73track Qualitative Listening Census",
+  "code_file": "m4r-31-73track-qualitative-listening-census.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
