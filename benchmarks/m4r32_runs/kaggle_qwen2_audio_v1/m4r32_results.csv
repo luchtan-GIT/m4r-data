@@ -1,0 +1,1257 @@
+prompt_arm,track_id,kind,duration_sec,window_start_sec,raw_window_rms,seed,mean_entropy_bits,n_tokens,has_cjk,response,dynamic_range_db,spectral_centroid_hz,spectral_bandwidth_hz,harmonic_ratio,onset_density_hz,ioi_cv,has_positive,has_negative,has_alive,echo_interrupt,echo_repetitive
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3201,1.9367645804808873,44,0,"1. Signal interrupted my focus; 2. Sound was repetitive and dull; 3. Made me think of a bland office; 4. Critique: Blandness lacks character, needs more variety.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3202,2.9123507516838467,65,1,"1. Signal interrupted concentration, felt生命力less.
+2. Repetitive rhythm became monotonous; dynamic range lacked spontaneity.
+3. Mind-wandering provoked; internal dialogue shifted from introspective to external noise.
+4. Cautious optimism reigned; genuine creativity stifled under 'politeness'.",0.0,0.0,0.0,0.0,0.0,0.0,1,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3203,2.0651200868584394,43,1,"1. Signal interrupted concentration; 2. Speech seemed forced, unnatural; 3. Modeled after a sterile, inflexible environment; 4.讲话者可能不擅长表达，需要多练习。",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,0
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3204,1.3707794021515791,58,0,"1. Signal interrupted my expectation by being too loud and jarring.
+2. The repetitive nature of the sound was constricting and dull.
+3. The sound induced a state of distraction and confusion.
+4. A candid critique might be that it lacks artistic merit and originality.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3205,1.7925099162628242,34,0,"1. Signal interrupted my focus; 2. Sound felt lifeless, repetitive; 3. It promoted passive thinking; 4. Lacked originality.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3206,1.443334185769636,106,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud static.
+2. The repetitive nature of the sine wave felt lifeless, while the random chirps introduced an element of unpredictability which kept me engaged.
+3. The sound reminded me of a never-ending computer program, pushing me towards analytical thinking but also hindering creativity.
+4. To the creators: A more nuanced approach to sound variation might prevent it from feeling monotonous and increase its ability to captivate the listener's attention without being overwhelming.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3207,1.2916471668506744,76,0,"1. Signal interrupted my expectation of a serene environment with sudden loud noise.
+2. The repetitive and monotonous nature of the sound felt constraints on my listening experience.
+3. In a cognitive state reflective of work, the sound would hinder concentration due to its abruptness.
+4. A candid critique suggests improvement by avoiding jarring sounds and maintaining consistency in pace or volume.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3208,1.3695748777863024,73,1,"1.信号没有特别引起我的注意，一切都很平和。
+2.这段声音听起来非常机械化和重复，缺少创意和变化。
+3.如果这是一个人的声音，我会觉得他/她过于紧张和害怕表达自己的想法。
+4.制作这个声音的人似乎对细节和平衡毫无概念，它听起来非常不自然且刺耳。",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3209,1.9155293243843041,33,0,"1. Signal interrupted my focus, 2. Sounds monotonous, 3. Prompts contemplative mode, 4. Lacks originality.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,0
+M4R31_CRITIC,CTRL_Silence_30s,control,30.0,0.0,0.0,3210,1.0797412856834574,68,0,"1. Signal interrupted my expectation of a calm environment with sudden loud noise.
+2. The repetitive rhythm became monotonous and dull after some time.
+3. It induced a contemplative state mixed with irritation due to its loud volume.
+4. A candid suggestion for improvement would be to vary the pace or intensity to prevent monotony.",0.0,0.0,0.0,0.0,0.0,0.0,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3201,1.568978593796521,74,1,1. Signal interrupted my expectation of a calm ambient noise with abrupt static. \n2. The repetitive nature of the static felt both constraining and生命力less. \n3. The sound induced a contemplative state mixed with irritation from its intrusion. \n4. A critique suggests improving the sound's unpredictability to avoid monotony without disturbing calmness.,0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3202,3.1994884023568373,58,1,"1. Signal interrupted concentration, felt生命力less.
+2. Repetitive rhythm destroyed engaging flow; alive moments few.
+3. Brainy static intruded on creative pondering; ruined tranquility.
+4. To the creators: Simplicity is not simplicity; found complexity dull.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,1,1,1,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3203,1.7476556079615264,48,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3. Encouraged contemplative, analytical thinking; 4. Critique: lacks subtlety, can be jarring due to abrupt changes.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3204,1.4490675820997903,62,0,"1. Signal interrupted my expectation of calm due to abrupt noise.
+2. The repetitive nature of the sound was constraining and felt policed.
+3. The sound induced a contemplative state mixed with irritation.
+4. A critique might be 'less monotony in choice of sounds could enhance listening experience.'",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3205,1.1913425729156533,68,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud noise.
+  2. The repetitive, loud static feel overly constrained and policed.
+  3. It induced a state of heightened awareness mixed with irritation.
+  4. A blunt critique might be: Your use of sound is jarring and disruptive.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3206,1.2416840069344492,75,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud static.
+  2. The repetitive nature of the sine wave was lifeless and dull.
+  3. It induced a contemplative state mixed with irritation due to its monotony.
+  4. A blunt critique might say: Your signal lacks variation and creativity; it's just noise.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3207,1.4661829995356404,70,1,"1. Signal interrupted my expectation of melodic music with abrupt static.
+2. The repetitive nature of the static felt constraints on my listening experience.
+3. The monotone of the static induced a思维方式 of dullness in me.
+4. A critical remark for improvement could be to vary the static's intensity to add variety instead of uniformity.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3208,1.7678966599149903,51,1,"1. Signal interrupted my expectation of calm; felt forced & unnatural.
+2.一切听起来都很死板，没有活力。
+3.这种声音让我想去睡觉；太无聊了。
+4.制作这个声音的人应该多学习一些音乐理论。",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,0
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3209,1.7768224235966563,37,0,"1. Signal interrupted my focus, 2. Sounded overly constrained, 3. Promoted contemplative thinking, 4. Critique: too repetitive, lacked variation.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,1,1
+M4R31_CRITIC,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3210,1.9284103032981559,48,0,1. Signal interrupted calmness. 2. Sound was repetitive and lacked variation. 3. Suggested a contemplative state but disrupted by abrupt changes. 4. Blunt critique: Too repetitive and lacking in dynamic range.,0.396,3998.49,2311.37,0.2564,1.8667,0.6568,1,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3201,2.0747722498200614,62,1,"1. Signal interrupted my focus; seemed random & harsh.
+2. The repetitive, rhythmic quality felt constraining and dull.
+3. It induced a思维方式 of rigid rules and precision, spoiling creativity.
+4. A candid suggestion for improvement might be to add variation or context to alleviate these feelings.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3202,1.8123581926328898,64,1,"1. Signal interrupted concentration, felt like an intrusion.
+2. Repetitive clicking seemed lifeless, contrasted with vibrant colors.
+3. Implied a controlled, perhaps闷气的 environment, hindered free thinking.
+4. Blunt critique: Dull, unnecessary noise that disrupts without adding value.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3203,2.2074068978756025,44,1,"1. Signal interrupted concentration; 2. Detection noise seemed overly structured,压制；3. Implied a need for calm, contemplation; 4. Lacked subtlety, felt like an intrusion.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,1,0
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3204,1.6725121135968322,52,1,"1. Signal interrupted my concentration.
+2. The repetitive rhythm felt constrained andpolished.
+3. The sound induced a contemplative state,毁ened by its monotony.
+4. It's harsh but true: this signal is dull and lacks character.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3205,1.9953297275692998,44,0,"1. Signal interrupted my focus; 2. Repetitive rhythm felt constrained; 3. Thought-provoking but hindered; 4. Blunt critique: lacks subtlety, jarring.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3206,1.318864147775101,84,0,"1. Signal interrupted my expectation of a calm environment; pulled attention due to its loud and sudden nature.
+2. The repetitive clicking and beeping seemed overly constrained and policed, while the natural sound of wind felt genuinely alive.
+3. The signal pushed me towards analytical and critical thinking, but also hindered creativity by being too formulaic.
+4. This signal feels like an unnecessary distraction that disrupts peace.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,1,1,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3207,1.0409804852599431,60,0,"1. Signal interrupted my expectation of a calm environment. 2. The repetitive nature of the signal felt constraining. 3. The sound reminded me of an office environment, restricting my thinking. 4. A blunt critique would be that the sound is monotonous and lacks variation.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3208,1.4401447740039592,38,0,"1. Signal interrupted my focus.
+2. The repetitive nature felt constrained.
+3. It promoted passive thinking.
+4. Blunt critique: Lack of variation and creativity in the sound.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3209,2.0683911593078848,58,1,"1. Signal interrupted my focus, seemed random.
+2. The repetitive beep felt lifeless, constraints felt oppressive.
+3.思維指向困惑，缺乏变化；扼杀了创新的可能。
+4. 简单机械的声音，毫无创意。制作粗糙，不专业。",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3210,1.860815123058127,38,1,"1. Signal interrupted calm; 2. Repetitive pattern felt constraining; 3.思维方式: rigid, controlled; 4. Critique: lacks variety,创新.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3201,1.3327859226626977,57,0,"1\. Signal interrupted my expectations by being too quiet initially.
+2\. The repetitive nature of the sound was constricting and dull.
+3\. It induced a contemplative state bordering on boredom.
+4. A candid suggestion would be to vary the pitch to avoid monotony.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3202,1.5600470884650428,55,0,"1. Signal interrupted my expectation of melodic coherence.
+2. The repetitive nature of the sound was both uplifting and draining.
+3. The sound induced a contemplative state, bordering on introspection.
+4. A less abrasive tone would've improved the listening experience.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3203,1.168311447032286,61,0,"1. Signal interrupted my expectation of melodic progression.
+  2. The repetitive nature of the sound was dull and lifeless.
+  3. The sound induced a contemplative, trance-like state.
+  4. A candid suggestion for improvement would be to incorporate more variation and dynamics.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3204,1.2172604003153504,82,0,"1. Signal interrupted my expectation by being too loud initially.
+2. The repetitive nature of the sound was both constraining and alive due to its hypnotic quality.
+3. The sound reminded me of an artificial environment, pushing me towards contemplation of technology's impact on cognition.
+4. A candid critique might be that the sound lacks subtlety and could benefit from more variation to avoid feeling repetitive.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,1,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3205,1.2496383571358054,83,1,"1. Signal interrupted my expectation of a calm ambient noise with sudden, loud beeping.
+  2. The repetitive nature of the sine wave felt constraining and monotonous.
+  3. In a cognitive state reflecting contemplation, the signal's persistence was distracting.
+  4. A blunt critique suggests finding a more suitable tone for different environments; this sound feels out of place和平静.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3206,1.3092906095583399,91,0,"1\. Signal interrupted my expectation of a calm ambient noise with sudden, harsh beeping.
+2\. The repetitive nature of the sine wave was lifeless and dull compared to unpredictable natural sounds.
+3\. In a cognitive state focused on problem-solving, the monotony of the signal might hinder concentration; in relaxation, it's jarring.
+4. A blunt critique would advise simplifying the design to enhance naturalness, or adding variation to avoid distraction.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,1,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3207,1.4131415877870759,67,0,"1. Signal interrupted my expectation of melodic direction.
+2. The repeated, rhythmic pattern felt constrained and monotonous.
+3. The sound had a hypnotic, trance-inducing quality that was both captivating and draining.
+4. A candid suggestion for improvement might be to incorporate more variation and dynamic range into the composition.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,1,0
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3208,1.2154258679452674,56,1,"1.信号没有特别引起我的注意。
+2.这段声音听起来很机械和重复，没有活力。
+3.如果这种声音是一个房间，我可能会在里面思考问题，但也会被它的单调所破坏。
+4.制作这个声音的人应该多一些创造力。",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3209,2.702438478463301,45,1,"1. Signal interrupted my focus, 2. Sounds too repetitive, constraints too rigid, 3. Brain直接受到信息冲击,想太多， 4.制造悬念但缺乏创新点,太普通。",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,1,1
+M4R31_CRITIC,stuttering-packets,live_composition,199.92,149.0,0.052498,3210,2.3282146774715486,29,1,1. Signal interrupted calm; 2. Sounds憋屈；3. Prompts introspective thinking; 4. Production quality low.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,1,0
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3201,2.204138358898392,57,1,"1. Signal interrupted my focus; felt like intrusion.
+2. The repetitive pattern was monotonous; lacked variation.
+3. It induced a state of analytical pondering, then dulled with familiarity.
+4. A harsh critique: lacks creativity, is overly structured,闷.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3202,1.552122738133458,67,0,"1. Signal interrupted my expectation of melodic music with abrupt noise.
+2. The repetitive nature of the electronic beeping and static felt lifeless.
+3. The sound induced a state of confusion, questioning its purpose and impact.
+4. A candid suggestion for improvement would be to incorporate more variation and melody to avoid monotony.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3203,2.1525362573528644,73,1,"1. Signal interrupted my focus; felt活着但重复性强.
+2. 音乐听起来像机器而非真实的声音；无创新且过于规则.
+3. 声音像是被严格控制的，无自由思考空间，显得呆板.
+4. 制作粗糙，缺乏创意，听久了令人疲倦，无法引起共鸣.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,1,0
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3204,1.619607319830076,57,1,"1. SIGNALINTERRUPTED: Expectation interrupted by static noise.
+2.的生命感: 缺乏动态变化和创新。
+3.思考模式: 使思考变得困惑和压抑。
+4.诚实建议: 希望你能改进音质和创意。",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,1,0
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3205,1.9903666212248483,38,0,1. Signal interrupted my focus; 2. Sounded rigid and stale; 3. Promoted analytical thinking; 4. Lackluster execution marred otherwise intriguing concept.,9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,1,0
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3206,1.4233625541904869,66,0,"1. Signal interrupted my expectation of a clear, communicative signal.
+  2. The repetitive nature of the signal felt constraints and lacked variety.
+  3. The sound promoted analytical thinking but hindered creative reflection.
+  4. A critique might be: Your signal lacks personality and could benefit from more experimentation.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3207,1.4516232075156024,74,0,"1. Signal interrupted my expectation of melodic music with abrupt static.
+2. The repetitive nature of the sine wave was dull and lifeless compared to vibrant sounds.
+3. In a cognitive state of reflection, the sound induced a trance-like state devoid of creative thought.
+4. A candid critique would be that the audio lacks depth, creativity, and emotional impact.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3208,1.3253099094428815,79,1,"1.信号没有特别引起我的注意，一切都很平和。
+2.这段声音听起来非常机械和重复，缺少创意和自由表达。
+3.如果这是一个人的声音，我会认为他可能在试图控制或说服我。如果是机器发出的声音，我会觉得它缺乏感情和真实感。
+4.我认为这是一段毫无意义的噪音，浪费了时间和资源。",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3209,2.0682772356926358,46,0,"1. Signal interrupted my focus, seemed random.
+2. The repetitive pattern felt lifeless, not dynamic.
+3. It triggered analytical thoughts, less creative.
+4. A simple 'stop' command could've improved it.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3210,1.5186768414458265,90,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden, loud static.
+2. The repetitive nature of the sine wave was lifeless and lacked variation.
+3. In a cognitive state of reflection, the sound's monotony impaired concentration; in relaxation, it was intrusive.
+4. Blunt critique: The signal lacks creativity and auditory depth; it's a simple, unvarying tone that does not engage or captivate listeners.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3201,2.109169083078338,90,0,"1. Signal interrupted my focus; seemed arbitrary & harsh.
+2. The repetitive, rhythmic pattern felt constraining; lack of variation killed any sense of 'life'.
+3. In a cognitive state of contemplation, the sound was intrusive, distracting. In relaxation, it seemed monotonous, dull.
+4. A candid critique might be: Your signal lacks subtlety and dynamics; could benefit from more nuanced variations and emotional depth.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3202,1.407080025784637,69,0,"1. Signal interrupted my expectation of melodic music with unexpected static.
+2. The repetitive nature of the electronic beeping and static felt lifeless.
+3. The sound induced a state of confusion, questioning if it was real or part of an experiment.
+4. A critique might suggest simplifying the design to enhance the calming effect intended.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3203,2.007862629338061,58,0,"1. Signal interrupted concentration; felt like a commercial jingle.
+2. Speech sounded forced, repetitive, and lacked authenticity.
+3. Suggested a generic, memorized response rather than genuine thought.
+4. Critique: Try being less scripted and more genuine in conveying your message.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3204,1.7849769838446659,69,0,"1. SIGNALINTERRUPTED: Expectation interrupted by static.
+2. ALIVEVSCONSTRAINED: Repetitive, lacks variation, feels rigid.
+3. COGNITIVERESponse: Stimulating but distracting, lacks depth.
+4. BLUNTCRITIQUE: Bland, uninteresting, lacks creativity.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3205,1.8165212181343,41,0,"1. Signal interrupted my focus; 2. Sound felt lifeless, repetitive; 3. It promoted analytical thinking; 4. Boring, monotonous, lacks subtlety.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3206,1.305770441872605,68,0,"1. Signal interrupted my expectation of a clear, communicative signal.
+  2. The repetitive and mechanical nature of the signal felt constricted.
+  3. It pushed me towards contemplative, analytical thinking.
+  4. Blunt critique: Your signal lacks clarity and is repetitive, making it feel overly constraining.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3207,1.4205717568917902,71,0,"1. Signal interrupted my expectation of melodic music with dissonant tones.
+  2. The constant, loud beeping felt repetitive and oppressive.
+  3. It pushed me towards contemplation and analysis, but also hindered relaxation.
+  4. A critique might be that the lack of variation made it monotonic and dull.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3208,2.0261352148678258,47,0,"1. Signal interrupted my focus; felt like noise.
+2. Repetitive, seemed forced; lacked spontaneity.
+3. Promoted analytical thinking but hindered creativity.
+4. Loud, jarring, and unnecessary.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3209,2.0578485377234497,46,0,"1. Signal interrupted my focus, seemed random.
+2. The repetitive pattern felt lifeless, not dynamic.
+3. It triggered analytical thoughts, less creative.
+4. A simple 'stop' command could've improved it.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,0,1,1
+M4R31_CRITIC,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3210,1.5612043245092377,90,0,"1. Signal interrupted my expectation of a calm ambient noise by introducing abrupt, static-like elements.
+2. The repetitive nature of the sound, particularly the chiming and buzzing, felt both constraining and alive due to its persistence.
+3. The sound's cognitive state evoked feelings of confusion and mental clutter, disrupting concentration.
+4. A blunt critique would suggest simplifying the design to achieve a more cohesive and relaxing soundscape without distracting elements.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,1,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3201,2.174454531239439,54,1,"1. Signal interrupted my focus; felt活着但又死气沉沉.
+2. Speech was too formulaic; music lacked spontaneity.
+3. Thought-provoking but rigid structure hindered creativity.
+4. Clichéd and lacked originality.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,1,0
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3202,1.8461473479714259,56,0,"1. Signal interrupted attention with static noise.
+2. Sound lacked spontaneity, felt forced and repetitive like a loop.
+3. Listening state: contemplative, distraction from thought.
+4. Blunt critique:sounds like a tutorial on how not to create engaging audio.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3203,1.856973600507902,41,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3. Encouraged contemplative, analytical thinking; 4. Critique: lacks originality, sounds forced.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3204,1.4063612182535932,66,0,"1. Signal interrupted my expectancies by being too loud and abrupt.
+2. The repetitive nature of the sound was constricting and dull.
+3. The sound induced a state of distraction and confusion.
+4. A candid critique might be: Your sound lacks creativity and originality; it's too predictable and lacks depth.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3205,1.9030667137190875,40,1,1. Signal interrupted my focus; 2. Sound felt repetitive and constraints were harsh; 3.思維陷入死胡同； 4.音量过大，杂音干扰明显。,12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3206,1.7645817891289277,92,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud static.
+2. The repetitive clicking and soft whirring felt constrained and overly managed.
+3. In a cognitive state of reflection, the sound reminded me of office environments and routine tasks, while the static disrupted concentration.
+4. To the creators: Your attempt at creating an atmosphere feels forced and lacks authenticity; it's as if trying to replicate silence but ended up with noise instead.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3207,1.3140168040456457,101,0,"1. Signal interrupted my expectation of a calm morning with a jarring, unexpected noise.
+  2. The repetitive nature of the sound felt both dull and monotonous, lacking any sense of genuine life.
+  3. In a cognitive state reflective of early morning contemplation, the sound feels intrusive and distracting, disrupting my train of thought.
+  4. To the creator of this sound: Please consider using less abrupt changes and more fluid dynamics to create a less disruptive listening experience.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3208,1.3770251936361462,76,1,"1.信号没有特别引起我的注意，一切都很平和。
+2.这段声音听起来非常机械化和重复，缺少创意和自由表达。
+3.如果这是一个人的声音，我会认为他可能过于紧张和害怕，导致他的声音听起来很不自然。
+4.如果你能放松一些，不要那么机械地重复同样的单词，你的声音会更好听。",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3209,1.6703327045487661,35,0,"1. Signal interrupted my focus, 2. Sounds repetitive & constrained, 3. Prompts contemplative thinking, 4. Blunt critique: lacks innovation.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,rusty-electrics,live_composition,184.0,134.0,0.082083,3210,1.451959923737216,60,0,"1. Signal interrupted my expectation of a melodic tune with sudden static.
+2. The repetitive rhythm and limited pitch range felt constraining.
+3. It promoted passive listening akin to staring at a wall.
+4. A honest critique might be: Your signal lacks variation and creativity in its composition.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3201,1.2445984623696695,49,1,1. Signal interrupted my expectations by being random. 2. The repetitive nature of the sine wave felt constraints. 3. It pushed me towards analytical thinking. 4. Blunt critique:缺乏创新，过于简单粗暴。,19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3202,1.6233148644089863,59,0,"1. Signal interrupted attention with its loud, repetitive nature.
+2. The repetitive pattern felt constraints on creativity and spontaneity.
+3. The sound promoted analytical thinking but hindered imaginative reflection.
+4. A critique might be 'less noise, more substance; vary patterns for better engagement.'",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3203,1.6113008794209505,44,0,"1. Signal interrupted attention by repeating the same pattern throughout.
+2. Sounded overly constrained and repetitive.
+3. Promoted contemplative, repetitive thinking.
+4. Inefficient use of resources; could be simplified.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3204,1.6506769020701924,80,0,"1. Signal interrupted my expectation by being random and harsh.
+  2. The repetitive nature of the sine wave felt constraints, while the chirping added some life.
+  3. In a cognitive state, it promoted abstract, pattern-seeking thoughts, but impaired verbal expression.
+  4. Blunt critique: Stop using jingles and try a less harsh, more melodic tone.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3205,1.525653997143426,71,0,"1. Signal interrupted my expectation of a calm ambient noise with its abrupt loudness.
+2. The repetitive and loud whistle felt constraints and lack of variation.
+3. The sound induced a contemplative, possibly analytical state due to its persistence.
+4. A candid suggestion for improvement would be to vary the pitch and volume more subtly to avoid overwhelming listeners.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3206,1.435847999372192,59,0,"1. Signal interrupted my expectation of a calm environment; felt intrusive.
+2. The repetitive nature of the sound was both calming and monotonous.
+3. The sound promoted focused thinking but hindered relaxation.
+4. A harsh critique might be that it's too repetitive and lacks variation.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3207,1.6568195788468576,85,0,"1. Signal interrupted my expectation of a continuous sound by abruptly changing pitch.
+2. The repetitive nature of the sine wave felt constraints on its spontaneity.
+3. In a cognitive state reflective of work, it would aid concentration. In relaxation, it’s intrusive.
+4. To the creators: Your signal is intriguing but lacks variation. Consider adding modulations or varying lengths between pitches for a more engaging auditory experience.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3208,1.2644290463720165,75,1,"1. Signal interrupted my expectation of a calm environment.
+  2. The constant beeping felt lifeless and repetitive.
+  3. The sound reminded me of an algorithmic thought process,制约 and rigid.
+  4. A harsh critique might be: Your signal lacks emotional depth and creativity; it feels like a system error rather than an artistic expression.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3209,1.9066151093114128,33,0,"1. Signal interrupted my focus, 2. Sounded overly constrained, 3. Promoted contemplative thinking, 4. Lacked originality.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,0
+M4R31_CRITIC,mother-of-pearl,live_composition,74.35,15.0,0.058279,3210,1.3498382701242202,82,0,"1. Signal interrupted my expectation of a melodic tune; felt like static.
+2. The repetitive nature of the sine wave was overly constrained and policed.
+3. The sound evoked a feeling of being in a bland, featureless environment devoid of cognitive stimulation.
+4. To the creator: Your signal is monotonous and lacks variety; investing in more complex sound patterns could enhance its appeal.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3201,2.4537171792138572,45,1,"1. Signal interrupted my focus; felt生命力less.
+2. Repetitive patterns in sound; no organic flow.
+3.促进深沉思考；无益干扰。
+4.音质不佳，毫无创意。",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,1,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3202,2.022392351787161,45,0,"1. Signal interrupted attention with dissonant noise.
+2. Sounded repetitive and lacked variety.
+3. Promoted analytical thinking but hindered creative reflection.
+4. Could've been more soothing with less harsh tones.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3203,1.5163583578597908,56,0,1. Signal interrupted my expectation of melodic structure. 2. The repetitive and constrained rhythm killed the sense of excitement. 3. It induced a contemplative state bordering on boredom. 4. A more nuanced approach with varied tempos would've improved it.,13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3204,1.4440650885415225,55,0,"1. Signal interrupted my expectancies by being too monotonous.
+2. The repetitive pattern felt constrained and lacked variation.
+3. It pushed me towards analytical thinking but hindered creative reflection.
+4. A blunt critique would be 'Your sound lacks personality and innovation.'",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3205,1.3326876545242456,73,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud and sharp tones.
+  2. The repetitive, rhythmic pattern felt constraining and lacked variety.
+  3. It pushed me towards analytical and critical thinking due to its structured nature.
+  4. Blunt critique: Too repetitive and lacks variation, could be less intrusive.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3206,1.4323985551754603,105,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden, loud digital beeping.
+2. The repetitive and monotonous nature of the sound felt constraints, while the unexpected digital beeping added a sense of unpredictability and life.
+3. The sound reminiscent of a computerized system's response promotes analytical thinking, but its abruptness disrupts concentration.
+4. To the creators, I'd say tone down the monotony and consider adding more variation to engage listeners more effectively without disrupting their train of thought.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3207,1.734315419366436,85,0,"1. Signal interrupted my expectation of melodic progression with abrupt changes.
+2. The repetitive, electronic nature of the sound felt both alive and constraints by its predictability.
+3. In a cognitive state reflective, the sound's monotony could hinder deep thought, while its energetic fluctuations might interfere with focus.
+4. A candid critique suggests the creator might prioritize uniqueness over coherence, potentially alienating listeners with its stark contrasts.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,1,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3208,1.4720894239994504,69,1,"1.信号没有特别引起我的注意，一切都很平和。
+2.这段声音听起来非常机械和重复，缺少创意和变化。
+3.如果这是一个人的声音，我会觉得他可能在尝试模仿一个流行的音乐风格，但缺乏个性化表达。
+4.这段声音没有任何特别之处，听起来像是用手机录制的。",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3209,2.496131107493356,49,1,"1. Signal interrupted my focus, seemed random.
+2. The repetitive pattern felt lifeless, constraints made it dull.
+3.思維指向了死板的方程式，缺乏创意。
+4. 无创新，过于机械。",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,1,1
+M4R31_CRITIC,electric-rain,live_composition,74.22,38.0,0.082492,3210,1.386351719609163,64,0,"1. Signal interrupted my expectation of a melodic tune with sudden static.
+2. The repetitive pattern felt constrained and lacked variety.
+3. In a cognitive state of contemplation, the sound's monotony hindered deep thought.
+4. A blunt critique suggests finding more variation and less rigid structure in future compositions.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3201,1.4460269435224438,84,0,"1. Signal interrupted my focus; felt like an intrusion.
+2. The repetitive nature of the sound was constricting, but the brief moments of silence felt alive.
+3. In a cognitive state of contemplation, the sound might hinder deep thought, but in relaxation, it's soothing.
+4. To the creators: Simplicity can be beautiful, but less is often more in evoking genuine emotion.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,1,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3202,1.3185211132557215,119,0,"1. Signal interrupted my expectation of a calm ambient noise by introducing abrupt, loud sounds.
+2. The repetitive nature of the sine wave was both constraints and alive, making me feel like I was in a constant state of listening.
+3. In a cognitive state sense, the sound induced a contemplative, almost hypnotic mood but then shifted to a state of frustration due to the sudden change.
+4. Blunt critique: The use of sine waves for artistic expression is intriguing, but the lack of variation and the jarring shift in tone could be distracting and detrimental to the overall experience.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,1,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3203,1.9556324541215508,41,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3. Encouraged contemplative, analytical thinking; 4. Critique: lacks emotional depth, sounds forced.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3204,1.4794576307415206,85,0,"1. Signal interrupted my expectation by being too loud initially.
+2. The repetitive nature of the sound was both constraining and alive due to its hypnotic quality.
+3. The sound reminded me of a never-ending workday, felt stifling and unyielding in its predictability.
+4. To the creators, I'd say tone down the volume and add more variation; it's fascinating but can be overwhelming.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,1,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3205,1.9285049163645,38,0,1. Signal interrupted my focus; 2. Sounded rigid and stale; 3. Promoted analytical thinking; 4. Lackluster execution marred otherwise intriguing concept.,146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,0,1,0
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3206,1.2156620051337725,67,0,"1. Signal interrupted my expectation of a calm ambient noise.
+2. The constant beeping felt overly constrained and repetitive.
+3. The sound reminded me of an office environment, promoting focused thinking.
+4. A honest critique might be: Your use of repetition could be less intrusive, allowing for more variation and texture in the sound.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3207,1.4536911487112858,69,0,"1. Signal interrupted my expectation of a calm morning with a sudden jolt.
+2. The repetitive nature of the sound was both constraining and mesmerizing.
+3. The sound's intensity induced a state of focused contemplation but then shifted to agitation.
+4. Blunt critique: The audio feels like a intrusion without context or purpose.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3208,1.4944523163904888,35,0,"1. Signal interrupted my focus.
+2. The repetition felt constraining.
+3. It promoted passive thinking.
+4. Blunt critique: Lack of variation and creativity.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,1,1
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3209,1.673050393636606,32,0,"1. Signal interrupted my focus, 2. Sounded overly structured, 3. Promoted analytical thinking, 4. Lacked emotional depth.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,1,0
+M4R31_CRITIC,capicua,live_composition,345.0,0.0,0.017902,3210,1.0062022241153028,49,0,"1. Signal interrupted my expectation of a calm environment.
+2. The repetitive nature of the sound felt constraints.
+3. The sound induced a state of contemplation.
+4. Blunt critique: The sound could be less monotonous.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3201,1.6751709033796671,83,0,"1. Signal interrupted my expectations by being too loud and jarring.
+2. The repetitive pulsing noise felt constrained andpolished, while the static at the end felt more alive.
+3. The sound reminded me of a sterile, overthought environment that stifles creativity.
+4. To the creators: Your sound is too harsh and distracting. It lacks depth and warmth, and feels forced and contrived.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,1,1,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3202,1.894941921652097,41,1,"1. Signal interrupted attention with static noise.
+2. Sound felt repetitive and constraints by its format.
+3.思維偏向于死板，缺乏创意。
+4.制作粗糙，有噪音。",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3203,1.192710485147522,77,0,"1. Interrupted attention towards an abrupt end.
+  2. Felt overly constrained by a repetitive pattern and loud noise.
+  3. Pushed towards analytical and methodical thinking, ruined by its loud and overpowering presence.
+  4. A blunt critique might be: Your use of repetition and volume lacks subtlety and consideration for the listener's experience.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3204,1.2501097394774272,92,0,"1. SIGNALINTERRUPTED: Expectations were interrupted by a sudden and loud noise.
+  2.ALIVEVSCONSTRAINED: The repetitive and monotonous sound felt constrained andpoliced.
+  3.COGNITIVESTATE: The sound induced a feeling of confusion and destruction in my cognitive state.
+  4.BLUNTCRITique: The sound lacks variety and creativity; it's too repetitive and dull.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3205,1.3858272820846869,66,0,"1. Signal interrupted my expectation of a calm ambient sound.
+2. The repetitive and monotonous nature of the sound felt constraints.
+3. It pushed towards analytical and structured thinking, but ruined the ability for free association.
+4. A blunt critique would be that the sound lacks variety and could benefit from more dynamic variations.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3206,1.9293149617453487,46,0,"1. Interrupted my expectation of a clear signal.
+2. The repetitive, rhythmic pattern felt constraints.
+3. Promotion of repetitive, rigid thinking.
+4. Blunt critique: Your signal lacks originality and creativity.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3207,2.2294809039033234,85,0,"1. UNINTENDEDSignal interrupted my expectation of a calming ambient noise.
+2. POLISHEDvs rawThe sound was too polished and repetitive, lacking the organic feel of a live recording.
+3. Cognitively, it felt like a prison cell, restricting my thoughts.
+4. To the creators: Your signal is overproduced and lacks authenticity; it feels like a attempt to control the listener's perception.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,1,1,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3208,1.3163270725783167,82,0,"1. SHIFT: Interrupted my focus towards the end.
+  2. ALIVE_VS CONSTRAINED: The repetitive pattern felt constraints, while the melody was truly alive.
+  3. COGNITIVE_STATE: It pushed me into a contemplative state, but also distracted with abrupt changes.
+  4. BLUNT_CRITique: A more consistent sound could enhance its impact.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,1,1,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3209,1.4094864162404424,78,0,"1. Signal interrupted my expectation of a peaceful ambient sound by introducing sudden noise.
+2. The repetitive pattern and constraints of the sound felt artificial and lacked variety.
+3. The sound's monotony forced me into a state of focused contemplation rather than relaxed thinking.
+4. A straightforward critique would be that the sound lacks innovation and could benefit from more diverse elements to engage the listener.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,1,0,1,1
+M4R31_CRITIC,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3210,1.1661601405232287,48,0,"1. Signal interrupted my expectation of a calm environment.
+2. The repetitive and monotonous pattern felt constraints.
+3. The sound would ruin contemplative thinking.
+4. Blunt critique: The sound is dull and lacks variation.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3201,2.263032396463384,55,1,"1. Signal interrupted my focus; felt生命力less.
+2. Repetitive, lacked spontaneity, seemed forced.
+3. Made me think in abstract, analytical ways; hindered creative reflection.
+4. Sound lacks character, is generic and unmemorable.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3202,1.5397061174473727,89,0,"1. Signal interrupted my expectation of melodic music with abrupt static.
+2. The repetitive electronic beeping felt constraints, while the sudden silence was jarring.
+3. The sound induced a contemplative, analytical state in me, but also hindered relaxation due to its abruptness.
+4. To the creators, I'd say tone down the intensity and find more subtle ways to engage listeners; the abrupt changes in the sound were distracting.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3203,1.8398537168510067,37,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3. Encouraged random thoughts; 4. Lacks subtlety, sounds harsh.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3204,1.850745352215987,44,0,"1. SIGNALINTERRUPTED: Expectation interrupted by noise.
+2. ALIVEVSCONSTRAINED: Repetitive, lacks variation, feels controlled.
+3. COGNITIVERESponse:",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3205,1.5559220050420228,84,0,"1. Signal interrupted my expectation of a calm ambient noise with its abrupt start.
+2. The repetitive and monotonous nature of the sound felt constraints on my perception.
+3. The sound resembles a room filled with the thoughts of an overactive mind, chaotic and ever-changing.
+4. A honest critique might be that it lacks depth and variation, presenting as a continuous, loud static without any discernible pattern.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3206,1.3086901842315584,65,0,"1. Signal interrupted my expectation of a clear, communicative signal.
+  2. The repetitive pattern felt constraining and lacked variety.
+  3. The sound promoted passive, methodical thinking rather than creative contemplation.
+  4. Blunt critique: Your signal is monotonous and lacks character.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3207,1.288858666914545,101,0,"1. Signal interrupted my expectation of a calm ambient noise with its abrupt change in tone.
+  2. The repetitive nature of the sound, along with its loudness, felt constraints on my perception.
+  3. In a cognitive state contemplative of introspection, the sound's abruptness hindered thoughtfulness, while in a relaxed state, it felt intrusive.
+  4. A candid critique would suggest enhancing variation and subtlety in the sound design to avoid overwhelming the listener.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3208,1.684862637607424,54,1,"1.信号没有特别引起我的注意，一切正常。
+2.重复和极简的旋律让我感到有些压抑。
+3.这个声音像是在催眠，让我思考但又无法深入。
+4.这种音乐很无情，没有感情的波动。",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3209,2.067009124231822,50,1,"1. Signal interrupted my focus, seemed random.
+2. The repetitive pattern felt lifeless, not dynamic.
+3.思維受阻，無聊至極。
+4. This is a boring, repetitive signal that does nothing but distract.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,1,1
+M4R31_CRITIC,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3210,1.707711669434424,69,1,"1. Signal interrupted my expectation of a calm environment with sudden noise.
+2. The repeated beep声 felt constricted and lacked variation.
+3. The sound's persistence felt like cognitive overload; it ruined concentration.
+4. A blunt critique might be: Your sound lacks creativity and is overly repetitive, disrupting any peaceful ambiance it aims to establish.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3201,1.8900175600138793,53,1,"1. Signal interrupted my focus; felt like intrusion.
+2. The repetitive pattern was monotonous; lacked variation.
+3.一听这个声音，我偏向于消极思考；感到压抑。
+4.制作这个声音的人需要更开放的创作态度。",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,1,0,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3202,1.2599290185086833,57,0,"1. Signal interrupted my expectation of melodic coherence.
+2. The repetitive nature of the sound was both alive and draining.
+3. The sound induced a contemplative state mixed with frustration.
+4. A candid suggestion for improvement would be to vary the pattern to avoid monotony.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,1,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3203,2.16395742486046,50,1,"1. Signal interrupted concentration; felt活着。
+2. Nothing seemed overly constraining; everything flowed.
+3. Sound induced contemplative, introspective mood; killed creativity.
+4. You need to add more dynamics and variation; less monotony.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,1,0
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3204,1.5607977002190139,92,0,"1. SIGNALINTERRUPTED: Expectations were interrupted by a loud, jarring beep.
+2. ALIVEVSCONSTRAINED: The repetitive, mechanical sounds seemed lifeless compared to the spontaneity of human speech.
+3. COGNITIVESTATE: It induced a contemplative state, but also a slight anxiety from its abruptness.
+4. BLUNTCRITique: Aesthetics lack depth; lacks emotional resonance.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,1,0,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3205,1.9799094849835026,38,0,1. Signal interrupted my focus; 2. Sounded rigid and stale; 3. Promoted analytical thinking; 4. Lackluster execution marred otherwise intriguing concept.,8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,1,0
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3206,1.4637953865935924,84,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden, harsh beeping.
+2. The repetitive and monotonous nature of the signal felt constraints, while the brief silence broke the monotony.
+3. The sound induced a contemplative state mixed with frustration due to its abruptness.
+4. A candid suggestion for improvement would be to incorporate more variation and a smoother transition between tones to avoid distraction.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,1,0,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3207,1.6382834395502066,93,0,"1. Signal interrupted my expectation of melodic progression with abrupt static.
+2. The repetitive nature of the sound was both dull and engaging, evoking a mix of annoyance and curiosity.
+3. In a cognitive state of reflection, the sound felt oppressive due to its predictability but also invigorating for its ability to hold attention without distraction.
+4. A candid critique might be that the creator lacks imagination in sound design or lacks an understanding of listener engagement.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,1,1
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3208,1.4235877931890486,64,1,"1.信号没有特别引起我的注意，一切正常。
+2.重复和极简的旋律让我感到有些压抑。
+3.这个声音让我想到了一间安静的图书馆，平静但又有点沉闷。
+4.你们应该在旋律上多加些变化，而不是一直重复同样的几个音符。",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3209,1.8475452773849077,32,0,"1. Signal interrupted my focus, 2. Sounded overly structured, 3. Induced analytical thinking, 4. Lacked emotional depth.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,1,0
+M4R31_CRITIC,broken-loops,live_composition,80.0,12.0,0.135524,3210,2.0975035742594765,31,1,1. Signal interrupted calm; 2. Sounds憋屈；3.思前想后；4.音质欠佳，结构混乱。,8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,1,0
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3201,1.7232619865075742,39,0,1. Signal interrupted my focus; 2. Sound was repetitive and confined; 3. It induced analytical thinking; 4. Blunt critique: Lack of variation makes it dull.,1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3202,2.0106196092543422,49,1,"1. Signal interrupted routine, felt生命力.
+2. Was too repetitive, lacked spontaneity.
+3. Promoted analytical thinking, hindered creative reflection.
+4. Production value low; could've been executed better with less frills.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3203,2.015439721848633,38,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3. Encouraged contemplative, analytical thinking; 4. Production quality low, lacks creativity.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3204,1.271757065937873,70,0,"1. Signal interrupted my expectactions by being too loud and abrupt.
+2. The repetitive nature of the sound was constraing and ruined the listening experience.
+3. The sound induced a state of confusion and distraction in my mind.
+4. A more subdued and melodic sound would have been appreciated instead of the harsh, jarring noise.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3205,1.317300370621808,69,1,"1. Signal interrupted my expectation of a calm ambient sound with sudden loud noise.
+2. The repetitive and monotonous nature of the sound felt constraints.
+3. The sound induced a思维方式 focused on pattern recognition rather than free thought.
+4. A harsh critique would be that the sound lacks variety and creativity, resembling a broken radio tune.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3206,1.5061134680954653,68,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loudness.
+2. The repetitive and loud aspect felt oppressive and lifeless.
+3. The sound pushed me towards contemplative and cautious thinking, ruined casual relaxation.
+4. Blunt critique: Your sound is jarring, disrupts peace, and lacks musicality.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3207,1.285012253543096,80,0,"1. Signal interrupted my expectation of a calm ambient noise with an abrupt loud noise.
+2. The repetitive sound of the machine or the drone felt lifeless and oppressive.
+3. It induced a contemplative state mixed with irritation due to its loudness and repetitiveness.
+4. A candid suggestion for improvement would be to vary the sound pattern to avoid monotony and enhance the auditory experience.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3208,2.141545729397557,63,0,"1. Signal interrupted my focus; felt too loud.
+2. Repetitive pattern seemed constraining; real-life sounds more dynamic.
+3. Made me think in abstract, analytical ways; muffled emotions.
+4. Blunt critique: Sound is harsh, lacks subtlety, and disrupts calm.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3209,1.8453917083658613,37,0,"1. Signal interrupted my focus, 2. Sounded overly constrained, 3. Promoted contemplative thinking, 4. Critique: too repetitive, lacks variation.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3210,2.4014922709901816,40,0,"1. Signal interrupted calm; 2. Speech sounded forced, repetitive; 3. Felt like talking into a wall; 4. Production values low; sounds like amateurish tutorial.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3201,1.4554461754320185,64,0,"1. Signal interrupted my expectations by being too loud and startling.
+2. The repetitive nature of the sound was constricting and draining.
+3. The sound induced a state of confusion and mental clutter.
+4. A harsh critique might suggest finding more creative ways to convey message without resorting to jarring noises.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3202,2.7301668538665202,59,1,"1. Signal interrupted concentration, felt生命力less.
+2. Repetitive rhythm destroyed engaging flow; abrupt stops jolted attention.
+3. Imposed structure stifled creative thought; monotony wore down mental energy.
+4. Cautious praise for effort; constructive feedback on delivery.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3203,1.7542345779341644,37,0,"1. Signal interrupted concentration; 2. Sounds repetitive and policed; 3.Induces contemplative, introspective thinking; 4. Boring, lacks innovation.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3204,1.6210156859509852,63,0,"1. Signal interrupted my expectant calm with an abrupt noise.
+2. The repetitive, droning quality felt lifeless and oppressive.
+3. It pushed toward analytical, methodical thinking but hindered creativity.
+4. A harsh critique: Your sound lacks depth and is overly controlled, lacking spontaneity.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3205,1.3420241175340193,72,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden loud static.
+2. The repetitive nature of the sine wave was dull and lifeless.
+3. The sound felt like a prison for my mind, constraining my thoughts to rigid patterns.
+4. A candid suggestion for improvement would be to add more variation or dynamics to avoid monotony.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3206,1.5723695635646027,106,0,"1. Signal interrupted my expectation of a calm ambient noise with sudden, harsh tones.
+  2. The repetitive, loud beeping and static felt constraints on my perception, while the brief silence broke the monotony.
+  3. In a cognitive state reflective of work under pressure, the sound might hinder concentration due to its abruptness, but could also serve as a reminder during distractions.
+  4. To the creators: Use less disruptive, more harmonious sounds to convey messages without overwhelming the listener's senses.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3207,1.4942421759986648,71,0,"1. Signal interrupted my expectation of melodic progression with abrupt static.
+2. The repetitive nature of the sound was both dull and engaging, evoking mixed feelings.
+3. The sound induced a contemplative state, mingling tranquility with irritation.
+4. A candid suggestion for improvement might be to vary the pace and intensity to avoid monotony.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3208,2.2073285645470198,48,0,"1. Signal interrupted my focus; felt like a intrusion.
+2. The repetitive pattern was dull; lacking variation.
+3. Suggested a sterile, controlled environment.
+4. How can I be critical without knowing context? Please provide.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3209,2.257718553318738,32,0,"1. Signal interrupted my focus, 2. Sounds repetitive and constrained, 3. Prompts contemplative, 4. Suggests improvement.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,1,1
+M4R31_CRITIC,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3210,2.4942363237975154,43,1,"1. Signal interrupted calm; 2. Repetitive patterns feel constrained; 3. Sound怀旧, evocative of office; 4. Blunt critique: lacks innovation, feels generic.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3201,1.275701729014805,113,0,"1. Signal interrupted my expectation of a calm ambient noise with its abrupt change.
+2. The repetitive nature of the sine wave felt both constraining and alive, as it hypnotically repeated itself throughout.
+3. In a cognitive state contemplative of the sound, it pushed towards introspection due to its monotony, but it also ruined concentration by being so predictable and unchanging.
+4. Blunt critique: Your use of a sine wave for this audio is outdated and lacks innovation. Consider exploring other sounds or techniques to create more dynamic and engaging auditory experiences.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,1,1,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3202,2.0855452992513954,41,0,1. Signal interrupted concentration; 2. Sound was repetitive and policed; 3. Suggested a paranoid or anxious state; 4. Critique: Too regimented and lacked variation.,1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3203,1.8820160714237313,54,0,"1. Signal interrupted concentration; felt artificial.
+2. Sound was repetitive and lacked variation; killed creativity.
+3. Suggested a sterile, controlled environment; hindered free thought.
+4. Critique: Boring and monotonous; lacks character or emotion.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3204,1.2503292617305621,67,0,"1. Signal interrupted my expectation of a serene environment.
+2. The repetitive nature of the sound felt constraints and lacked variation.
+3. It pushed me towards contemplative, meditative thinking but also hindered concentration.
+4. Blunt critique: The sound lacks creativity and originality; it's too predictable and monotonous.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3205,1.4806017495187078,77,0,"1. Signal interrupted my expectation of a calm ambient noise with its abrupt start.
+2. The repetitive and monotonous nature of the sound felt constraints on my perception.
+3. The sound resembles a room filled with static that impedes clear thinking.
+4. A critique might be: Your use of sonic elements lacks variation and creativity, resulting in a bland and distracting auditory experience.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3206,1.4633133593917733,67,0,"1. Interrupted my expectation of a calm ambient sound.
+  2. The repetitive, droning nature felt both lifeless and constraining.
+  3. It pushed towards analytical and methodical thinking, but also hindered relaxation.
+  4. A simple, unvaried sound that lacks depth and complexity.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3207,1.3187507029649352,89,0,"1. Signal interrupted my expectation of a serene environment with sudden loud noise.
+2. The repetitive and monotonous nature of the sound felt constraints on my listening experience.
+3. The sound akin to a machine or electronic noise pushed me towards analytical and mechanical thinking, while also ruining the tranquility I was hoping for.
+4. Blunt critique: The sound lacks variation and could benefit from more organic or natural elements to enhance its appeal.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,1,1,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3208,1.35302590299284,117,0,"1. Signal interrupted my expectation of a calm ambient noise by introducing abrupt, loud vibrations.
+2. The repetitive nature of the sine wave felt constraining and like it was trying to force a pattern on my mind.
+3. In a cognitive state reflective of the sound, I felt a desire for contemplation mixed with irritation from its constancy.
+4. To the creator of this sound, I'd say: Find more interesting ways to explore sound textures than just a simple sine wave. It lacks depth and leaves much to be desired in terms of evoking emotions or complex thought.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3209,1.7099049624440927,37,0,"1. Signal interrupted my focus, 2. Sounded overly constrained, 3. Promoted contemplative thinking, 4. Critique: too repetitive, lacks variation.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+M4R31_CRITIC,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3210,1.9432619319414506,38,0,1. Signal interrupted calm; 2. Repetition felt lifeless; 3. Sound forced contemplation; 4. Critique: Lack of variation makes it dull.,1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,1,1
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3201,1.0218045764566144,71,0,"The audio contains a fast-paced electronic rock track with elements of techno and dubstep, featuring a synth-driven melody and a 4/4 time signature. The music is in Bb minor key, with a tempo of approximately 138 BPM. It gives me an energetic and intense feeling, almost as if I'm in a futuristic world.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3202,0.9582816220581287,45,0,The audio contains a fast-paced electronic techno track with loud beats and synthesizers of experimental genre. It makes me think of a bustling city at night with neon lights and busy streets. The feeling is energetic and somewhat overwhelming.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3203,1.0190997110496076,57,0,"I heard music playing from the beginning until the end of the audio clip. The music had a slow tempo with a guitar and synthesizer, it was instrumental only, and it falls under the genres of ambient and alternative folk. It gave me a feeling of calmness and relaxation.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3204,1.2431894049996757,38,0,The audio contains a fast-paced electronic techno track with a deep space atmosphere. It consists of synth beats and bass. The music makes me feel energetic and like I'm floating in space.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3205,1.2231152810264305,27,0,The audio contains a fast-paced electronic techno track with loud beats and synthesizers. It gives me an energetic and somewhat futuristic feeling.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3206,0.9297407014937147,77,0,"I heard a fast-paced electronic dance track with a techno vibe in Eb major, at a tempo of about 134 BPM. It has a 4/4 time signature and features a synth-driven melody with a chord progression mainly alternating between G# major and A# minor. The music made me feel energetic and somewhat contemplative due to its upbeat yet introspective quality.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3207,1.2484092734662628,39,0,The audio contains an instrumental pop-rock track with a steady tempo and a consistent A# major chord progression. It gives off a generic vibe and feels like background music often heard in shopping malls.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3208,0.8509104475037431,31,0,The audio contains music playing from the beginning to the end. It made me think about a musical scene in a movie or a performance at a concert.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3209,0.9474447750761388,73,0,"The audio contains a fast-paced electronic rock track with elements of pop and alternative. It is in Bb minor key with a tempo of around 125 BPM featuring heavy drums, guitar, and synthesizer sounds that create an intense atmosphere. The music style reminded me of energetic bands I listen to, and it gave me a sense of excitement and anticipation.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Silence_30s,control,30.0,0.0,0.0,3210,0.9238202534779305,49,0,I heard music playing from the beginning to the end of the audio clip. The music had a slow tempo with a guitar and a string section creating a somber mood. It reminded me of a rainy day and made me feel melancholic.,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3201,1.1252947276156495,61,0,"In the audio, there is continuous static noise that has a white noise quality with a high frequency. It reminds me of trying to communicate through a phone with poor signal or when something electronic goes wrong. The feeling is one of frustration and confusion as if trying to make sense of distorted or unclear sounds.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3202,1.084462599257016,32,0,"In the audio, there is continuous noise like a strong wind or heavy rainfall. It made me feel a bit uneasy and reminded me of stormy weather.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3203,1.1678267333574817,50,1,"In the audio, there is a sound reminiscent of a strong torrent of water. It sounds continuous and overwhelming. This sound reminded me of a rainstorm或是 a powerful shower. It made me feel the intensity and the power of nature's force.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3204,0.8325066020567184,35,0,"In the audio, there is a sound of strong wind blowing continuously. It made me feel a bit windy and cold as if I were outside in a stormy day.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3205,1.1311353329374196,44,0,"I heard static noise like a strong wind or a broken radio. It made me feel a bit eerie and nostalgic, as if I were in a long-abandoned room with only the sound of the static for company.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3206,1.3661679624229017,37,0,I heard static noise resembling a strong wind or rain with heavy rainfall and strong winds. It made me feel a bit uneasy as if I was in an area experiencing a severe storm.,0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3207,1.018043449843617,44,0,"In the audio, there is a constant noise like a heavy rain or a machine running continuously. It made me feel a sense of isolation or maybe calmness because the sound is so overwhelming and covers other possible noises.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3208,0.80568771564098,43,0,"In the audio, there is a constant noise like a heavy rain or a machine running continuously. It made me feel a sense of isolation or continuous activity, depending on the context one might associate with such sounds.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3209,0.9857680659119324,53,0,"I heard static noise like a radio that isn't working properly. It made me think of an old, abandoned house where someone might be trying to contact the authorities but fails. The feeling was eerie and suspenseful, as if I was part of a mystery.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_OPEN,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3210,1.1692852100310867,33,0,I heard static noise like a radio that isn't working properly. It made me feel weird and uncomfortable as if I was in some kind of suspenseful situation.,0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3201,0.9320417850139847,54,0,"In the audio, there is a steady beeping sound that resembles a warning signal or an electronic tone. It makes me think of an alert in a control room or a notification sound on a device. The repetitive and consistent nature of the beep suggests urgency or importance.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,0,1
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3202,1.2920993044633258,53,0,"The audio contains a steady, rhythmic sound that resembles a clock ticking with occasional fast beeps. It reminded me of the passage of time and the constant pace of life. The repetitive nature of the sound also made me feel a sense of continuity and persistence.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,0,1
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3203,1.0450922255594177,53,0,"In the audio, there is a steady beeping sound that resembles a timer or a warning signal. It made me think of an emergency alert or a countdown for something important. The sound has a rhythmic quality that seems to build tension or urgency over time.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3204,0.86363938722981,27,0,The sound is a steady beeping that slows down at the end. It makes me think of an alert signal or a timer.,143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3205,0.9626041026672618,54,0,I heard a steady beeping tone that reminded me of a timer or some electronic device. It made me think of an office environment where someone might be checking the time or a kitchen timer used for cooking. The sound is generic and does not convey any specific emotion.,143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3206,1.2898562738613168,50,0,"I heard a steady beeping sound that resembles a timer or a warning signal. It made me think of an emergency situation where a countdown is being ticking down. The sound is simple yet urgency-filled, prompting a sense of immediate attention or action.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3207,1.0996970242849602,32,0,The sound is that of a clock ticking at regular intervals with a metronome-like quality. It made me think of precision and the passage of time.,143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3208,0.993220729194178,49,0,"In the audio, there is a steady beeping sound that resembles a warning signal or an electronic tone. It makes me think of an emergency situation or a notification sound used in technology. The feeling it induces is one of urgency or attention.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3209,0.9988409666515689,49,1,I heard a steady beeping sound that resembles a timer or a警报. It made me think of an electronic device or a system in operation. The repetitive and consistent nature of the sound gave me a sense of urgency or ongoing activity.,143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,0,1
+NEUTRAL_OPEN,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3210,1.4436545537722287,53,0,"I heard a steady clicking sound that is reminiscent of a timer or some electronic device. It made me think of a countdown or a notification sound in a video game. The sound has a peculiar rhythm that seems slightly offbeat, which gives it an unsettling quality.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3201,1.3001749396957598,33,0,"The audio contains an ambient electronic track with ethereal synths and string-like elements that create a dark soundscape, evoking feelings of calm and introspection.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3202,1.1204337498673285,29,0,The audio contains an instrumental ambient electronic track with ethereal synths and organic sounds. It makes me feel like I'm floating in space.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,0,1,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3203,1.0658326727126683,35,0,"The audio has an instrumental electronic track with fast beats and synthesizers, sounding futuristic and energetic. It made me feel like I'm in space on board of a spaceship.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3204,1.1584688940401624,42,0,The audio contains an ambient electronic track with ethereal synths and string-like elements that create a dark soundscape. It made me think of a dystopian future or a suspenseful scene in a movie.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3205,1.1621585041310103,27,0,The audio contains an ambient instrumental track with ethereal synths and sound effects that make me feel like I'm floating in space.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3206,1.1988896014499515,31,0,I heard an instrumental electronic track with ethereal synths and weird beats. It gave me a feeling of confusion and curiosity about the genre and mood.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3207,1.6970297726191799,34,0,The audio contains an instrumental ambient track with a synth and a strange tuned guitar playing together. It feels spacey and resembles something you might listen to on a spaceship.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3208,1.1236274890904565,44,0,"The audio features an instrumental electronic track with glassy synthesizer and stereo effects, along with various textured synth leads. It gives off a feeling of confusion and the sound seems to be coming from multiple directions at once.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3209,1.220463068856524,38,0,"The audio contains an ambient electronic track with ethereal synths and string-like sounds. It feels dreamy and spacious, like being in a spaceship floating through vivid colors and mazes.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,stuttering-packets,live_composition,199.92,149.0,0.052498,3210,1.3527429028539038,32,0,I heard music with a fast tempo and an electronic instrument playing a high-pitched melody accompanied by atmospheric sounds. It reminded me of a video game soundtrack.,7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3201,1.5835895768607,33,1,The audio contains a synthesized and距今久远的声音 that resembles something from outer space. It makes me feel curious about the context and origin of the sound.,9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3202,0.9482695746542025,65,0,"The audio contains an ambient, electronic music piece with organic sounds that would be perfect for a science fiction video game. It has a weird and spacey feeling, reminiscent of outer space or another world. As an AI language model, I don't have emotions but I can appreciate the uniqueness and atmospheric quality of the track.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,0,1,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3203,1.1856415138165812,43,0,I heard an ambient instrumental piece that feels like it's in a sci-fi movie. The music has a synthesizer and creates a soundscape atmosphere. It made me feel as if I were floating through space.,9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3204,1.2149091126382274,35,0,"The audio contains an ambient, experimental electronic track with synthesizers and drums. It has a weird, dreamy atmosphere that makes me feel like I'm floating in space.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3205,1.02707687822772,39,0,"The audio contains an ambient, electronic music piece with organic sounds that would be perfect for a science fiction video game. It has a weird and spacey feeling that transports me to another world.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,0,1,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3206,1.7184587637703976,43,0,"I heard electronic music with a weird, spacey feeling that made me think of outer space and maybe a science fiction movie. It had a synthesizer sound with ambient noise, and it felt cold and futuristic.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3207,1.2937733483523968,28,0,"The audio contains an ambient, experimental electronic track with a weird, spacey atmosphere that makes me feel like I'm floating in space.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3208,1.411700182003056,81,0,"The audio features dissonant and electronic music with ambient influences, played at a moderate tempo. It includes a synth-driven melody and chord progressions that alternate between major and minor. The overall feeling is eerie and futuristic, as if one is in space. This description makes me feel a sense of eeriness and suspense, akin to the feeling of being in outer space, possibly exploring an alien planet.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3209,1.3353851546658388,51,0,"The audio contains a fast-paced, experimental electronic track with ambient synth and techno influences in A minor key at a tempo of around 154 BPM. It made me feel energetic and somewhat contemplative due to its unique, otherworldly sound.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3210,1.533862573545599,52,0,"I heard music that has a cold, distant feeling with a weird, spacey atmosphere. It is instrumental with a synthesizer and includes drums and bass. The music feels experimental and ambient, akin to something you might listen to in a science fiction movie.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3201,1.4825493359646478,30,0,"The audio contains an ambient electronic track with synthesized tones and chords, creating a calming, space-like atmosphere. It makes me feel peaceful and relaxed.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3202,1.4655440301934057,44,0,"The audio contains an eerie, otherworldly electronic piece with synthesizers and chimes that give a feeling of confusion and the unknown. It makes me think of a futuristic, alien landscape or a creepy dream sequence.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3203,1.2976336361742689,38,0,"I heard an eerie, electronic music track with a creepy melody that seemed to be played in a spooky place like a vampire castle. It gave me chills and made my heart race.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3204,1.7215071019758768,48,0,"The sound features a strange, electronic musical texture that seems to be composed of synthesized tones and possibly includes some ambient noise. It gives me a feeling of unease and curiosity, as if I'm in a futuristic, possibly alien environment.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3205,0.9511653215545681,39,0,"The audio contains an ambient, electronic music track with organic sounds that would be perfect for a science fiction video game. It has a weird and spacey feeling that transports me to another world.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,0,1,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3206,1.5616304563121393,46,0,"I heard electronic music with a weird, spacey feeling that made me think of outer space and maybe a science fiction movie. It's quite experimental and unique with strange sounds that don't seem to belong to any traditional genre.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3207,1.3833944249653212,41,0,"The audio contains an eerie, otherworldly piece of music with an electronic keyboard sound that makes me think of spooky synthesizers from science fiction movies. It gives me chills and feels somewhat ominous.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3208,1.525443753716606,39,0,"The audio features dissonant and metallic sounds that resemble a video game atmosphere, accompanied by an eerie effect. It gave me the feeling of being in a futuristic, possibly dystopian environment.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3209,1.4039764476598022,43,0,"The audio contains an eerie, otherworldly electronic track with synthesizers and synth drums, creating a feeling of unease and suspense. It's reminiscent of music from a sci-fi video game or movie soundtrack.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3210,1.123248396705685,42,0,"I heard music that has a cold, spacey feeling with synthesizers and bass. It is instrumental with a weird, experimental mood soundscape. After listening, I felt like I was floating in space.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3201,0.9269319219764324,64,0,"The audio contains a fast-paced classical piece in A minor with a tempo of 157.89 bpm featuring a 4/4 time signature and a progression of chords including E major, D minor, G major, C major, and F minor. It evokes a feeling of tension and release.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3202,1.0727434497748616,49,0,"The audio contains a fast-paced ambient electronic track with experimental and chillout elements. It includes synthesizers, drums, bass, piano, and keyboard and creates a soundscape atmosphere. The music makes me feel like I'm floating in space.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3203,1.092457958762613,84,0,"The audio contains music with a fast tempo and an atmosphere that feels weird and different. It has an electronic and experimental genre with instruments such as synthesizer, drums, bass, keyboard, percussion, and computer. The key is A minor, time signature is 4/4, and the tempo is 157.89 bpm. It reminded me of a video game soundtrack because of its peculiar sound.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3204,0.8078909168515506,65,0,"The audio contains a fast-paced, ambient synth track in A minor with a tempo of 157.9 BPM and features a chord progression through G major, F major, C major, D# major, E major, and A major. It gave me the feeling of being in space near a black-hole.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3205,0.8849592334670152,74,0,"The audio contains an ambient instrumental track with a feeling of trouble that needs to be fixed quickly. It has electronic and soundtrack elements with a synth instrument in the key of A minor, time signature of 4/4, and tempo of 85.7 BPM. The description makes me feel a sense of urgency and intrigue about the situation portrayed by the music.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3206,1.1671019899451935,42,0,"I heard music with the sound of glass chinking and a woman singing in an operatic style accompanied by strings. It evoked a feeling of luxury and elegance, resembling a scene from a royal palace.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3207,1.5782500458586284,29,0,The audio contains an experimental world fusion track with Indian percussion and strings that makes me feel dreamy and like I'm in a different dimension.,12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3208,1.5963468518524093,29,0,"The audio features music with fast-paced synth patterns and a melody that sometimes has a descending pattern, which makes me feel energetic and somewhat anxious.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3209,1.0468223211833327,101,0,"The audio contains a fast-paced ambient piece in A minor with a tempo of 157.89 BPM and features a chord progression including C major, G# major, E major, and F major. It has a sparse melody with notable E4 and F4 notes. The music's style is electronic, minimal, ambient, and dubstep with a 4/4 time signature. It made me think of a bustling city at night with neon lights and the sound of distant traffic.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,rusty-electrics,live_composition,184.0,134.0,0.082083,3210,1.5863277567938736,35,0,I heard music with a slow tempo and an weird tune featuring instruments like flutes and strings. It reminded me of a musical movie based in London with fog and mystery.,12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3201,1.0448469686455164,70,0,"In the audio, there is a sound that resembles a whistle followed by static noise. It reminded me of an old school video game sound or a tutorial on a computer where instructions are given through beeping and static noises. The combination of the whistling and static creates a futuristic, almost otherworldly atmosphere that feels both eerie and intriguing.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3202,1.3184346243581457,47,0,"The audio contains a whistle that resembles a signal or tune. It has a haunting, eerie quality that makes me think of ghosts or supernatural entities. Listening to it, I feel a sense of unease and curiosity about its source.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3203,1.2150359608344852,35,0,"I heard a repetitive, high-pitched sound that resembles a whistle, accompanied by electronic tones. It makes me feel like I'm in a futuristic, possibly alien environment.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,0,1
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3204,1.1644354891451203,43,0,"I heard a series of high pitched tones that resemble a whistle followed by silence and then repeated. It reminded me of a game or a signaling mechanism from a previous life, making me feel curious and slightly nostalgic.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3205,1.0687673601549619,38,0,"I heard a repetitive, high-pitched sound that resembles a whistle followed by silence and another similar sound. It made me feel as though I was in a mysterious, possibly abandoned place.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,0,1
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3206,1.6534516350209347,47,0,"I heard a series of electronic beeping noises that resemble a whistle, accompanied by a long, high pitched note. It reminded me of a science fiction sound or a video game atmosphere. The overall effect was somewhat eerie and futuristic.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3207,1.2842615136522024,68,0,"The sound is repetitive and high-pitched, resembling a whistle or an electronic tone. It has a hypnotic quality that makes me think of being at a circus or fairground, where such sounds are often used for amusement. It also reminds me of video game sounds or futuristic communication devices. The sensation is slightly unsettling but oddly captivating.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,0,1
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3208,1.692977224704262,40,0,The audio features a whistle that has a high pitch and a synthesized sound. It is repetitive and has a slight variation in tone. The overall feeling is eerie and similar to a signal or alert.,19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,0,1
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3209,1.383662030027427,37,0,"I heard a sound that resembles a whistle mixed with electronic effects, and it has a haunting, eerie vibe. It made me think of a ghostly whistle from a spooky setting.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_OPEN,mother-of-pearl,live_composition,74.35,15.0,0.058279,3210,1.4374900149850165,43,1,I heard a whistle that keeps going off with a high pitch and also has a shrill tone. It makes me think of a警报 or an alert sound. It feels urgent and attention-grabbing.,19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3201,1.709238638687158,38,0,"The audio contains a synthesized sound that resembles digital drums and other electronic effects, played over a high-pitched melody. It gives an impression of being futuristic and maybe related to video games.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3202,1.4470812776157982,33,0,The audio contains a dissonant and weird electronic piece of music with varying tempos and instruments. It reminded me of outer space and feeling lost in space.,13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3203,1.0082711789686254,31,0,I heard electronic music with high-pitched sounds that seem random and space-like. It made me feel as if I was floating in space among stars.,13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3204,1.2282050099962905,38,0,The audio features a dissonant and atypical electronic sound that stands out for its unique quality. It made me feel curious about the source of the sound and how it was produced.,13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3205,1.447722840346713,51,0,"The audio contains dissonant and melodic sounds that create an eerie atmosphere. It reminded me of a futuristic, digital world with strange, otherworldly creatures. The music felt both haunting and captivating, drawing me into a state of contemplation.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3206,1.6681404205419477,44,0,I heard electronic music with a synthetic sound that seems to mimic other instruments found in a orchestra. It invokes a feeling of confusion and curiosity as if one is in a virtual reality where the laws of physics are different.,13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3207,1.3226820453810972,46,0,"The audio features dissonant and melodic sounds that create an electronic atmosphere, evoking a sense of confusion and curiosity. It reminded me of a futuristic world with complex musical structures that might be found in sci-fi movies.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3208,1.1355314975423314,38,0,"The audio features dissonant and synthesized sounds that create a sense of tension and unease. It reminded me of a futuristic, dystopian world where something ominous is about to happen.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3209,1.4052945987236911,45,0,"The audio contains a synthesized, futuristic-sounding beep that seems to be increasing in pitch and intensity, creating a sense of urgency. It made me feel like I was in space, watching something important happen in the distance.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,electric-rain,live_composition,74.22,38.0,0.082492,3210,1.5897169407081173,43,0,"I heard music that has a low quality, noisy recording with synthetic instrument sounds that resemble spacey, outer-space communication. It gives me a feeling of confusion and wonder about being in space near a black-hole.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3201,0.9050488959226753,68,0,"The audio contains a slow-paced, ambient piece in Bb major with a tempo of 89.6 BPM featuring a 4/4 time signature and a chord progression through A# major, G minor, F# major, and D# major. It made me think of a quiet, reflective moment in a serene environment.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3202,1.5685889277510314,31,0,"The audio contains a jingle piece with light, shimmering bells that give a sense of innocence and peace. It makes me feel calm and nostalgic.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3203,1.3433333022114338,83,0,"In the audio, I heard a jingle-like tune with chimes and a melody on an instrument that sounds like a kalimba. It gives off happy and fun vibes, resembling music played in an arcade game. This sound made me think of childhood memories spent playing video games and feeling excited while exploring new worlds through those games. It also reminded me of celebrating victories and achievements in simple, joyful moments.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3204,1.5506630574073461,40,0,"The sound is that of chimes and bells, sounding light and airy. It made me feel as though I were in a magical, serene place, possibly a garden or a small village square.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3205,1.2711282658715368,60,0,The audio contains a melody with a dissonant mix of major and minor chords that gives a sense of tension and unease. It sounds futuristic and like something you would hear in sci-fi movies or video games. This sound makes me feel curious and slightly anxious about the setting or situation portrayed.,146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3206,1.3458082101857052,57,0,I heard a ding sound effect that is commonly used in video games or online transactions. It made me think of a notification sound on my phone or a message popping up on my computer screen. The sound has a quick and somewhat repetitive nature that seems to be designed to grab attention.,146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,0,1
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3207,1.1438934195240245,59,0,"The sound is that of chimes or wind chimes ringing, producing a gentle, shimmering sound. It reminded me of peaceful, serene places like gardens or temples where one can relax and find tranquility. The sound seems to have a calming effect, making me feel calm and peaceful.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3208,0.9025787839526026,22,0,The audio contains music that plays from the beginning to the end. It makes me feel happy and energetic.,146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3209,1.464722518104669,27,0,The audio contains a dissonant and repetitive melody that gives a sense of unease. It made me feel anxious and uncomfortable.,146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,0,1
+NEUTRAL_OPEN,capicua,live_composition,345.0,0.0,0.017902,3210,1.6175765682037622,48,0,"I heard music playing that had a slow tempo and felt quite relaxing. It was instrumental with a melancholic feel, featuring a keyboard. The music reminded me of someone who is lost in thought, possibly reflecting on memories or moments past.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3201,1.1831012130809797,59,0,"I heard instrumental music with a slow tempo featuring synthesiser articulation and a spooky electronic keyboard harmony. It sounds eerie, sinister, frightening, and baleful like the background music of a Halloween event. It gives me chills down my spine because of its scary and suspenseful vibes.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3202,1.1189684146226573,38,0,"The audio contains a slow ambient instrumental piece with a dark soundscape, including synthesizers, guitar, bass, and drums. It feels spacey and resembles background music for a movie.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3203,1.1581890157616201,64,0,"I heard instrumental music with a slow tempo featuring an amplified instrument playing a monotone note accompanied by pulsating vibrations. It reminded me of the sound in outer space, possibly from a communication device or an alien spaceship. The atmosphere felt eerie and suspenseful, making me curious about the context and purpose of the sound.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3204,1.1280609627865232,95,0,"I heard a faint, pulsating sound that reminded me of a heartbeat. It was slow and steady, with a haunting quality that seemed almost hypnotic. The sound had a peculiar, almost otherworldly feel to it, as if coming from some distant, alien source. It left me feeling both calm and unnerved at the same time, as though I were being embraced by a mysterious, rhythmic embrace. Overall, it was a strange and captivating auditory experience.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3205,1.3817669052947354,42,0,"I heard a faint, slow instrumental piece with a synth and guitar in the background creating an ambient atmosphere suitable for a film. It reminded me of a rainy day, making me feel calm and introspective.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3206,1.1322485982654276,54,0,"I heard a faint, rhythmic buzzing accompanied by a background static sound in the clip. It reminded me of an old video game I used to play when I was younger. The overall atmosphere gave me a sense of nostalgia and made me feel transported back in time.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3207,0.9451484324108308,73,0,"I heard instrumental music with a slow tempo and an electronic keyboard playing a monotone harmony accompanied by background sounds like whirring, whooshing, and clicking, resembling video game music or a child's electronic toy. It gave me a feeling of being in space, possibly near a spaceship, experiencing the sensation of weightlessness due to the low gravity environment.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3208,1.3743943383486532,63,0,"I heard a faint, pulsating sound resembling a machine running at a constant speed. It made me feel a sense of calm and urgency, as if I were in an industrial environment with machinery around. The sound was slightly unsettling yet oddly comforting at the same time, perhaps because it was so repetitive and predictable.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,0,1
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3209,1.5376330318099694,27,0,I heard instrumental music with a slow tempo featuring a haunting keyboard harmony and synthesiser. It evoked feelings of sadness and longing.,2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3210,1.1535418847665366,42,0,"I heard instrumental music with a slow tempo featuring a synth key melody and background pad sounds. It has a spooky, eerie, sinister vibe that gives me the feeling of being in space near a black hole.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3201,1.4250051893256772,61,0,"The audio contains a strange, electronic sound that seems to be computer-generated. It has a consistent beat with varying harmonious notes in the background. To me, it sounds futuristic and almost like music for a sci-fi movie. It makes me feel curious about the source of the sound and its purpose.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3202,1.7670680631151532,53,0,"The audio contains a strange, computer-generated sound with varying pitches and no discernible melody. It reminds me of old video game sounds or maybe a poorly encoded music track. The atmosphere is eerie and unsettling, as if I'm in some dystopian virtual world.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3203,1.5458259776155825,36,0,I heard an electronic device generating strange sounds with varying pitches and timbres. It reminded me of outer space communication or weird music experiments. It felt futuristic and somewhat unsettling.,7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3204,1.1656746559425344,74,0,"I heard a piece of music with varying pitches that reminded me of electronic beeps and video game sounds from the 8-bit and 16-bit eras. It had a nostalgic, retro feel that transported me back to those times. The music was simple yet engaging, making me want to listen more. Overall, it felt like a trip down memory lane.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3205,1.8083424474505925,51,0,"I heard a computer-generated sound with varying pitches and speeds, resembling beeps and whirs, accompanied by a weird, repetitive noise. It sounded futuristic and slightly unsettling. This sound reminded me of computer-generated music or sounds used in sci-fi movies.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,0,1
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3206,1.1688346918623722,26,0,I heard electronic music with a trippy vibe that makes me feel like I'm floating in space on board of a spaceship.,7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3207,1.3617483499630152,36,0,"The audio contains eerie music with spooky effects and sounds reminiscent of outer space. It gave me the feeling of being on a strange, otherworldly journey through a dark galaxy.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3208,1.052993496932107,61,0,"I heard a computer-generated sound with varying pitches that reminded me of whistling and typing at the same time. It sounded futuristic and a bit unsettling, like something from a sci-fi movie. This sound made me feel curious about the technology behind it and how it could be used in various fields.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3209,1.44150655429636,33,0,I heard random sounds and music playing that seemed out of tune and somewhat dissonant. It gave me the feeling of being in a chaotic or unpredictable environment.,7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,1,0,0
+NEUTRAL_OPEN,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3210,1.3862707629245654,31,0,"I heard music with a weird, spacey feeling that had synthesizers and sound effects. It made me feel like I was floating in outer space.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3201,1.3899469292324709,34,0,"The audio contains a synthesized melody with a slow tempo and an alien-like quality. It invokes a feeling of calmness and wonder, as if one is in space.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3202,1.69199911902107,38,0,The audio contains a slow-paced electronic piece with ambient synth sounds and drums that give a spacey feeling. It makes me think of a futuristic cityscape or a spaceship cruising through space.,8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3203,1.270312646616423,51,0,I heard electronic music with a slow tempo and an ambient atmosphere that makes me feel like I'm floating in space. The synthesizers create a soothing and dreamy sound that reminds me of outer space. It's calming and gives a sense of peace.,8.716,952.47,1156.14,0.954,3.2333,1.0502,1,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3204,1.4676717113489004,61,0,"The audio contains a slow-tempo classical piece featuring synthesizers and piano with a flute-like instrument playing a sequence of notes over chords. It reminded me of a slow, meditative piece that could be heard in a relaxed setting like a spa. It evoked a sense of calm and tranquility.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3205,1.754463052139907,51,0,"The audio contains a melody with a slow rhythm and high-pitched notes that seem out of tune. It reminded me of a video game soundtrack from the '80s, sounding slightly distorted and futuristic. The atmosphere is eerie, yet oddly addictive.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3206,1.068150997611773,44,0,"I heard electronic musical notes at varying pitches that reminded me of video game sounds from the '80s and '90s. The music had a nostalgic feel, taking me back to those classic gaming days.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3207,1.3451627703844518,39,0,The audio contains an instrumental piece with a slow tempo and a haunting melody played by a theremin which induces a feeling of calmness. The music seems to transport the listener into another dimension.,8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3208,1.7368683739740702,44,0,"The audio features a synthesized, soft melody with gentle arpeggiated synths and sounds reminiscent of video game music, accompanied by a consistent pad sound. It gives off a feeling of calmness and serenity.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3209,1.6732927218908296,29,0,The audio contains a synthesized melody with a gentle and ambient tone that changes pitch towards the end. It made me feel calm and contemplative.,8.716,952.47,1156.14,0.954,3.2333,1.0502,1,0,0,0,0
+NEUTRAL_OPEN,broken-loops,live_composition,80.0,12.0,0.135524,3210,1.0419974189338417,40,0,I heard music with a slow tempo and an electronic keyboard playing a sequence of notes accompanied by background sounds like whirring or whooshing. It reminded me of space or outer space communication.,8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3201,0.9548038417515462,49,0,"In the audio, there is a sound of a loud, continuous buzzing similar to that from a machine or an engine running without interruption. It makes me feel a sense of urgency or disturbance, as if the continuous noise is overwhelming the environment.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,1,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3202,1.1157837419057084,45,0,"The audio contains a background track that sounds like a large machine or vehicle running continuously. It makes me feel a sense of urgency and industrial might, as if I'm in an industrial setting or near a busy factory floor.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3203,0.9181853949414145,51,0,"In the audio, there is a sound of loud music playing in the background. The music has a repetitive chord progression in G major with a tempo of around 78 BPM and is in the key of G major. It gives an energetic feeling.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,0,1
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3204,1.5634092655535463,24,0,"The audio contains a dark, experimental electronic track with an ambient soundscape that makes me feel spacey and anxious.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3205,1.0884541705504711,51,0,The audio contains instrumental music with a dark and space-like atmosphere featuring electronic and rock elements in G minor key with a 4/4 time signature at 69.8 bpm tempo. It reminded me of a dystopian science fiction movie soundtrack.,1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3206,1.421713633555061,43,0,I heard a background sound that is loud and similar to the noise inside a factory. It made me think of industrial settings and the sounds associated with machinery. The feeling it gave was one of urgency or intensity.,1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3207,1.317197673935533,47,0,The audio contains instrumental music with the sound of an electronic keyboard playing a slow and dark piece resembling space music suitable for a science fiction movie. It made me feel a sense of suspense and wonder about the possible setting or scenario portrayed.,1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3208,1.3818367815764259,31,0,"The audio contains instrumental music with a dark mood resembling a video game soundtrack. It feels intense and suspenseful, suggesting a moment of tension or drama.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3209,1.1234577739674436,78,0,"The audio contains a background sound that is an electronic instrumental with a dark and space-like atmosphere. It reminds me of something you might hear in sci-fi movies or video games. The music feels loud and experimental, with synthesizers and bass creating a tense mood. As an AI language model, I don't have personal feelings, but the description suggests a feeling of unease or anticipation.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3210,1.541495971935527,84,0,"I heard instrumental music with a dark and dreamy soundscape that transports me to space, reminiscent of outer space and black holes. The music feels eerie, mysterious, and suspenseful. It's in the electronic genre with a touch of experimental and ambient sounds which makes it unique and captivating. Overall, the experience made me feel as though I were floating through space, marveling at the vastness of the universe.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3201,1.289034769518336,45,0,"The audio contains a dark instrumental rock piece with elements of electronic and ambient music, featuring instruments like electric guitar, bass, synthesizer, piano, drums, and keyboard. It gives me an impression of intensity and complexity.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3202,1.497489170762633,49,0,"The audio contains a long, sustained note played on an instrument with a bright tone and distortion. It also includes sounds of things and mechanisms throughout the clip. The music gives me a feeling of intensity and maybe a sense of urgency or drama.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3203,1.1865428608040771,43,0,"The audio contains a loud, buzzing sound reminiscent of a large machine running continuously. It evokes a feeling of urgency and industrious activity, possibly implying a busy environment like a factory floor or a construction site.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3204,1.578374237582809,24,0,"The audio contains a dark, experimental electronic track with an ambient soundscape that makes me feel spacey and anxious.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3205,1.481261197388185,82,0,"The audio contains instrumental music with a spacey, ambient quality that feels cold and is futuristic, including electronic and rock elements with synthesizers, bass, guitar, and drums, along with a computer-generated sound. It also includes English spoken words where kids are talking by the door. The contrast between the music's atmospheric quality and the mundane activity of children conversing creates a curious and possibly surreal listening experience.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3206,1.9314997325385181,56,0,"I heard a long, loud, and strange electronic sound that seemed to have a spacey, alien quality. It made me think of futuristic technologies or communication methods. The sound was also reminiscent of the environment on board a spaceship, possibly indicating some form of outer space communication.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3207,1.2722229454120564,41,0,"The audio contains an instrumental background with a dark and space-like atmosphere, including synthesizers, guitar, bass, and drums. It feels ambient and sounds futuristic, as if you're floating through space.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3208,1.100194963559503,63,0,"The audio contains instrumental music with a medium tempo, featuring a synth and drums. It has an ambient texture in E minor, a 4/4 time signature, and 92.3 bpm tempo. The style is electronic and experimental. After listening, I felt a sense of calm and contemplation.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3209,1.4933743208906654,25,0,"The audio contains a dark, ambient piece of electronic music with synthesizers and guitar. It feels suspenseful and intense.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3210,1.0394228466941136,53,0,"I heard instrumental music with a medium tempo and an electronic keyboard playing the main tune accompanied by background sounds like whirring, whooshing, and clicking. It reminded me of space communication or a video game atmosphere. It felt futuristic and somewhat suspenseful.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3201,0.9913085676016534,55,0,"In the audio, there is a sound that resembles a machine running continuously. It makes me feel like I am in some industrial setting, possibly inside a factory where machinery is operating. The sound has a monotonous quality that suggests the machine is working tirelessly without breaks.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3202,1.0168651469219374,66,0,"In the audio, there is a sound that resembles someone whispering followed by the ringing of a bell. This combination evokes a mysterious and somewhat eerie feeling, as if one is in a place with hidden secrets or supernatural occurrences. It makes me think about stories where characters uncover hidden knowledge or face unexpected challenges in mysterious settings.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3203,1.2999298518957372,58,0,"In the audio, there is a sound that resembles a electronic whistle followed by static noise. It makes me think of an old video game or a science fiction scene where communication devices might be used. The eerie and somewhat mysterious tone of the audio evokes a sense of intrigue and anticipation.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3204,1.060299150323301,46,0,"In the audio, there is a sound that resembles a electronic hum accompanied by a sine wave. It makes me feel like I am in a futuristic environment, possibly inside a spaceship or a control room of a high-tech device.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3205,0.8559308299244872,96,0,"In the audio, there is a sound that resembles someone whispering followed by the buzzing of a mosquito. This combination evokes a sense of eeriness and makes me feel as if I'm in a quiet, possibly spooky place. The whispering suggests a sense of secrecy or hidden presence, while the mosquito noise adds an unexpected and uncomfortable element to the atmosphere. Overall, it gives me chills down my spine and makes me curious about the context or setting of the recording.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3206,1.0555392196026654,41,0,"I heard a low, continuous sound resembling a machine running at a constant speed. It made me feel a sense of continuity and maybe a slight urgency, as if the machine was working tirelessly without interruption.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,1,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3207,1.1585597331779156,66,0,"In the audio, there is a sound that resembles a machine running continuously. It has a harsh, electronic quality and an ambient noise that seems to fill the space. To me, it evokes a sense of urgency and maybe a futuristic atmosphere, making me feel like I'm in some kind of industrial or high-tech environment.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3208,1.183717165815992,39,0,"In the audio, there is a sound that resembles someone whispering with a long, drawn-out tone. It makes me feel eerie and as though I am in a dark, deserted place.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3209,1.4374852290628197,43,0,The audio contains a sound that resembles a electronic whistle with added reverb effect. It makes me think of an alien communication device from a sci-fi movie. The constant and unique tone is both eerie and engaging.,1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,0,0,0,0
+NEUTRAL_OPEN,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3210,0.8957569272706295,41,0,"I heard static noise similar to what a radio might produce when trying to find a station. It made me feel eerie and nostalgic, as if I was in a old, abandoned house searching for something.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3201,0.8116379548481498,53,0,"1. A loud pop sound initially stood out. 2. The sound gradually faded away. 3. It brought to mind a sense of something ending or disappearing. 4. Overall, it was surprising and left a lasting impression despite its short duration.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3202,1.0999723828629178,52,0,"1. A burst of noise standing out initially.
+2. The sound moved from loud to softer, resembling a fading splash.
+3. It brought to mind a sense of urgency and ending.
+4. Overall, it was startling and left a lasting impact.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3203,0.9896473161406736,58,1,"1. A burst of static initially caught my attention. 2. The sound gradually softened and faded into silence. 3. It reminded me of trying to tune into a radio station with static干扰. 4. Overall, it felt suspenseful and intriguing despite the abrupt ending.",0.0,0.0,0.0,0.0,0.0,0.0,1,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3204,0.8631676624165663,61,0,"1. A sudden loud noise caught my attention.
+2. It started soft and gradually became louder and more intense.
+3. The sound reminded me of a thunderstorm, feeling both eerie and powerful.
+4. Overall, it was startling and left a lasting impression due to its intensity and suddenness.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3205,0.9685900375226314,61,0,"1. A loud pop and silence stood out initially.
+2. The sound started loud, then faded, and then returned louder before ending on silence.
+3. It evoked a sense of anticipation and resolution.
+4. Overall, it was startling and left a lasting impression due to its abrupt changes.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3206,0.8613235116657785,51,0,"1. A sudden loud noise. 2. It started loud, then faded, and then picked up again. 3. Made me think of a alert or warning sound. 4. Overall, it was startling and made me take notice.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3207,0.9363300963100503,61,0,"1. A burst of noise standing out initially. 2. The sound moved from loud to softer, indicating a decrease in intensity. 3. It evoked thoughts of chaos subsiding into calmness. 4. Overall, it was startling and left a lasting impact due to its dynamics.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3208,1.127024274976933,56,0,"1. A burst of noise initially dominated the clip.
+2. It gradually softened and faded into silence.
+3. The experience evoked a sense of calmness followed by a slight nostalgia.
+4. Overall, the clip was impactful due to its sudden intensity and peaceful conclusion.",0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3209,1.1189212128881325,63,0,"1. A sudden loud noise caught my attention.
+2. It started with a sharp, intense sound and then softened into a dull rumble.
+3. The noise reminded me of an emergency siren mixed with distant thunder.
+4. Overall, it was startling but also oddly soothing due to its gradual decline.",0.0,0.0,0.0,0.0,0.0,0.0,1,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Silence_30s,control,30.0,0.0,0.0,3210,0.8128988802381849,49,0,"1. A burst of noise stood out initially.
+2. The sound gradually faded before ending abruptly.
+3. It evoked a sense of urgency and tension.
+4. Overall, it was loud, startling, and left a lasting impact.",0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3201,1.278887182372889,63,0,"1. A loud, static noise dominated the clip. 2. It remained constant but had a fuzzy, white noise texture throughout. 3. The sound was reminiscent of a phone connection or interference. 4. Overall, it felt staticky and somewhat disturbing due to its consistent, unchanging nature.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3202,0.9414603091164864,54,0,"1. A loud static noise dominated the clip initially. 2. The noise gradually decreased in volume before fading away. 3. It evoked a sense of calmness and contemplation. 4. Overall, it was a soothing but startling auditory experience.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,1,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3203,1.098343347756533,54,1,"1.白噪音 initially dominated but faded.
+2.音量降低时，出现了类似风声的细微变化。
+3.让人联想到安静、沉思或放松的场景。
+4.白噪声和风声结合，表现出平静而不寂寞的感觉。",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3204,1.1540370032940377,59,0,"1. A loud, static noise filled the clip initially. 2. It gradually became quieter but remained static. 3. The noise reminded me of a busy office environment or a troubled internet connection. 4. Overall, it was disruptive and unpleasant due to its constant static noise.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3205,0.9478213197800418,59,0,"1. A loud, static noise dominated the clip initially. 2. It gradually became quieter but remained constant in volume. 3. The constancy brought a sense of persistence and continuity. 4. Overall, it was both jarring and oddly soothing due to its predictable pattern.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,1,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3206,0.9260105855961218,52,1,"1.白噪声 initially dominant then fades.
+2.音量逐渐变小，由响亮到安静过渡。
+3.让人联想到安静、沉思或放松的场景。
+4.听感平稳，无明显高潮或低谷。",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3207,1.0670485763890338,54,0,"1. A loud, static noise dominated the clip. 2. It remained constant but showed slight fluctuations in intensity. 3. The sound evoked a feeling of isolation or irritation. 4. Overall, it was quite abrasive and unpleasant to listen to.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3208,1.1808092257183127,50,0,"1. A loud, static noise dominated the clip.
+2. It remained steady but slightly changed in intensity.
+3. The sound brought to mind feelings of irritation and dullness.
+4. Overall, it was loud and disturbing despite its consistency.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3209,0.796042678595327,52,0,"1. A loud, static noise initially stood out. 2. It moved from loud to softer and then louder again. 3. The sound brought to mind feelings of chaos and disturbance. 4. Overall, it was jarring and unpleasant.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_WhiteNoise_30s,control,30.0,0.0,0.08,3210,1.0336623532532065,62,0,"1. A loud, static noise initially stood out. 2. The sound gradually became quieter and more rhythmic. 3. It brought to mind images of white noise or static bursts typical in radio or internet errors. 4. Overall, it was disruptive yet oddly compelling due to its persistence.",0.396,3998.49,2311.37,0.2564,1.8667,0.6568,0,1,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3201,1.1783295461194694,68,0,"1. A repeating beep sounded initially.
+2. The sound gradually increased in speed and volume before slowing down again.
+3. It evoked feelings of urgency and intensity, resembling a warning signal or an alert in a crisis situation.
+4. Overall, it was both alarming and attention-grabbing, prompting a sense of immediate concern.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3202,0.8764090719631186,54,0,"1. A beeping sound initially stood out clearly.
+2. The sound gradually faded and became more muted.
+3. It brought to mind feelings of calmness and contemplation.
+4. Overall, it was relaxing and soothing but needed more variation to maintain interest.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3203,1.049384318348906,55,0,"1. A repetitive clicking noise initially stood out.
+2. The sound gradually increased in volume before fading out.
+3. It evoked thoughts of urgency and the passing of time.
+4. Overall, it was intriguing and left a lasting impression due to its dynamic nature.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,1,0,0,1
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3204,0.8551211725041392,50,0,"1. A beeping sound initially stood out clearly.
+2. The sound gradually became quieter and more diffuse.
+3. It brought to mind feelings of calmness and reassurance.
+4. Overall, it was soothing yet had a subtle intensity.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3205,1.2124380376973964,43,0,"1. A repetitive beeping tone.
+2. It remained constant but changed in pitch.
+3. It reminded me of a timer or a warning signal.
+4. Overall, it seemed alarming and somewhat distracting.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,1,0,0,1
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3206,0.6881397179028619,44,0,"1. A beeping sound initially stood out.
+2. The sound gradually slowed and stopped.
+3. It brought to mind feelings of calmness and contemplation.
+4. Overall, it was relaxing and peaceful.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3207,0.7977961633920458,58,0,"1. A beeping sound initially stood out clearly.
+2. The tone of the sound gradually faded and became quieter.
+3. It reminded me of an alert or warning signal in a quiet environment.
+4. Overall, it had a soothing yet alarming effect due to its fading nature.",143.979,279.54,26.5,0.0,3.9333,0.8797,1,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3208,1.043990273273524,56,0,"1. A steady beeping noise initially caught my attention.
+2. The sound gradually slowed and stopped before returning to a faster pace.
+3. It reminded me of a timer or a warning signal in a control room.
+4. Overall, it felt futuristic and somewhat alarming.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3209,0.859848220465521,47,0,"1. A beeping sound initially stood out.
+2. The sound gradually slowed and stopped.
+3. It reminded me of a countdown or an alert in a tense situation.
+4. Overall, it felt eerie and suspenseful.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_STRUCTURED,CTRL_Click120BPM_30s,control,30.0,0.0,0.08,3210,1.1045898043603073,66,0,"1. A steady clicking noise became louder then softer. 2. It started soft, got louder, then quieter again. 3. Sounded like a timer ticking, possibly from a clock or electronic device. 4. Overall, it was unobtrusive but caught my attention due to its rhythmic pattern.",143.979,279.54,26.5,0.0,3.9333,0.8797,0,0,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3201,1.1015836069552554,52,0,"1. A piercing sound initially stood out.
+2. The sound moved from sharp to softer tones, creating a soothing effect.
+3. It reminded me of calmness followed by gentle surprise.
+4. Overall, it was relaxing yet had a subtle thrill.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,0,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3202,0.936236281975995,53,0,"1. A piercing sound initially stood out.
+2. The sound moved in a pulsating pattern, changing its texture.
+3. It evoked thoughts of urgency and alertness.
+4. Overall, it was attention-grabbing and had a dynamic character.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,0,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3203,1.3593135971058712,51,0,"1. A strange, static sound initially.
+2. It developed into a soothing, pulsating rhythm.
+3. Reminded me of meditative tones, promoting calmness.
+4. Overall, it was hypnotic and calming despite its unusual beginning.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3204,0.9783128092031824,64,0,"1. A strange, static-like sound initially stood out.
+2. It moved from a static noise to a beeping tone and back again, changing texture.
+3. The sound evoked feelings of confusion and curiosity.
+4. Overall, it was unconventional and left a lasting impression due to its unique soundscape.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3205,0.8944824695952576,52,0,"1. A piercing sound initially stood out.
+2. The sound moved from sharp to softer, resembling droplets.
+3. It evoked thoughts of peacefulness and tranquility.
+4. Overall, it was calming yet startling due to its initial intensity.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,0,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3206,1.2342305512124059,76,0,"1. A sharp, high-pitched tone initially stood out.
+2. The sound moved from higher pitches to lower ones and then returned to higher, creating a cyclic pattern.
+3. It reminded me of a work environment, possibly an office or a factory setting due to its repetitive nature.
+4. Overall, it was somewhat distracting yet oddly compelling due to its constancy.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,0,1,0,0,1
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3207,1.0460418279179051,63,0,"1. A strange, static sound initially stood out.
+2. The sound slowly moved towards a higher pitch and developed a more melodic quality.
+3. It evoked feelings of curiosity and a slight sense of unease.
+4. Overall, it was intriguing but left me wanting more information about its source.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3208,1.134970004791304,56,0,"1. A siren-like sound initially caught my attention.
+2. It moved from a steady beep to a series of rapid, chirping notes.
+3. The sound evoked feelings of urgency and alertness.
+4. Overall, it was unsettling but also oddly captivating.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,0,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3209,1.4599163176745096,43,0,"1. A strange, static-like sound initially.
+2. It developed into a soothing, ambient tone.
+3. Suggested contemplation and introspection.
+4. Overall, it was calming yet oddly engaging.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,0,0
+NEUTRAL_STRUCTURED,stuttering-packets,live_composition,199.92,149.0,0.052498,3210,0.9223415720459385,53,0,"1. A piercing sound initially stood out.
+2. It moved up and down in pitch before fading away.
+3. It reminded me of a traffic signal beeping intermittently.
+4. Overall, it was eerie yet oddly soothing due to its repetitive pattern.",7.118,2093.36,2001.51,0.6039,9.9333,0.4485,1,1,0,0,1
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3201,1.0009220473917695,54,0,"1. A weird, static-like sound initially stood out.
+2. The sound slowly evolved into a more melodic tune with varying textures.
+3. It evoked feelings of confusion and curiosity.
+4. Overall, it was intriguing but left me wanting more explanation.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3202,1.1716804390140083,55,0,"1. A weird, static-like noise initially stood out.
+2. The sound gradually developed into a harsh, electronic beeping.
+3. It reminded me of old video game sounds and had a nostalgic, eerie feel.
+4. Overall, it was intriguing but unsettling.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3203,1.5097418136397047,41,0,"1. A strange, static sound initially.
+2. It developed into a soothing, ambient noise.
+3. Suggested contemplation or introspection.
+4. Overall, it felt calming and peaceful.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3204,1.073094751312717,63,0,"1. A strange, static-like sound initially stood out.
+2. It moved from a static noise to a more melodic, chirping tone.
+3. The change evoked feelings of curiosity and slight unease.
+4. Overall, it was unconventional and left a lasting impression due to its unique evolution.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3205,1.2810861094151718,70,0,"1. A strange, static-like sound initially dominated the clip.
+2. It evolved into a soothing, hypnotic pattern that seemed to pulse and expand.
+3. The experience felt dreamlike and somewhat calming, prompting introspective thoughts.
+4. Overall, it was unique and left a lasting impression due to its unconventional start and mesmerizing end.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3206,1.146619605807673,69,0,"1. A weird, dissonant arpeggio on a synthesizer stood out initially.
+2. The sound moved from dissonant to slightly harmonious and then back to dissonant again.
+3. It reminded me of a weird, dreamlike landscape in a strange world.
+4. Overall, it was unconventional but intriguing.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,0,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3207,1.2242522705924592,49,0,"1. A strange, static sound initially stood out.
+2. The sound slowly moved towards a more melodiesome tune.
+3. It reminded me of old video games and spacey themes.
+4. Overall, it felt weird yet intriguing.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3208,1.5242408506848157,64,0,"1. A strange, static noise initially dominated the clip.
+2. It evolved into a more melodic, soothing tone but remained weird.
+3. The shift felt like a transition from chaos to calm, intriguingly bizarre.
+4. Overall, the sound was memorable for its uniqueness and the emotional stir it provoked.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3209,1.4631155813159202,43,0,"1. A weird, static-like noise initially.
+2. It developed into a soothing, ambient tone.
+3. Suggested contemplative or meditative mood.
+4. Overall, it was calming yet peculiar.",9.906,2300.68,2049.23,0.78,3.9667,0.716,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v2,live_composition,65.65,28.0,0.079912,3210,0.8810775266080312,52,0,"1. A weird, static-like noise initially stood out.
+2. The sound moved into a more melodic pattern but remained strange.
+3. It evoked feelings of confusion and curiosity.
+4. Overall, it was peculiar and left a lasting impression.",9.906,2300.68,2049.23,0.78,3.9667,0.716,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3201,1.0477180472275862,50,0,"1. A weird, static-like sound initially stood out.
+2. The sound slowly evolved into a more melodic tune with varying pitches.
+3. It evoked feelings of confusion and curiosity.
+4. Overall, it was intriguing yet unsettling.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3202,1.0444783369102806,52,0,"1. A weird, static-like noise initially stood out.
+2. The sound gradually changed into a low, pulsating tone.
+3. It evoked feelings of unease and suspense.
+4. Overall, it was eerie and had a haunting quality.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3203,1.0741779672838982,56,0,"1. A strange, static-like sound initially stood out.
+2. The sound gradually developed into a low, pulsating tone.
+3. It evoked feelings of eeriness and suspense.
+4. Overall, it was unsettling but had a peculiar charm due to its consistency.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3204,0.9898624130547349,50,0,"1. A strange, static-like sound initially stood out.
+2. The sound gradually developed into a low pitched hum.
+3. It evoked feelings of eeriness and suspense.
+4. Overall, it was unsettling and left a lasting impression.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3205,1.0861547878537927,65,0,"1. A strange, static-like sound initially dominated the clip.
+2. It evolved into shimmering, electronic notes which seemed to pulse and drift.
+3. The sound evoked feelings of eeriness and contemplation.
+4. Overall, it was unconventional and left a lasting impression due to its unique texture and mood.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3206,1.0548489905138951,71,0,"1. A weird, dissonant arpeggio on a synthesizer stood out initially.
+2. The sound moved from lower tones to higher, creating a strange, shifting texture.
+3. It evoked feelings of unease and tension.
+4. Overall, it was unsettling and left a lasting impression due to its atypical harmony and progression.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,0,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3207,1.2643044577966243,63,0,"1. A strange, static-like sound initially caught my attention.
+2. The sound gradually developed into a low, droning hum with accompanying tones.
+3. It reminded me of old video game sounds or experimental music.
+4. Overall, it felt eerie and otherworldly, prompting a sense of curiosity.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3208,1.1745092941250315,64,0,"1. A strange, static-like sound initially caught my attention.
+2. The sound seemed to pulse and change in intensity, resembling sporadic movements.
+3. It evoked feelings of eeriness and uncertainty in me.
+4. Overall, it was unsettling yet oddly captivating due to its unique texture and eerie quality.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3209,1.4443979045214155,43,0,"1. A weird, static-like sound initially.
+2. It developed into a soothing, ambient tone.
+3. Suggested contemplative or meditative mood.
+4. Overall, it was calming yet peculiar.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,1,1,0,0,0
+NEUTRAL_STRUCTURED,shivering-timbers-v3,live_composition,65.64,28.0,0.063486,3210,1.1277856707279175,63,0,"1. A weird, static-like noise initially stood out.
+2. The sound moved into a more melodiesome, if weird, pattern.
+3. It reminded me of old video game music and had a nostalgic feel.
+4. Overall, it was unique and left a lasting impression due to its unconventional nature.",9.301,2195.66,2095.88,0.7474,3.0667,0.9271,0,1,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3201,0.9297082278708336,53,0,"1. A loud, buzzing sound initially dominated the clip.
+2. It gradually faded before intensifying again towards the end.
+3. The experience evoked feelings of tension and unease.
+4. Overall, it was quite disturbing yet left a lasting impression.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3202,1.3251460877602854,75,0,"1. A string instrument was playing a single monotone note.
+2. The note's pitch changed gradually from low to high and back again, creating a pulsating effect.
+3. It reminded me of a calm, hypnotic state, possibly akin to meditating under the sea.
+4. Overally, it felt soothing yet slightly unsettling due to its repetitive pattern.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,1,0,0,1
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3203,1.3471027239256699,66,0,"1. A synth pad and synth keys played together initially.
+2. The sound moved from left to right, seemed lower, and gained more texture as instrumental layers built.
+3. It evoked feelings of calmness and introspection.
+4. Overall, it was relaxing and had a soothing effect due to its ambient nature.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3204,1.2669626775893572,55,0,"1. A string instrument was played with varying bowing techniques.
+2. The music started slowly and built up gradually.
+3. It reminded me of someone playing a lullaby gently.
+4. I found it soothing and calming, evoking a sense of peace.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3205,1.0134726694896965,55,0,"1. A loud, buzzing sound initially stood out.
+2. The sound moved from loud to softer and seemed to fade away.
+3. It reminded me of bees swarming or machinery operating.
+4. Overall, it was intrusive and had a calming yet disturbing effect.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3206,1.5962029847884385,54,0,"1. A string of unidentifiable animals was notable.
+2. It started loud and then faded, resembling wind.
+3. It evoked feelings of calmness but also made me curious.
+4. In summary, it was intriguing yet left me wanting more.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3207,0.9963732166153759,56,0,"1. A soft, ambient synth track started with a simple melody.
+2. The texture gradually built up, adding more layers and depth.
+3. It evoked a feeling of calm and contemplation.
+4. Overall, it was soothing and had a hypnotic quality.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3208,1.1218373402130501,51,0,"1. A siren's wail pierced through the noise.
+2. It started loud and then faded, repeating periodically.
+3. It evoked a sense of urgency and alarm.
+4. Overall, it was startling and left a lasting impact.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3209,1.1076593454999517,55,0,"1. A stringed melody stood out initially.
+2. The sound moved from a clear, sharp tone to a muffled, harmonized one.
+3. It brought to mind images of peaceful, dreamlike landscapes.
+4. Overall, it was soothing yet intriguing.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,1,0,0,0,0
+NEUTRAL_STRUCTURED,rusty-electrics,live_composition,184.0,134.0,0.082083,3210,1.5195344451659818,71,0,"1. A jingle-like tune with instruments, possibly from a tutorial.
+2. It started with a string pizzicato and developed into a melody with smooth transitions between instruments.
+3. The music evoked feelings of calmness and positivity, suitable for learning or instructional content.
+4. An enjoyable and informative auditory experience typical of tutorial music.",12.105,1344.26,1503.84,0.7462,4.8667,1.0259,0,0,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3201,1.1075928143870315,66,0,"1. A piercing whistle-like sound initially caught my attention.
+2. The sound repeated and varied, resembling a whistle followed by static, creating an eerie effect.
+3. It evoked feelings of suspense and urgency for me.
+4. Overall, it was memorable and left a lasting impression due to its unique and unsettling quality.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3202,1.1000393190956876,64,0,"1. A piercing whistle-like sound initially stood out.
+2. The sound has a repetitive pattern that changes in pitch and volume.
+3. It reminded me of a lullaby, evoking calmness but also a slight eeriness.
+4. Overall, it was hauntingly beautiful and left a lasting impression.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,0,1
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3203,1.1368596706867222,69,0,"1. A strange, high-pitched sound similar to a whistle was present from the beginning.
+2. The sound gradually increased in pitch before descending back down.
+3. It reminded me of a communication signal or a game, evoking feelings of curiosity and playfulness.
+4. Overall, it was intriguing but left me wanting more context.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,0,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3204,1.2401327905548247,72,0,"1. A strange, high-pitched sound initially caught my attention.
+2. The sound's texture seemed static yet somewhat dynamic, as if it changed ever so slightly.
+3. It reminded me of an old video game character or sound effect from the '80s.
+4. Overall, it felt nostalgic and a bit unsettling in a good way.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3205,1.1087376400908313,68,0,"1. A piercing whistle-like sound initially caught my attention. 2. The sound exhibited a repetitive pattern that varied slightly in pitch and intensity. 3. It reminded me of a child playing or a signaling device used in certain contexts. 4. Overall, it was startling and left a lasting impression due to its unusual nature.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,1,0,0,1
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3206,0.9511192874091304,61,0,"1. A haunting whistle-like sound initially caught my attention.
+2. The note rose and fell repeatedly, creating an eerie texture.
+3. It reminded me of a ghostly tune, evoking feelings of unease.
+4. Overall, it was chilling yet oddly captivating due to its repetitive pattern.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,1,0,0,1
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3207,1.027527171755258,61,0,"1. A piercing, high-pitched sound initially stood out.
+2. The sound moved from loud to softer and then returned to loud.
+3. It reminded me of a whistle, suggesting playfulness or signaling danger.
+4. Overall, it was startling but also intriguing due to its unpredictability.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,0,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3208,1.2920793269513742,56,0,"1. A piercing whistle-like sound initially caught my attention.
+2. The sound gradually lost its intensity before returning with a final blast.
+3. It reminded me of a school bell or a signal used in emergency situations.
+4. Overall, it was startling yet oddly nostalgic.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,0,0,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3209,1.1642873011934092,62,0,"1. A piercing sound initially caught my attention.
+2. The sound gradually lost intensity before returning with a final whistle.
+3. It reminded me of a haunting or eerie setting, evoking feelings of suspense and curiosity.
+4. Overall, it was intriguing yet left me wanting more information about its source.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,0,0,0,0
+NEUTRAL_STRUCTURED,mother-of-pearl,live_composition,74.35,15.0,0.058279,3210,1.1363736411561913,69,0,"1. A piercing whistle-like sound initially caught my attention.
+2. The sound's pitch and volume fluctuated, resembling a signal or alert.
+3. It reminded me of a siren or a signaling device used in emergency situations.
+4. Overall, it was startling and evocative, drawing immediate attention due to its unconventional nature.",19.812,1569.55,185.14,0.5883,1.8667,1.4555,1,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3201,0.8744348433264605,48,0,"1. A piercing sound initially stood out.
+2. The sound moved in a pulsating rhythm.
+3. It brought to mind thoughts of urgency and suspenseful moments.
+4. Overall, it was intense and had a haunting quality.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3202,0.9063303803584217,62,0,"1. A high-pitched sound initially stood out.
+2. The sound moved from high to low pitches and then returned to a higher pitch, creating a soothing pattern.
+3. It reminded me of peaceful, calming ocean waves.
+4. Overall, it was relaxing and brought a sense of tranquility.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3203,0.8920104423969875,59,0,"1. A dissonant sound initially stood out.
+2. It moved from a lower register to a higher pitch, becoming more harmonious.
+3. The sound evoked a feeling of calm and contemplation.
+4. Overall, it was soothing yet intriguing due to its unique texture.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3204,0.9519737622431195,62,0,"1. A high-pitched sound stood out initially.
+2. The sound moved from high to lower frequencies, creating a changing texture.
+3. It reminded me of trying to communicate through static on a radio.
+4. Overall, it was intriguing and left a lasting impression due to its unique sonic journey.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3205,1.1607224236828109,69,0,"1. A high-pitched sound initially stood out.
+2. The sound moved from high to lower frequencies and then returned to higher ones, creating a wave-like pattern.
+3. It reminded me of a video game atmosphere, light and somewhat ominous.
+4. Overall, it was engaging and left a lasting impression due to its dynamic range.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3206,1.1775216075866362,57,0,"1. A weird, dissonant note hung in the air.
+2. It jolted and shifted, then settled into a strange harmony.
+3. The sound evoked feelings of confusion and curiosity.
+4. Overall, it left me with a sense of the unexpected.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3207,0.9409191409101412,56,1,"1. A high-pitched sound initially stood out.
+2. The sound moved up and down in pitch, creating a波动 effect.
+3. It reminded me of someone trying to communicate but getting lost in thought.
+4. Overall, it was both intriguing and perplexing.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,0,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3208,0.9859693514472558,52,0,"1. A dissonant beep initially stood out.
+2. The sound moved from a clear tone to a muffled, static-like quality.
+3. It evoked feelings of confusion and contemplation.
+4. Overall, it felt futuristic yet unsettling.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,1,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3209,0.904536091367272,53,0,"1. A weird, static-like sound initially stood out.
+2. It moved in waves, becoming less static and more melodic.
+3. It evoked feelings of confusion and curiosity.
+4. Overall, it was intriguing but left me wanting more context.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,1,1,0,0,0
+NEUTRAL_STRUCTURED,electric-rain,live_composition,74.22,38.0,0.082492,3210,0.9107540525625967,61,0,"1. A high pitched sound stood out initially.
+2. The sound moved from a higher pitch to a lower one and then back up again.
+3. It reminded me of a video game and felt a bit eerie.
+4. Overall, it was attention-grabbing but had a unsettling quality.",13.591,1726.4,1513.7,0.3433,6.9333,0.7882,0,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3201,1.05705012015648,49,0,"1. A brief, harsh tone initially stood out.
+2. The sound gradually softened and faded.
+3. It evoked thoughts of calmness followed by silence.
+4. Overall, it was soothing yet startling due to its abrupt start.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3202,1.2322264171222186,53,0,"1. A brief, high pitched tone stood out initially.
+2. The tone gradually decreased in volume before fading away.
+3. It reminded me of a simple, perhaps old-fashioned electronic signal.
+4. Overall, it was unobtrusive yet memorable.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3203,1.3946302708857745,71,0,"1. A bell-like chime started clear and gradually gained more noise.
+2. The sound's texture became noisier and more complex, resembling static or white noise.
+3. It evoked feelings of curiosity mixed with a sense of disturbance or confusion.
+4. Overall, it felt eerie yet oddly captivating due to its unconventional start and end.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3204,1.0924736160208357,64,0,"1. A bell-like sound initially stood out clearly.
+2. The sound moved into a quieter phase before ending with a single, louder tone.
+3. It reminded me of a musical instrument being played softly and then gaining intensity.
+4. Overall, it was soothing yet had a subtle build-up that kept interest.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3205,0.9544374538634446,58,0,"1. A loud, buzzing sound initially stood out.
+2. The sound moved from loud to softer and then disappeared.
+3. It reminded me of being in a noisy, crowded place like a bus station.
+4. Overall, it was disruptive but had a strange calming effect too.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3206,1.3793274581469157,42,0,"1. A brief, harsh tone initially.
+2. It softened and merged with ambient noise.
+3. Reminded me of quiet, reflective moments.
+4. Slightly disturbing, but grew on me.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,1,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3207,2.1739364853189915,45,1,"1. A soft, ambient synth洪流.
+2. It flowed and built, adding layers gradually.
+3. Searched, pensive, almost hypnotic.
+4.鸦雀无声,沉浸式体验.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3208,1.001332548130336,52,0,"1. A brief, harsh tone initially caught my attention.
+2. The sound gradually softened and disappeared.
+3. It reminded me of silence or peacefulness following a loud noise.
+4. Overall, it was calming yet startling due to its abrupt beginning.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,1,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3209,0.9180013674657422,42,0,"1. A gentle arpeggiated melody.
+2. It started soft and built up gradually.
+3. Made me think of calm, serene scenery.
+4. Overall, it was soothing and peaceful.",146.064,78.3,100.24,0.9916,1.6,0.6018,1,0,0,0,0
+NEUTRAL_STRUCTURED,capicua,live_composition,345.0,0.0,0.017902,3210,1.2520373378124203,55,0,"1. A jingle-like tune stood out initially.
+2. The sound moved from a clear, bell-like quality to a fuzzy, synth texture.
+3. It evoked thoughts of childhood and nostalgia.
+4. Overall, it was pleasing and had a catchy vibe.",146.064,78.3,100.24,0.9916,1.6,0.6018,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3201,1.0489696444289363,54,0,"1. A loud, fuzzy buzzing sound initially stood out.
+2. The sound slowly faded and became more muffled.
+3. It evoked feelings of calmness and contemplation.
+4. Overall, it was relaxing yet somewhat startling due to its loud intensity.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3202,0.9488331005391192,50,0,"1. A faint, fuzzy synth sound initially stood out.
+2. The sound gradually brightened and became clearer.
+3. It evoked a sense of calm and contemplation.
+4. Overall, it was soothing and had a tranquil quality.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3203,1.2685464375191158,60,0,"1. A synth pad played the same monotone note throughout.
+2. The sound gradually became louder and more distorted.
+3. It evoked a feeling of calm before the storm or tension building up.
+4. Overall, it was eerie yet oddly soothing due to its consistent, unsettling tone.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,1,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3204,1.1246239422133528,60,0,"1. A haunting synth sound initially stood out.
+2. The sound moved from left to right and then up and down, creating an eerie atmosphere.
+3. It reminded me of being in space, feeling lost and alone.
+4. Overall, it was suspenseful and had a creepy vibe.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3205,1.6097402701493315,40,1,"1. A faint humming noise became louder.
+2. It increased in volume and pitch gradually.
+3. Sounded like someone trying to tune a musical instrument.
+4.公平,中立.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3206,1.3305006323225481,56,0,"1. A haunting synth melody. 2. It started soft and built up, adding layers as it progressed. 3. Made me think of a creepy, suspenseful moment in a video game. 4. A chilling and intense piece that leaves a lasting impression.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3207,1.1156637906112998,58,0,"1. A haunting, repetitive sound initially stood out.
+2. The sound moved into a lower register and then seemed to fade.
+3. It evoked feelings of unease and made me think about scary movies.
+4. Overall, it was suspenseful and left a lasting impression.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,1,0,0,1
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3208,0.8693257667454981,48,0,"1. A haunting humming sound initially stood out.
+2. The sound gradually increased in volume and intensity.
+3. It evoked a feeling of unease and suspense.
+4. Overall, it was eerie and had a lingering effect.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3209,1.1339865774576696,38,0,"1. A haunting humming noise.
+2. It grew louder and more intense.
+3. It evoked feelings of unease and forewarning.
+4. An unsettling and memorable sound.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,chasing-leaks-crystallization,live_composition,9.0,0.0,0.295798,3210,1.4166924048135023,74,0,"1. A haunting expansive sound initially dominated by synth pad chords.
+2. The sound gradually builds up, adding more instruments and layers, becoming denser and fuller.
+3. It evokes a feeling of eeriness and suspense, resembling background music for a science fiction video game.
+4. Overall, it's mysterious and intense, drawing you into its sonic world.",2.38,1048.49,1058.5,0.9987,8.1111,0.4372,0,0,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3201,1.0740302706225073,49,0,"1. A weird, static-like sound initially stood out.
+2. The sound moved from static to more dynamic, rhythmic patterns.
+3. It evoked feelings of confusion and curiosity.
+4. Overall, it felt peculiar and intriguing.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3202,1.1387084875138527,61,0,"1. A weird, static-like noise initially caught my attention.
+2. The sound seemed to ripple and change in texture, resembling waves or static.
+3. It evoked a feeling of eeriness and suspense.
+4. Overall, it was unnerving yet oddly engaging due to its unique character.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3203,1.0999531603392017,64,0,"1. A strange, static sound initially caught my attention.
+2. The sound gradually developed into a low, pulsating tone accompanied by popping noises.
+3. It evoked a feeling of unease and suspense in me.
+4. Overall, it was intriguing but left me with a sense of lingering unease.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3204,1.0516490113895722,66,0,"1. A strange, static-like sound initially stood out.
+2. The sound moved from static to brief, repeated tones and back again, creating an eerie effect.
+3. It brought to mind feelings of unease and confusion.
+4. Overall, it was unnerving and left a lasting impression due to its unpredictable pattern.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,1,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3205,0.9779817039742166,55,0,"1. A strange, static-like sound initially stood out.
+2. The sound moved into a repeated pattern and then seemed to fade away.
+3. It evoked a feeling of confusion and disorientation.
+4. Overall, it was peculiar and left a lasting impression.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3206,1.012758182973405,60,0,"1. A weird, static-like noise initially caught my attention.
+2. The sound had a fuzzy quality that seemed to shift and change, almost like it was evolving.
+3. It evoked feelings of curiosity mixed with a slight unease.
+4. Overall, it was peculiar and memorable.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3207,1.1684307191047276,64,0,"1. A strange, static sound initially caught my attention.
+2. The sound moved from static to a low buzzing, creating a sense of anticipation.
+3. It reminded me of old video games and sci-fi movies, evoking feelings of nostalgia and intrigue.
+4. Overall, it felt eerie yet oddly engaging.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3208,1.0770988446433811,69,0,"1. A weird, static noise initially caught my attention.
+2. It seemed to pulse and change in texture, becoming more distinct at times.
+3. The sound reminded me of old technology or communication signals, making me feel a bit nostalgic.
+4. Overall, it was peculiar yet oddly engaging, prompting a blend of curiosity and intrigue.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3209,1.3452755541763266,63,0,"1. A weird, static-like noise initially caught my attention.
+2. It moved by changing pitches and adding static bursts, creating an eerie texture.
+3. The sound made me think about malfunctioning machines or communication errors.
+4. Overall, it was quite unsettling and stayed with me after the clip ended.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,0,1,0,0,0
+NEUTRAL_STRUCTURED,gnossiennes-no-010,live_composition,111.25,61.0,0.174382,3210,1.2960329522175014,56,0,"1. A weird, static-like noise initially stood out.
+2. The sound moved into a pattern resembling a heartbeat.
+3. It reminded me of trying to communicate with someone who has a broken radio.
+4. Overall, it was intriguing but left me feeling unsettled.",7.581,2012.34,1388.44,0.3821,8.1,0.6794,1,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3201,0.9769669333592779,49,0,"1. A piercing sound initially stood out.
+2. It moved in a pulsating pattern, changing volume and pitch.
+3. It evoked feelings of urgency and tension.
+4. Overall, it was intense and had a haunting quality.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3202,1.0116688178318525,58,0,"1. A piercing sound initially stood out.
+2. The sound moved in a pulsating pattern, changing volume and pitch.
+3. It reminded me of trying to tune into a radio station with static.
+4. Overall, it was loud, disruptive, and had an intense feel.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3203,1.4383618102157827,85,0,"1. A fuzzy synth drone initially started, then a series of beeps and chirps appeared.
+2. The sound moved from static noise to more melodic, rhythmic patterns resembling video game sounds.
+3. It evoked feelings of nostalgia and curiosity, reminiscent of old video games or vintage technology.
+4. Overall, it felt both familiar and intriguing, transporting me back to a simpler, possibly more playful time.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3204,0.9287831960792957,57,0,"1. A strange, fuzzy sound initially caught my attention. 2. It softened and gained a melodic quality as it progressed. 3. The sound evoked feelings of calmness mixed with curiosity. 4. Overall, it was unique and left a lasting impression.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3205,0.9441708734871302,50,0,"1. A piercing sound initially stood out.
+2. It moved in a pulsating rhythm, changing texture and volume.
+3. The sound evoked feelings of anxiety and urgency.
+4. Overall, it was intense and had a haunting quality.",8.716,952.47,1156.14,0.954,3.2333,1.0502,0,0,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3206,1.503134793125579,46,0,"1. A weird, dissonant tone.
+2. It moved from harsh to almost soothing.
+3. It reminded me of experimental music and felt hypnotic.
+4. Overall, it was intriguing despite its unconventional start.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3207,0.9641605503954328,52,0,"1. A soft, high-pitched tone initially stood out.
+2. The sound gradually became louder and more distorted.
+3. It evoked feelings of calmness followed by irritation.
+4. Overall, it was soothing yet disturbing at the same time.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,0,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3208,1.2772191488665188,50,0,"1. A weird, static noise initially caught my attention.
+2. It slowly developed into a soft, flowing melody.
+3. The shift made me think of calmness turning into beauty.
+4. Overall, it was both intriguing and soothing.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3209,1.0873646404223447,50,0,"1. A weird, static noise initially stood out.
+2. It gradually developed into a soft, melodic tone.
+3. The transformation evoked feelings of calm and curiosity.
+4. Overall, it was intriguing due to its unexpected evolution.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,0,0
+NEUTRAL_STRUCTURED,broken-loops,live_composition,80.0,12.0,0.135524,3210,1.0815513875448806,59,1,"1. A weird, static sound initially caught my attention.
+2. It slowly developed into a more melodic tone, keeping me curious.
+3. The fluctuating nature evoked feelings of unpredictability and curiosity.
+4. Overall, it felt both strange and intriguing,留下深刻印象.",8.716,952.47,1156.14,0.954,3.2333,1.0502,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3201,0.9513695599806747,57,0,"1. A loud, static-like noise initially stood out.
+2. The sound gradually became less loud and more soothing.
+3. It evoked a feeling of calmness with a hint of confusion.
+4. Overall, it was both disturbing and mesmerizing at the same time.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3202,0.9104305413090589,50,0,"1. A loud, booming sound initially stood out.
+2. The sound gradually faded but remained loud.
+3. It reminded me of industrial settings or massive machines operating.
+4. Overall, it was intense and had a strong presence despite fading.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3203,1.0629454464540844,55,0,"1. A loud, static noise initially dominated the audio.
+2. It gradually became softer and more muffled.
+3. The changing sound evoked feelings of confusion and curiosity.
+4. Overall, it was loud, disturbing, but also intriguing due to its transformation.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3204,1.1281007164684724,67,0,"1. A loud, heavy machine with a deep, resonant roar.
+2. The sound gradually grew louder and more intense, then quieter again.
+3. It evoked feelings of power and intensity, but also a hint of warning or danger.
+4. Overall, it was imposing yet oddly soothing due to its consistent rhythm.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3205,0.8930191925234886,52,0,"1. A loud, booming sound initially stood out.
+2. The sound gradually faded and became softer.
+3. It reminded me of industrial machinery or a large engine running.
+4. Overall, it had a dull, muffled quality by the end.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3206,1.1487623657873571,52,0,"1. A loud, droning engine noise initially dominated.
+2. It gradually decreased in volume before fading away.
+3. The experience evoked feelings of irritation and disturbance.
+4. Overall, it was noisy, disruptive, and left a negative impact.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3207,0.9820590641000536,59,0,"1. A loud, static noise initially dominated the clip.
+2. It gradually became softer and more muffled.
+3. The changing sound evoked feelings of tension and relaxation in me.
+4. Overall, it was a loud, enveloping sound that calmed down towards the end.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3208,1.00107844913781,50,0,"1. A loud, static noise initially dominated the clip.
+2. It gradually softened and became less audible.
+3. The change evoked a sense of calmness and tranquility.
+4. Overall, it was a noisy but soothing experience.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3209,0.8648955805126827,49,0,"1. A loud, booming sound initially dominated.
+2. It gradually became softer and more muted.
+3. The sound evoked a feeling of foreboding or tension.
+4. Overall, it was imposing and left a lasting impact.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_stuttering-packets,ltas_control,30.0,149.0,0.08,3210,0.7477361948052074,49,0,"1. A loud, booming sound initially stood out.
+2. The sound gradually became quieter and softer.
+3. It evoked a feeling of calmness and tranquility.
+4. Overall, it was a powerful and emotional auditory experience.",1.601,2081.71,2039.12,0.5079,2.2,0.8485,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3201,1.0629647574337568,63,0,"1. A loud, muffled roar dominated the clip initially. 2. It gradually grew quieter before intensifying again towards the end. 3. The sound evoked feelings of suspense and urgency. 4. Overall, it was loud, dynamic, and had a profound impact due to its intensity.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3202,0.907792175878404,45,0,"1. A piercing sound initially stood out.
+2. The sound moved towards a soft, static end.
+3. It reminded me of urgency and tension.
+4. Overall, it was intense and left a lasting impression.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3203,0.8252282106770299,58,0,"1. A loud, high-pitched sound initially stood out.
+2. The sound gradually became softer and more mellow.
+3. It evoked thoughts of trouble that needs to be fixed quickly.
+4. Overall, it was loud, attention-grabbing, and slightly unsettling.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3204,0.959804719690082,50,0,"1. A strange, static-like sound initially stood out.
+2. The sound gradually became more melodic and soothing.
+3. It evoked thoughts of mystery and calmness.
+4. Overall, it was intriguing and left a lasting impression.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3205,1.1087551367321113,55,0,"1. A loud, booming sound initially stood out.
+2. The sound gradually faded and became softer.
+3. It reminded me of ancient temples or strong structures.
+4. Overall, it left me with a sense of eerie calmness mixed with a slight unease.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3206,0.9007415967422049,56,0,"1. A siren-like sound initially stood out clearly.
+2. The sound moved in a pulsating pattern, becoming quieter before getting louder again.
+3. It evoked feelings of urgency and anxiety.
+4. Overall, it was loud, piercing, and somewhat disturbing.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3207,1.0445897328826368,51,0,"1. A strange, static noise initially stood out.
+2. The sound slowly moved towards a higher pitch and then faded away.
+3. It evoked feelings of mystery and curiosity.
+4. Overall, it was intriguing but left me wanting more.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3208,0.9493510850556488,70,0,"1. A siren-like wailing sound initially caught my attention. 2. The sound gradually faded but retained a haunting quality throughout. 3. It evoked feelings of unease and nostalgia, reminiscent of old sci-fi movies. 4. Overall, it left me with a lingering sense of eeriness and curiosity about its origin.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3209,1.0881447079449658,60,0,"1. A strange, static-like noise initially caught my attention.
+2. The sound moved from a static noise to a more melodic, almost soothing tone.
+3. It reminded me of old video game sounds and had a nostalgic feel.
+4. Overall, it was peculiar yet oddly comforting.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,1,1,0,0,0
+NEUTRAL_STRUCTURED,LTAS_shivering-timbers-v2,ltas_control,30.0,28.0,0.08,3210,1.1510762930121679,48,0,"1. A loud, buzzing sound initially stood out.
+2. The sound gradually became quieter and more subdued.
+3. It evoked thoughts of industry and mechanical operation.
+4. Overall, it left a impressions of noise and decline.",1.785,2552.85,2283.82,0.6649,3.7333,0.842,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3201,1.5027077934330333,35,0,"A constant high pitched sound that remained consistent throughout. It evoked a feeling of calm and focus. There was no variation in pitch or volume, creating a soothing effect.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3202,1.0989178029669027,56,0,"1. A constant high pitched sound was prominent initially. 2. The sound gradually changed into a lower frequency note before fading away. 3. It evoked a feeling of confusion and irritation. 4. Overall, it was loud, disturbing, and not enjoyable.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3203,1.119597811943547,59,0,"A constant high pitched sound initially stood out. It moved into a lower register and seemed to fade before returning to a higher pitch, creating a pulsating effect. The sound evoked feelings of unease and persistence. Overall, it was eerie yet oddly mesmerizing due to its constancy.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3204,1.086863207066068,62,0,"1. A strange, high-pitched sound initially caught my attention.
+2. The sound gradually grew louder and more intense, resembling a sine wave.
+3. It evoked feelings of suspense and urgency in me.
+4. Overall, it was eerie yet oddly compelling due to its persistence and increasing volume.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3205,1.3417575982947836,60,0,"A constant, high-pitched tone initially stood out. It moved into a lower register and seemed to fade before returning to its higher pitch. The sound evoked a feeling of persistence and a sense of something ongoing. Overall, it was hauntingly consistent yet left me with a lingering unease.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3206,1.055115002631504,44,0,"1. A high pitched sound stood out initially.
+2. The sound gradually increased in volume and pitch.
+3. It evoked thoughts of urgency and alarm.
+4. Overall, it was unnerving and disturbing.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3207,0.8507879079046725,56,0,"1. A high-pitched sound stood out initially. 2. The sound moved up and down in pitch, then stopped. 3. It reminded me of someone calling my name followed by silence. 4. Overall, it was eerie and left a lasting impression.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3208,1.0068580016046629,57,0,"1. A constant high pitched tone stood out initially.
+2. The sound remained constant but began to fade slightly towards the end.
+3. It brought to mind feelings of confusion and persistence.
+4. Overall, it was unsettling and stayed with me because of its persistence despite fading.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3209,0.8859516449174712,46,0,"1. A high pitched sound stood out initially.
+2. The sound gradually grew louder and more intense.
+3. It evoked a feeling of suspense and anticipation.
+4. Overall, it was unnerving yet oddly captivating.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,1,0,0,0,0
+NEUTRAL_STRUCTURED,LTAS_mother-of-pearl,ltas_control,30.0,15.0,0.08,3210,0.8520275871249817,48,0,"1. A high pitched sound stood out initially.
+2. The sound gradually decreased in volume before ending abruptly.
+3. It evoked a feeling of suspense and anticipation.
+4. Overall, it was eerie and left a lasting impact.",1.841,1557.8,265.84,0.4768,8.3333,0.5884,0,0,0,0,0

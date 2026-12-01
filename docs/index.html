@@ -1284,22 +1284,36 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 04 &middot; now</p>
+              <p class="act-tag">Act 04 &middot; closed bracket</p>
               <p class="act-where">Mid-session &amp; M4RMC-01</p>
             </div>
             <div>
               <h3>Breaking mid-session ruts &amp; musical communication</h3>
               <p class="lead">
-                Returning mid-session after a 3-turn rut (<code>M4R-19</code>, <code>M4R-24</code>, <code>N=20</code>/arm), 15 seconds of <em>Shivering Timbers v2</em> beat both text nudges (Holm <code>p=0.0012</code>) and an amplitude-matched noise-vocoded rhythm mirror (Holm <code>p=0.0164</code>), replicated 2-for-2 across independent seeds. Next in Division 02: <strong>M4RMC-01 &middot; The Rhythmic Handshake</strong>, testing whether constrained musical signals can actually coordinate agents without text.
+                Returning mid-session after a 3-turn rut (<code>M4R-19</code>, <code>M4R-24</code>, <code>M4R-26</code>, <code>N=20</code>/arm), 15 seconds of <em>Shivering Timbers v2</em> beat both text nudges (Holm <code>p=0.0012</code>) and an amplitude-matched noise-vocoded rhythm mirror (Holm <code>p=0.0164</code>), replicated 2-for-2 across independent seeds. In Division 02, our pilot <strong>M4RMC-01 &middot; The Rhythmic Handshake</strong> hit <code>50%</code> 4-way zero-text coordination vs. <code>16.7%</code> control (<code>100%</code> 2-way).
               </p>
-              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_v_runs/kaggle_qwen2_audio_v1" target="_blank" rel="noopener">M4R-19 &ndash; M4R-24 (closed bracket)</a> &middot; Upcoming: M4RMC-01</p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_v_runs/kaggle_qwen2_audio_v1" target="_blank" rel="noopener">M4R-19 &ndash; M4R-24</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4rmc01_rhythmic_handshake/gemini_3_1_flash_lite_v1" target="_blank" rel="noopener">M4RMC-01 pilot</a></p>
+            </div>
+          </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 05 &middot; now</p>
+              <p class="act-where">M4R-29 &ndash; M4R-32</p>
+            </div>
+            <div>
+              <h3>High-N scaling &amp; validating blind listener interviews</h3>
+              <p class="lead">
+                Scaling to <code>5,757</code> controlled runs: our 3-domain sweep (<code>M4R-29</code>, 1,800 trials) confirmed live music beats text nudges (Holm <code>p=0.0020&ndash;0.0288</code>) while revising the rhythm-mirror gap to an honest null at <code>N=300</code>; <code>M4R-30</code> mapped 20 tracks against acoustic features. Then, in our qualitative self-report track (<code>M4R-31</code> &rarr; <code>M4R-32</code>, 1,240 interviews), we caught a flaw in our own &ldquo;be blunt&rdquo; interview prompt, fixed it with neutral phrasing, and proved the model genuinely tracks individual live works over silence, white noise, and rigid clicks (Holm <code>p=0.0012&ndash;0.0048</code>)&mdash;drawing <code>60%</code> vs. <code>33%</code> positive reactions over spectrum-matched LTAS noise twins while reporting the LTAS embedding-distance tie honestly.
+              </p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r31_runs/kaggle_qwen2_audio_v1/m4r31_grounded_theory.md" target="_blank" rel="noopener">M4R-31 Grounded Theory</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r32_runs/kaggle_qwen2_audio_v1/m4r32_summary.md" target="_blank" rel="noopener">M4R-32 Validation &amp; LTAS</a></p>
             </div>
           </article>
         </div>
 
         <div class="honest-box">
           <p>
-            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> many early trials used one open 7B audio model with small seed counts, and we preserve every null and failure&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), and a scaled co-listening reversal (<code>M4R-27</code>). Never generalize from one recording to music as a whole.
+            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>5,757</code> controlled trials, we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), and the LTAS embedding-distance tie (<code>M4R-32</code>). Never generalize from one recording or one model to music as a whole.
           </p>
           <a class="btn-outline" style="border-color:var(--orange); color:var(--orange);" href="https://github.com/luchtan-GIT/m4r-data/issues/49" target="_blank" rel="noopener">Submit a replication &rarr;</a>
         </div>

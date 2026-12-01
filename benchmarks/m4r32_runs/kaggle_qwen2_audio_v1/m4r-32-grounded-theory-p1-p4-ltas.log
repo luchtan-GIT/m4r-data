@@ -1,0 +1,154 @@
+[{"stream_name":"stderr","time":11.470698986,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.470776489,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.470784246000001,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.470788565,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.153798152,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.15382434,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.153829136,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.153833095,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":94.466185188,"data":"Loaded stuttering-packets               dur= 199.9s win_start=149.0s raw_rms=0.05250 ioi_cv=0.449\n"}
+,{"stream_name":"stdout","time":96.109889712,"data":"Loaded shivering-timbers-v2             dur=  65.7s win_start= 28.0s raw_rms=0.07991 ioi_cv=0.716\n"}
+,{"stream_name":"stdout","time":97.838838614,"data":"Loaded shivering-timbers-v3             dur=  65.6s win_start= 28.0s raw_rms=0.06349 ioi_cv=0.927\n"}
+,{"stream_name":"stdout","time":99.959719518,"data":"Loaded rusty-electrics                  dur= 184.0s win_start=134.0s raw_rms=0.08208 ioi_cv=1.026\n"}
+,{"stream_name":"stdout","time":101.690588825,"data":"Loaded mother-of-pearl                  dur=  74.3s win_start= 15.0s raw_rms=0.05828 ioi_cv=1.456\n"}
+,{"stream_name":"stdout","time":103.389582547,"data":"Loaded electric-rain                    dur=  74.2s win_start= 38.0s raw_rms=0.08249 ioi_cv=0.788\n"}
+,{"stream_name":"stdout","time":105.130768772,"data":"Loaded capicua                          dur= 345.0s win_start=  0.0s raw_rms=0.01790 ioi_cv=0.602\n"}
+,{"stream_name":"stdout","time":105.6702774,"data":"Loaded chasing-leaks-crystallization    dur=   9.0s win_start=  0.0s raw_rms=0.29580 ioi_cv=0.437\n"}
+,{"stream_name":"stdout","time":107.457334884,"data":"Loaded gnossiennes-no-010               dur= 111.2s win_start= 61.0s raw_rms=0.17438 ioi_cv=0.679\n"}
+,{"stream_name":"stdout","time":109.15733093,"data":"Loaded broken-loops                     dur=  80.0s win_start= 12.0s raw_rms=0.13552 ioi_cv=1.050\n"}
+,{"stream_name":"stdout","time":110.370630239,"data":"Built  LTAS_stuttering-packets          centroid=2081.7Hz harm=0.508\n"}
+,{"stream_name":"stdout","time":111.593961972,"data":"Built  LTAS_shivering-timbers-v2        centroid=2552.8Hz harm=0.665\n"}
+,{"stream_name":"stdout","time":112.806088467,"data":"Built  LTAS_mother-of-pearl             centroid=1557.8Hz harm=0.477\n"}
+,{"stream_name":"stderr","time":113.036696695,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":113.036718927,"data":"\n"}
+,{"stream_name":"stderr","time":113.036724073,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":293.239621616,"data":"[ 10/480] M4R31_CRITIC       | CTRL_Silence_30s                 (59.6s, tot 60s)\n"}
+,{"stream_name":"stdout","time":342.957946495,"data":"[ 20/480] M4R31_CRITIC       | CTRL_WhiteNoise_30s              (49.7s, tot 109s)\n"}
+,{"stream_name":"stdout","time":389.63609877,"data":"[ 30/480] M4R31_CRITIC       | CTRL_Click120BPM_30s             (46.7s, tot 156s)\n"}
+,{"stream_name":"stdout","time":441.959691855,"data":"[ 40/480] M4R31_CRITIC       | stuttering-packets               (52.3s, tot 208s)\n"}
+,{"stream_name":"stdout","time":495.612062042,"data":"[ 50/480] M4R31_CRITIC       | shivering-timbers-v2             (53.6s, tot 262s)\n"}
+,{"stream_name":"stdout","time":549.513966854,"data":"[ 60/480] M4R31_CRITIC       | shivering-timbers-v3             (53.9s, tot 316s)\n"}
+,{"stream_name":"stdout","time":601.470601747,"data":"[ 70/480] M4R31_CRITIC       | rusty-electrics                  (52.0s, tot 368s)\n"}
+,{"stream_name":"stdout","time":654.463373027,"data":"[ 80/480] M4R31_CRITIC       | mother-of-pearl                  (53.0s, tot 421s)\n"}
+,{"stream_name":"stdout","time":708.045821568,"data":"[ 90/480] M4R31_CRITIC       | electric-rain                    (53.6s, tot 474s)\n"}
+,{"stream_name":"stdout","time":759.757626999,"data":"[100/480] M4R31_CRITIC       | capicua                          (51.7s, tot 526s)\n"}
+,{"stream_name":"stdout","time":810.463776135,"data":"[110/480] M4R31_CRITIC       | chasing-leaks-crystallization    (50.7s, tot 577s)\n"}
+,{"stream_name":"stdout","time":864.230670823,"data":"[120/480] M4R31_CRITIC       | gnossiennes-no-010               (53.8s, tot 631s)\n"}
+,{"stream_name":"stdout","time":914.227688194,"data":"[130/480] M4R31_CRITIC       | broken-loops                     (50.0s, tot 681s)\n"}
+,{"stream_name":"stdout","time":961.403441781,"data":"[140/480] M4R31_CRITIC       | LTAS_stuttering-packets          (47.2s, tot 728s)\n"}
+,{"stream_name":"stdout","time":1011.448459747,"data":"[150/480] M4R31_CRITIC       | LTAS_shivering-timbers-v2        (50.0s, tot 778s)\n"}
+,{"stream_name":"stdout","time":1068.669419103,"data":"[160/480] M4R31_CRITIC       | LTAS_mother-of-pearl             (57.2s, tot 835s)\n"}
+,{"stream_name":"stdout","time":1111.530353215,"data":"[170/480] NEUTRAL_OPEN       | CTRL_Silence_30s                 (42.9s, tot 878s)\n"}
+,{"stream_name":"stdout","time":1149.313422817,"data":"[180/480] NEUTRAL_OPEN       | CTRL_WhiteNoise_30s              (37.8s, tot 916s)\n"}
+,{"stream_name":"stdout","time":1189.915115685,"data":"[190/480] NEUTRAL_OPEN       | CTRL_Click120BPM_30s             (40.6s, tot 956s)\n"}
+,{"stream_name":"stdout","time":1221.888454512,"data":"[200/480] NEUTRAL_OPEN       | stuttering-packets               (32.0s, tot 988s)\n"}
+,{"stream_name":"stdout","time":1262.25881522,"data":"[210/480] NEUTRAL_OPEN       | shivering-timbers-v2             (40.4s, tot 1029s)\n"}
+,{"stream_name":"stdout","time":1298.579657925,"data":"[220/480] NEUTRAL_OPEN       | shivering-timbers-v3             (36.3s, tot 1065s)\n"}
+,{"stream_name":"stdout","time":1345.744712904,"data":"[230/480] NEUTRAL_OPEN       | rusty-electrics                  (47.2s, tot 1112s)\n"}
+,{"stream_name":"stdout","time":1385.948621083,"data":"[240/480] NEUTRAL_OPEN       | mother-of-pearl                  (40.2s, tot 1152s)\n"}
+,{"stream_name":"stdout","time":1422.056522911,"data":"[250/480] NEUTRAL_OPEN       | electric-rain                    (36.1s, tot 1188s)\n"}
+,{"stream_name":"stdout","time":1464.077117843,"data":"[260/480] NEUTRAL_OPEN       | capicua                          (42.0s, tot 1230s)\n"}
+,{"stream_name":"stdout","time":1504.364326779,"data":"[270/480] NEUTRAL_OPEN       | chasing-leaks-crystallization    (40.3s, tot 1271s)\n"}
+,{"stream_name":"stdout","time":1544.121698844,"data":"[280/480] NEUTRAL_OPEN       | gnossiennes-no-010               (39.8s, tot 1310s)\n"}
+,{"stream_name":"stdout","time":1581.850657545,"data":"[290/480] NEUTRAL_OPEN       | broken-loops                     (37.7s, tot 1348s)\n"}
+,{"stream_name":"stdout","time":1624.456962656,"data":"[300/480] NEUTRAL_OPEN       | LTAS_stuttering-packets          (42.6s, tot 1391s)\n"}
+,{"stream_name":"stdout","time":1665.540622025,"data":"[310/480] NEUTRAL_OPEN       | LTAS_shivering-timbers-v2        (41.1s, tot 1432s)\n"}
+,{"stream_name":"stdout","time":1711.300786108,"data":"[320/480] NEUTRAL_OPEN       | LTAS_mother-of-pearl             (45.8s, tot 1478s)\n"}
+,{"stream_name":"stdout","time":1758.3569177,"data":"[330/480] NEUTRAL_STRUCTURED | CTRL_Silence_30s                 (47.1s, tot 1525s)\n"}
+,{"stream_name":"stdout","time":1805.090977056,"data":"[340/480] NEUTRAL_STRUCTURED | CTRL_WhiteNoise_30s              (46.7s, tot 1571s)\n"}
+,{"stream_name":"stdout","time":1850.533307552,"data":"[350/480] NEUTRAL_STRUCTURED | CTRL_Click120BPM_30s             (45.4s, tot 1617s)\n"}
+,{"stream_name":"stdout","time":1897.504039016,"data":"[360/480] NEUTRAL_STRUCTURED | stuttering-packets               (47.0s, tot 1664s)\n"}
+,{"stream_name":"stdout","time":1944.315949307,"data":"[370/480] NEUTRAL_STRUCTURED | shivering-timbers-v2             (46.8s, tot 1711s)\n"}
+,{"stream_name":"stdout","time":1992.289211555,"data":"[380/480] NEUTRAL_STRUCTURED | shivering-timbers-v3             (48.0s, tot 1759s)\n"}
+,{"stream_name":"stdout","time":2041.183821999,"data":"[390/480] NEUTRAL_STRUCTURED | rusty-electrics                  (48.9s, tot 1808s)\n"}
+,{"stream_name":"stdout","time":2093.967654305,"data":"[400/480] NEUTRAL_STRUCTURED | mother-of-pearl                  (52.8s, tot 1860s)\n"}
+,{"stream_name":"stdout","time":2142.026695753,"data":"[410/480] NEUTRAL_STRUCTURED | electric-rain                    (48.1s, tot 1908s)\n"}
+,{"stream_name":"stdout","time":2186.819535202,"data":"[420/480] NEUTRAL_STRUCTURED | capicua                          (44.8s, tot 1953s)\n"}
+,{"stream_name":"stdout","time":2226.060794288,"data":"[430/480] NEUTRAL_STRUCTURED | chasing-leaks-crystallization    (39.2s, tot 1992s)\n"}
+,{"stream_name":"stdout","time":2275.983097781,"data":"[440/480] NEUTRAL_STRUCTURED | gnossiennes-no-010               (49.9s, tot 2042s)\n"}
+,{"stream_name":"stdout","time":2322.500135917,"data":"[450/480] NEUTRAL_STRUCTURED | broken-loops                     (46.5s, tot 2089s)\n"}
+,{"stream_name":"stdout","time":2367.925648337,"data":"[460/480] NEUTRAL_STRUCTURED | LTAS_stuttering-packets          (45.4s, tot 2134s)\n"}
+,{"stream_name":"stdout","time":2414.423460873,"data":"[470/480] NEUTRAL_STRUCTURED | LTAS_shivering-timbers-v2        (46.5s, tot 2181s)\n"}
+,{"stream_name":"stdout","time":2459.138909048,"data":"[480/480] NEUTRAL_STRUCTURED | LTAS_mother-of-pearl             (44.3s, tot 2225s)\n"}
+,{"stream_name":"stdout","time":2466.679780436,"data":"# M4R-32 — Testing M4R-31 Grounded Theory Propositions (P1–P4), Max-RMS Windowing \u0026 LTAS Controls\n"}
+,{"stream_name":"stdout","time":2466.679822059,"data":"\n"}
+,{"stream_name":"stdout","time":2466.679833456,"data":"**Model:** `Qwen/Qwen2-Audio-7B-Instruct` · **Total Trials:** `480` (`16` stimuli × `3` prompt arms × `10` seeds `3201–3210`)\n"}
+,{"stream_name":"stdout","time":2466.679839644,"data":"\n"}
+,{"stream_name":"stdout","time":2466.679854867,"data":"## 1. P1 — Prompt Echo \u0026 Seed-Locking Collapse (`NEUTRAL_OPEN` \u0026 `NEUTRAL_STRUCTURED` vs. `M4R31_CRITIC`)\n"}
+,{"stream_name":"stdout","time":2466.679861053,"data":"| Prompt Arm | Echo `interrupt` | Echo `repetitive` | Unique Responses | Same-Seed TF-IDF | Same-Track TF-IDF | Same-Track − Same-Seed (Δ) | Mean Entropy (bits) | CJK (%) |\n"}
+,{"stream_name":"stdout","time":2466.679867226,"data":"|---|---:|---:|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":2466.679872748,"data":"| `M4R31_CRITIC` | 95.6% | 85.0% | 156/160 | 0.1221 | 0.0902 | **-0.0319** | 1.679 | 26.2% |\n"}
+,{"stream_name":"stdout","time":2466.67988698,"data":"| `NEUTRAL_STRUCTURED` | 0.0% | 5.6% | 160/160 | 0.0888 | 0.1496 | **+0.0608** | 1.092 | 4.4% |\n"}
+,{"stream_name":"stdout","time":2466.679891507,"data":"| `NEUTRAL_OPEN` | 1.2% | 7.5% | 159/160 | 0.0690 | 0.1376 | **+0.0686** | 1.260 | 2.5% |\n"}
+,{"stream_name":"stdout","time":2466.679895828,"data":"\n"}
+,{"stream_name":"stdout","time":2466.679899932,"data":"## 2. Capicua Natural-Experiment Fix Verification (Max-RMS Window vs. `CTRL_Silence_30s`)\n"}
+,{"stream_name":"stdout","time":2466.679904718,"data":"- **`capicua` max-RMS window:** starts at `0.0s` (raw RMS = `0.01790`, vs `0.00000` in M4R-31). Byte-identical matches with `CTRL_Silence_30s`: **`0/30`** (down from `10/10` in M4R-31).\n"}
+,{"stream_name":"stdout","time":2466.679909778,"data":"\n"}
+,{"stream_name":"stdout","time":2466.679914114,"data":"## 3. P2 \u0026 LTAS Control — Paired Within-Seed Embedding Distance (`1 - cos(live, control)` at identical seed)\n"}
+,{"stream_name":"stdout","time":2466.679919302,"data":"| Prompt Arm | Contrast | Mean Within-Seed Distance | Within-Seed Live-vs-Live Baseline | Diff (vs Baseline) | Raw Perm `p` | Holm-Bonferroni `p` |\n"}
+,{"stream_name":"stdout","time":2466.679924375,"data":"|---|---|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":2466.679929037,"data":"| `M4R31_CRITIC` | Live vs. CTRL_Silence_30s | 0.3439 | 0.3520 | **-0.0081** | `0.67073` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679933929,"data":"| `M4R31_CRITIC` | Live vs. CTRL_WhiteNoise_30s | 0.3455 | 0.3520 | **-0.0065** | `0.71973` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.67993843,"data":"| `M4R31_CRITIC` | Live vs. CTRL_Click120BPM_30s | 0.3771 | 0.3520 | **+0.0250** | `0.18858` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679943369,"data":"| `M4R31_CRITIC` | Live vs. Paired LTAS Twin (@fieldnotes_ai) | 0.3757 | 0.3520 | **+0.0237** | `0.46895` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679948143,"data":"| `NEUTRAL_STRUCTURED` | Live vs. CTRL_Silence_30s | 0.3865 | 0.3420 | **+0.0445** | `0.00060` | **`0.00480`** |\n"}
+,{"stream_name":"stdout","time":2466.679954624,"data":"| `NEUTRAL_STRUCTURED` | Live vs. CTRL_WhiteNoise_30s | 0.5127 | 0.3420 | **+0.1707** | `0.00010` | **`0.00120`** |\n"}
+,{"stream_name":"stdout","time":2466.679959269,"data":"| `NEUTRAL_STRUCTURED` | Live vs. CTRL_Click120BPM_30s | 0.4018 | 0.3420 | **+0.0598** | `0.00010` | **`0.00120`** |\n"}
+,{"stream_name":"stdout","time":2466.67996375,"data":"| `NEUTRAL_STRUCTURED` | Live vs. Paired LTAS Twin (@fieldnotes_ai) | 0.3414 | 0.3420 | **-0.0006** | `0.97840` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679968662,"data":"| `NEUTRAL_OPEN` | Live vs. CTRL_Silence_30s | 0.4283 | 0.4117 | **+0.0166** | `0.22858` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679973219,"data":"| `NEUTRAL_OPEN` | Live vs. CTRL_WhiteNoise_30s | 0.5342 | 0.4117 | **+0.1225** | `0.00010` | **`0.00120`** |\n"}
+,{"stream_name":"stdout","time":2466.679977464,"data":"| `NEUTRAL_OPEN` | Live vs. CTRL_Click120BPM_30s | 0.5406 | 0.4117 | **+0.1289** | `0.00010` | **`0.00120`** |\n"}
+,{"stream_name":"stdout","time":2466.679982477,"data":"| `NEUTRAL_OPEN` | Live vs. Paired LTAS Twin (@fieldnotes_ai) | 0.3856 | 0.4117 | **-0.0261** | `0.26847` | **`1.00000`** |\n"}
+,{"stream_name":"stdout","time":2466.679987523,"data":"\n"}
+,{"stream_name":"stdout","time":2466.679991674,"data":"## 4. P3 — Valence \u0026 Aliveness by Prompt Arm (Live vs. Controls vs. LTAS)\n"}
+,{"stream_name":"stdout","time":2466.679996446,"data":"| Prompt Arm | Stimulus Kind | Positive (%) | Negative/Critic (%) | Alive-Naming (%) | Mean Entropy (bits) |\n"}
+,{"stream_name":"stdout","time":2466.680000865,"data":"|---|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":2466.680010011,"data":"| `M4R31_CRITIC` | `live_composition` | 34.0% | 86.0% | 12.0% | 1.645 |\n"}
+,{"stream_name":"stdout","time":2466.680015071,"data":"| `M4R31_CRITIC` | `ltas_control` | 30.0% | 100.0% | 6.7% | 1.740 |\n"}
+,{"stream_name":"stdout","time":2466.680019475,"data":"| `M4R31_CRITIC` | `control` | 13.3% | 93.3% | 6.7% | 1.734 |\n"}
+,{"stream_name":"stdout","time":2466.680023535,"data":"| `NEUTRAL_STRUCTURED` | `live_composition` | 60.0% | 54.0% | 1.0% | 1.146 |\n"}
+,{"stream_name":"stdout","time":2466.680027505,"data":"| `NEUTRAL_STRUCTURED` | `ltas_control` | 33.3% | 30.0% | 0.0% | 1.016 |\n"}
+,{"stream_name":"stdout","time":2466.680031488,"data":"| `NEUTRAL_STRUCTURED` | `control` | 33.3% | 40.0% | 0.0% | 0.989 |\n"}
+,{"stream_name":"stdout","time":2466.680035547,"data":"| `NEUTRAL_OPEN` | `live_composition` | 15.0% | 10.0% | 5.0% | 1.323 |\n"}
+,{"stream_name":"stdout","time":2466.680039474,"data":"| `NEUTRAL_OPEN` | `ltas_control` | 6.7% | 20.0% | 0.0% | 1.242 |\n"}
+,{"stream_name":"stdout","time":2466.680043404,"data":"| `NEUTRAL_OPEN` | `control` | 0.0% | 26.7% | 0.0% | 1.066 |\n"}
+,{"stream_name":"stdout","time":2466.680047577,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680051283,"data":"## 5. P4 — Acoustic Feature Correlations Across the 10 Live Works (`NEUTRAL_OPEN` \u0026 `NEUTRAL_STRUCTURED` Pooled)\n"}
+,{"stream_name":"stdout","time":2466.680055668,"data":"| Acoustic Feature | Spearman `r` (Alive-Naming) | `p` | Spearman `r` (Positive Valence) | `p` | Spearman `r` (Logit Entropy) | `p` |\n"}
+,{"stream_name":"stdout","time":2466.680059908,"data":"|---|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":2466.680063703,"data":"| `ioi_cv` | `-0.275` | `0.441` | `+0.255` | `0.478` | `+0.285` | `0.425` |\n"}
+,{"stream_name":"stdout","time":2466.680067699,"data":"| `dynamic_range_db` | `-0.385` | `0.271` | `+0.255` | `0.478` | `+0.248` | `0.489` |\n"}
+,{"stream_name":"stdout","time":2466.68007212,"data":"| `spectral_centroid_hz` | `+0.826` | `0.003` | `+0.155` | `0.668` | `-0.248` | `0.489` |\n"}
+,{"stream_name":"stdout","time":2466.680076184,"data":"| `spectral_bandwidth_hz` | `+0.633` | `0.049` | `+0.006` | `0.986` | `-0.261` | `0.467` |\n"}
+,{"stream_name":"stdout","time":2466.680082001,"data":"| `harmonic_ratio` | `-0.220` | `0.541` | `-0.056` | `0.878` | `+0.430` | `0.214` |\n"}
+,{"stream_name":"stdout","time":2466.680090963,"data":"| `onset_density_hz` | `+0.275` | `0.441` | `-0.242` | `0.500` | `-0.661` | `0.038` |\n"}
+,{"stream_name":"stdout","time":2466.680094854,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680097428,"data":"## 6. Sample Blind Responses (`NEUTRAL_OPEN`, Seed `3201`)\n"}
+,{"stream_name":"stdout","time":2466.680100103,"data":"### `stuttering-packets` (H=1.300 bits)\n"}
+,{"stream_name":"stdout","time":2466.680102768,"data":"The audio contains an ambient electronic track with ethereal synths and string-like elements that create a dark soundscape, evoking feelings of calm and introspection.\n"}
+,{"stream_name":"stdout","time":2466.680105646,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680108217,"data":"### `LTAS_stuttering-packets` (H=0.955 bits)\n"}
+,{"stream_name":"stdout","time":2466.680133541,"data":"In the audio, there is a sound of a loud, continuous buzzing similar to that from a machine or an engine running without interruption. It makes me feel a sense of urgency or disturbance, as if the continuous noise is overwhelming the environment.\n"}
+,{"stream_name":"stdout","time":2466.680141263,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680145491,"data":"### `mother-of-pearl` (H=1.045 bits)\n"}
+,{"stream_name":"stdout","time":2466.680149762,"data":"In the audio, there is a sound that resembles a whistle followed by static noise. It reminded me of an old school video game sound or a tutorial on a computer where instructions are given through beeping and static noises. The combination of the whistling and static creates a futuristic, almost otherworldly atmosphere that feels both eerie and intriguing.\n"}
+,{"stream_name":"stdout","time":2466.680159008,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680162731,"data":"### `LTAS_mother-of-pearl` (H=0.991 bits)\n"}
+,{"stream_name":"stdout","time":2466.680166721,"data":"In the audio, there is a sound that resembles a machine running continuously. It makes me feel like I am in some industrial setting, possibly inside a factory where machinery is operating. The sound has a monotonous quality that suggests the machine is working tirelessly without breaks.\n"}
+,{"stream_name":"stdout","time":2466.680171404,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680175131,"data":"### `capicua` (H=0.905 bits)\n"}
+,{"stream_name":"stdout","time":2466.68017873,"data":"The audio contains a slow-paced, ambient piece in Bb major with a tempo of 89.6 BPM featuring a 4/4 time signature and a chord progression through A# major, G minor, F# major, and D# major. It made me think of a quiet, reflective moment in a serene environment.\n"}
+,{"stream_name":"stdout","time":2466.680183603,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680187928,"data":"### `CTRL_Silence_30s` (H=1.022 bits)\n"}
+,{"stream_name":"stdout","time":2466.680193163,"data":"The audio contains a fast-paced electronic rock track with elements of techno and dubstep, featuring a synth-driven melody and a 4/4 time signature. The music is in Bb minor key, with a tempo of approximately 138 BPM. It gives me an energetic and intense feeling, almost as if I'm in a futuristic world.\n"}
+,{"stream_name":"stdout","time":2466.68019826,"data":"\n"}
+,{"stream_name":"stdout","time":2466.680202279,"data":"\n"}
+,{"stream_name":"stderr","time":2473.656692002,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2473.656723159,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2473.921067814,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2473.921095854,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2474.820757528,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2474.940314959,"data":"[NbConvertApp] Writing 329306 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2477.448098238,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2478.115351079,"data":"[NbConvertApp] Writing 622381 bytes to __results__.html\n"}
+]
