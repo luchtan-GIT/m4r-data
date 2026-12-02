@@ -1312,7 +1312,7 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 06 &middot; now</p>
+              <p class="act-tag">Act 06</p>
               <p class="act-where">M4R-33 &ndash; M4R-35</p>
             </div>
             <div>
@@ -1323,11 +1323,25 @@
               <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r33_runs/kaggle_qwen25_omni_v1/m4r33_grounded_theory.md" target="_blank" rel="noopener">M4R-33 GT</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r34_runs/kaggle_qwen25_omni_v1/m4r34_grounded_theory.md" target="_blank" rel="noopener">M4R-34 GT</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r35_runs/kaggle_qwen25_omni_v1/m4r35_grounded_theory.md" target="_blank" rel="noopener">M4R-35 GT (Narrated Coherence)</a></p>
             </div>
           </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 07 &middot; now</p>
+              <p class="act-where">M4R-36 &ndash; M4R-37</p>
+            </div>
+            <div>
+              <h3>The Ear Inside: Middle-Layer Listening, the Language Bottleneck &amp; the Robot Cheung Reversal</h3>
+              <p class="lead">
+                Expanding to <code>8,612</code> behavioral trials (+<code>648</code> ear &amp; hidden-state probes): after <code>M4R-36</code> (<code>450</code> seeds) showed 60-automation <em>All Caught Up</em> beating its raw take (<code>p=0.0013</code>) while tying white noise (<code>p=0.957</code>), pre-registered <strong><code>M4R-37</code></strong> bypassed verbal self-report across <code>324</code> clips (<code>54</code> windows &times; <code>6</code> versions). In <strong>Study 1</strong> (<code>MusicGen-small</code>), live performances landed cleanly between order and chaos (<code>looped 13.7 &lt; AI continuation 24.7 &lt; live 28.6 &lt; reversed 29.1 &lt; shuffled 29.6 &lt; LTAS noise 32.2</code> bits; all <code>p &lt; 10&supmin;&sup8;</code>), though quiet silence-gap boundaries failed <code>MEX-SB</code> (<code>F1=0.167</code>). In <strong>Study 2</strong> (<code>Qwen2-Audio-7B</code>, zero generation), a held-out Ridge probe decoded musical surprise strongest in middle <strong><code>layer_16</code></strong> (<code>r=+0.459</code>) before fading toward speech (<code>layer_32 r=+0.365</code>), while <code>layer_32</code> displacement separated live music from <em>every</em> fake control&mdash;including LTAS noise (<code>p=5.2&times;10&supmin;&sup1;&sup0;</code>)&mdash;before blurring at the next-token bottleneck. In <strong>Study 3</strong> (<code>1,990</code> DAT trials, scored with both official GloVe 6B 300d and MiniLM), the robot <strong>inverted the human Cheung et al. pleasure curve</strong> (GloVe <code>&beta;&sub3;=+4.86</code>, <code>p=0.00017</code>; MiniLM <code>&beta;&sub3;=+4.42</code>, <code>p&lt;0.0001</code>): coherent live flow grounded the model (<code>83.48</code>), while both unnatural extremes (<code>looped 86.96</code>, <code>shuffled 86.81</code>) jolted <code>layer_32</code> furthest and scattered nouns widest (exact rank match, <code>r=+0.075</code>, <code>p=0.0068</code>).
+              </p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/M4R-37_SUMMARY.md" target="_blank" rel="noopener">M4R-37 Summary (Studies 1&ndash;3)</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/PREREGISTRATION.md" target="_blank" rel="noopener">Pre-Registration</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/study3_behavior/study3_dat_trials.csv" target="_blank" rel="noopener">1,990 DAT Trials CSV</a></p>
+            </div>
+          </article>
         </div>
 
         <div class="honest-box">
           <p>
-            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>6,172</code> controlled trials, we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), and <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>). Never generalize from one recording or one model to music as a whole.
+            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>8,612</code> behavioral trials (+<code>648</code> ear &amp; hidden-state probes), we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>), quiet-gap <code>MEX-SB</code> failure and the inverted Robot Cheung curve (<code>M4R-37</code>). Never generalize from one recording or one model to music as a whole.
           </p>
           <a class="btn-outline" style="border-color:var(--orange); color:var(--orange);" href="https://github.com/luchtan-GIT/m4r-data/issues/49" target="_blank" rel="noopener">Submit a replication &rarr;</a>
         </div>
