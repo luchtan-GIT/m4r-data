@@ -1,0 +1,17 @@
+{
+  "id": "michaelluchtan/m4r-37-ear-inside-study-2-insides",
+  "title": "M4R 37 Ear Inside Study 2 Insides",
+  "code_file": "m4r-37-ear-inside-study-2-insides.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "michaelluchtan/m4r-37-ear-inside-study-1-mex-gate"
+  ],
+  "model_sources": []
+}

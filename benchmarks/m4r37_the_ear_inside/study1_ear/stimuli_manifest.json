@@ -1,0 +1,3242 @@
+[
+  {
+    "clip_id": "all_caught_up_1_w01__live",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w01__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w01__reversed",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w01__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w01__shuffled",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w01__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w01__looped",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w01__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w01__machine_cont",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w01__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w01__ltas_noise",
+    "window_id": "all_caught_up_1_w01",
+    "track_id": "all_caught_up_1",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w01__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__live",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w02__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__reversed",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w02__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__shuffled",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w02__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__looped",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w02__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__machine_cont",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w02__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w02__ltas_noise",
+    "window_id": "all_caught_up_1_w02",
+    "track_id": "all_caught_up_1",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w02__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__live",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w03__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__reversed",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w03__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__shuffled",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w03__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__looped",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w03__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__machine_cont",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w03__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w03__ltas_noise",
+    "window_id": "all_caught_up_1_w03",
+    "track_id": "all_caught_up_1",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w03__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__live",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w04__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__reversed",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w04__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__shuffled",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w04__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__looped",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w04__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__machine_cont",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w04__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w04__ltas_noise",
+    "window_id": "all_caught_up_1_w04",
+    "track_id": "all_caught_up_1",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w04__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__live",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w05__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__reversed",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w05__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__shuffled",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w05__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__looped",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w05__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__machine_cont",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w05__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w05__ltas_noise",
+    "window_id": "all_caught_up_1_w05",
+    "track_id": "all_caught_up_1",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w05__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__live",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w06__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__reversed",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w06__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__shuffled",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w06__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__looped",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w06__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__machine_cont",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w06__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w06__ltas_noise",
+    "window_id": "all_caught_up_1_w06",
+    "track_id": "all_caught_up_1",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w06__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__live",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w07__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__reversed",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w07__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__shuffled",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w07__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__looped",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w07__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__machine_cont",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w07__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w07__ltas_noise",
+    "window_id": "all_caught_up_1_w07",
+    "track_id": "all_caught_up_1",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w07__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__live",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w08__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__reversed",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w08__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__shuffled",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w08__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__looped",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w08__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__machine_cont",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w08__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w08__ltas_noise",
+    "window_id": "all_caught_up_1_w08",
+    "track_id": "all_caught_up_1",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w08__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__live",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w09__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__reversed",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w09__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__shuffled",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w09__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__looped",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w09__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__machine_cont",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w09__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w09__ltas_noise",
+    "window_id": "all_caught_up_1_w09",
+    "track_id": "all_caught_up_1",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w09__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__live",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w10__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__reversed",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w10__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__shuffled",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w10__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__looped",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w10__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__machine_cont",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w10__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w10__ltas_noise",
+    "window_id": "all_caught_up_1_w10",
+    "track_id": "all_caught_up_1",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w10__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__live",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w11__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__reversed",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w11__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__shuffled",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w11__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__looped",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w11__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__machine_cont",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w11__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w11__ltas_noise",
+    "window_id": "all_caught_up_1_w11",
+    "track_id": "all_caught_up_1",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w11__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__live",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w12__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__reversed",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w12__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__shuffled",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w12__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__looped",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w12__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__machine_cont",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w12__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w12__ltas_noise",
+    "window_id": "all_caught_up_1_w12",
+    "track_id": "all_caught_up_1",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w12__ltas_noise.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__live",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "live",
+    "wav_16k": "all_caught_up_1_w13__live.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__reversed",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "reversed",
+    "wav_16k": "all_caught_up_1_w13__reversed.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__shuffled",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "shuffled",
+    "wav_16k": "all_caught_up_1_w13__shuffled.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__looped",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "looped",
+    "wav_16k": "all_caught_up_1_w13__looped.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__machine_cont",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "machine_cont",
+    "wav_16k": "all_caught_up_1_w13__machine_cont.wav"
+  },
+  {
+    "clip_id": "all_caught_up_1_w13__ltas_noise",
+    "window_id": "all_caught_up_1_w13",
+    "track_id": "all_caught_up_1",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "ltas_noise",
+    "wav_16k": "all_caught_up_1_w13__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__live",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w01__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__reversed",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w01__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__shuffled",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w01__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__looped",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w01__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__machine_cont",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w01__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w01__ltas_noise",
+    "window_id": "stuttering_packets_w01",
+    "track_id": "stuttering_packets",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w01__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__live",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w02__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__reversed",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w02__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__shuffled",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w02__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__looped",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w02__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__machine_cont",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w02__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w02__ltas_noise",
+    "window_id": "stuttering_packets_w02",
+    "track_id": "stuttering_packets",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w02__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__live",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w03__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__reversed",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w03__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__shuffled",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w03__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__looped",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w03__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__machine_cont",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w03__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w03__ltas_noise",
+    "window_id": "stuttering_packets_w03",
+    "track_id": "stuttering_packets",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w03__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__live",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w04__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__reversed",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w04__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__shuffled",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w04__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__looped",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w04__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__machine_cont",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w04__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w04__ltas_noise",
+    "window_id": "stuttering_packets_w04",
+    "track_id": "stuttering_packets",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w04__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__live",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w05__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__reversed",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w05__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__shuffled",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w05__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__looped",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w05__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__machine_cont",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w05__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w05__ltas_noise",
+    "window_id": "stuttering_packets_w05",
+    "track_id": "stuttering_packets",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w05__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__live",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w06__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__reversed",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w06__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__shuffled",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w06__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__looped",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w06__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__machine_cont",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w06__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w06__ltas_noise",
+    "window_id": "stuttering_packets_w06",
+    "track_id": "stuttering_packets",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w06__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__live",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w07__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__reversed",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w07__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__shuffled",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w07__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__looped",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w07__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__machine_cont",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w07__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w07__ltas_noise",
+    "window_id": "stuttering_packets_w07",
+    "track_id": "stuttering_packets",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w07__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__live",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w08__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__reversed",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w08__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__shuffled",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w08__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__looped",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w08__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__machine_cont",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w08__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w08__ltas_noise",
+    "window_id": "stuttering_packets_w08",
+    "track_id": "stuttering_packets",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w08__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__live",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w09__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__reversed",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w09__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__shuffled",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w09__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__looped",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w09__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__machine_cont",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w09__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w09__ltas_noise",
+    "window_id": "stuttering_packets_w09",
+    "track_id": "stuttering_packets",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w09__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__live",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w10__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__reversed",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w10__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__shuffled",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w10__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__looped",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w10__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__machine_cont",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w10__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w10__ltas_noise",
+    "window_id": "stuttering_packets_w10",
+    "track_id": "stuttering_packets",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w10__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__live",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w11__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__reversed",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w11__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__shuffled",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w11__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__looped",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w11__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__machine_cont",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w11__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w11__ltas_noise",
+    "window_id": "stuttering_packets_w11",
+    "track_id": "stuttering_packets",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w11__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__live",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w12__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__reversed",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w12__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__shuffled",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w12__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__looped",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w12__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__machine_cont",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w12__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w12__ltas_noise",
+    "window_id": "stuttering_packets_w12",
+    "track_id": "stuttering_packets",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w12__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__live",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w13__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__reversed",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w13__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__shuffled",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w13__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__looped",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w13__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__machine_cont",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w13__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w13__ltas_noise",
+    "window_id": "stuttering_packets_w13",
+    "track_id": "stuttering_packets",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w13__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__live",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w14__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__reversed",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w14__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__shuffled",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w14__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__looped",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w14__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__machine_cont",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w14__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w14__ltas_noise",
+    "window_id": "stuttering_packets_w14",
+    "track_id": "stuttering_packets",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w14__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__live",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w15__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__reversed",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w15__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__shuffled",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w15__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__looped",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w15__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__machine_cont",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w15__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w15__ltas_noise",
+    "window_id": "stuttering_packets_w15",
+    "track_id": "stuttering_packets",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w15__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__live",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w16__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__reversed",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w16__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__shuffled",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w16__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__looped",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w16__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__machine_cont",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w16__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w16__ltas_noise",
+    "window_id": "stuttering_packets_w16",
+    "track_id": "stuttering_packets",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w16__ltas_noise.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__live",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "live",
+    "wav_16k": "stuttering_packets_w17__live.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__reversed",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "reversed",
+    "wav_16k": "stuttering_packets_w17__reversed.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__shuffled",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "shuffled",
+    "wav_16k": "stuttering_packets_w17__shuffled.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__looped",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "looped",
+    "wav_16k": "stuttering_packets_w17__looped.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__machine_cont",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "machine_cont",
+    "wav_16k": "stuttering_packets_w17__machine_cont.wav"
+  },
+  {
+    "clip_id": "stuttering_packets_w17__ltas_noise",
+    "window_id": "stuttering_packets_w17",
+    "track_id": "stuttering_packets",
+    "win_idx": 17,
+    "start_sec": 170.0,
+    "end_sec": 190.0,
+    "version": "ltas_noise",
+    "wav_16k": "stuttering_packets_w17__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__live",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v2_w01__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__reversed",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v2_w01__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__shuffled",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v2_w01__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__looped",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v2_w01__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__machine_cont",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v2_w01__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w01__ltas_noise",
+    "window_id": "shivering_timbers_v2_w01",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v2_w01__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__live",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v2_w02__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__reversed",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v2_w02__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__shuffled",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v2_w02__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__looped",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v2_w02__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__machine_cont",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v2_w02__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w02__ltas_noise",
+    "window_id": "shivering_timbers_v2_w02",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v2_w02__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__live",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v2_w03__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__reversed",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v2_w03__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__shuffled",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v2_w03__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__looped",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v2_w03__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__machine_cont",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v2_w03__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w03__ltas_noise",
+    "window_id": "shivering_timbers_v2_w03",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v2_w03__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__live",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v2_w04__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__reversed",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v2_w04__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__shuffled",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v2_w04__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__looped",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v2_w04__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__machine_cont",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v2_w04__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v2_w04__ltas_noise",
+    "window_id": "shivering_timbers_v2_w04",
+    "track_id": "shivering_timbers_v2",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v2_w04__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__live",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v3_w01__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__reversed",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v3_w01__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__shuffled",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v3_w01__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__looped",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v3_w01__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__machine_cont",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v3_w01__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w01__ltas_noise",
+    "window_id": "shivering_timbers_v3_w01",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v3_w01__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__live",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v3_w02__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__reversed",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v3_w02__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__shuffled",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v3_w02__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__looped",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v3_w02__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__machine_cont",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v3_w02__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w02__ltas_noise",
+    "window_id": "shivering_timbers_v3_w02",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v3_w02__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__live",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v3_w03__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__reversed",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v3_w03__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__shuffled",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v3_w03__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__looped",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v3_w03__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__machine_cont",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v3_w03__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w03__ltas_noise",
+    "window_id": "shivering_timbers_v3_w03",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v3_w03__ltas_noise.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__live",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "live",
+    "wav_16k": "shivering_timbers_v3_w04__live.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__reversed",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "reversed",
+    "wav_16k": "shivering_timbers_v3_w04__reversed.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__shuffled",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "shuffled",
+    "wav_16k": "shivering_timbers_v3_w04__shuffled.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__looped",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "looped",
+    "wav_16k": "shivering_timbers_v3_w04__looped.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__machine_cont",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "machine_cont",
+    "wav_16k": "shivering_timbers_v3_w04__machine_cont.wav"
+  },
+  {
+    "clip_id": "shivering_timbers_v3_w04__ltas_noise",
+    "window_id": "shivering_timbers_v3_w04",
+    "track_id": "shivering_timbers_v3",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "ltas_noise",
+    "wav_16k": "shivering_timbers_v3_w04__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__live",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w01__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__reversed",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w01__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__shuffled",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w01__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__looped",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w01__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__machine_cont",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w01__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w01__ltas_noise",
+    "window_id": "rusty_electrics_w01",
+    "track_id": "rusty_electrics",
+    "win_idx": 1,
+    "start_sec": 10.0,
+    "end_sec": 30.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w01__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__live",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w02__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__reversed",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w02__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__shuffled",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w02__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__looped",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w02__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__machine_cont",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w02__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w02__ltas_noise",
+    "window_id": "rusty_electrics_w02",
+    "track_id": "rusty_electrics",
+    "win_idx": 2,
+    "start_sec": 20.0,
+    "end_sec": 40.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w02__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__live",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w03__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__reversed",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w03__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__shuffled",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w03__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__looped",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w03__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__machine_cont",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w03__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w03__ltas_noise",
+    "window_id": "rusty_electrics_w03",
+    "track_id": "rusty_electrics",
+    "win_idx": 3,
+    "start_sec": 30.0,
+    "end_sec": 50.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w03__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__live",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w04__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__reversed",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w04__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__shuffled",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w04__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__looped",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w04__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__machine_cont",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w04__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w04__ltas_noise",
+    "window_id": "rusty_electrics_w04",
+    "track_id": "rusty_electrics",
+    "win_idx": 4,
+    "start_sec": 40.0,
+    "end_sec": 60.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w04__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__live",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w05__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__reversed",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w05__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__shuffled",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w05__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__looped",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w05__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__machine_cont",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w05__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w05__ltas_noise",
+    "window_id": "rusty_electrics_w05",
+    "track_id": "rusty_electrics",
+    "win_idx": 5,
+    "start_sec": 50.0,
+    "end_sec": 70.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w05__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__live",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w06__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__reversed",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w06__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__shuffled",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w06__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__looped",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w06__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__machine_cont",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w06__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w06__ltas_noise",
+    "window_id": "rusty_electrics_w06",
+    "track_id": "rusty_electrics",
+    "win_idx": 6,
+    "start_sec": 60.0,
+    "end_sec": 80.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w06__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__live",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w07__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__reversed",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w07__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__shuffled",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w07__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__looped",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w07__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__machine_cont",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w07__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w07__ltas_noise",
+    "window_id": "rusty_electrics_w07",
+    "track_id": "rusty_electrics",
+    "win_idx": 7,
+    "start_sec": 70.0,
+    "end_sec": 90.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w07__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__live",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w08__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__reversed",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w08__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__shuffled",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w08__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__looped",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w08__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__machine_cont",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w08__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w08__ltas_noise",
+    "window_id": "rusty_electrics_w08",
+    "track_id": "rusty_electrics",
+    "win_idx": 8,
+    "start_sec": 80.0,
+    "end_sec": 100.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w08__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__live",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w09__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__reversed",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w09__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__shuffled",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w09__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__looped",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w09__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__machine_cont",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w09__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w09__ltas_noise",
+    "window_id": "rusty_electrics_w09",
+    "track_id": "rusty_electrics",
+    "win_idx": 9,
+    "start_sec": 90.0,
+    "end_sec": 110.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w09__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__live",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w10__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__reversed",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w10__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__shuffled",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w10__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__looped",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w10__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__machine_cont",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w10__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w10__ltas_noise",
+    "window_id": "rusty_electrics_w10",
+    "track_id": "rusty_electrics",
+    "win_idx": 10,
+    "start_sec": 100.0,
+    "end_sec": 120.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w10__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__live",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w11__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__reversed",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w11__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__shuffled",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w11__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__looped",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w11__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__machine_cont",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w11__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w11__ltas_noise",
+    "window_id": "rusty_electrics_w11",
+    "track_id": "rusty_electrics",
+    "win_idx": 11,
+    "start_sec": 110.0,
+    "end_sec": 130.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w11__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__live",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w12__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__reversed",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w12__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__shuffled",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w12__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__looped",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w12__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__machine_cont",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w12__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w12__ltas_noise",
+    "window_id": "rusty_electrics_w12",
+    "track_id": "rusty_electrics",
+    "win_idx": 12,
+    "start_sec": 120.0,
+    "end_sec": 140.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w12__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__live",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w13__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__reversed",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w13__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__shuffled",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w13__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__looped",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w13__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__machine_cont",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w13__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w13__ltas_noise",
+    "window_id": "rusty_electrics_w13",
+    "track_id": "rusty_electrics",
+    "win_idx": 13,
+    "start_sec": 130.0,
+    "end_sec": 150.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w13__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__live",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w14__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__reversed",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w14__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__shuffled",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w14__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__looped",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w14__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__machine_cont",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w14__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w14__ltas_noise",
+    "window_id": "rusty_electrics_w14",
+    "track_id": "rusty_electrics",
+    "win_idx": 14,
+    "start_sec": 140.0,
+    "end_sec": 160.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w14__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__live",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w15__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__reversed",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w15__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__shuffled",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w15__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__looped",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w15__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__machine_cont",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w15__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w15__ltas_noise",
+    "window_id": "rusty_electrics_w15",
+    "track_id": "rusty_electrics",
+    "win_idx": 15,
+    "start_sec": 150.0,
+    "end_sec": 170.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w15__ltas_noise.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__live",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "live",
+    "wav_16k": "rusty_electrics_w16__live.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__reversed",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "reversed",
+    "wav_16k": "rusty_electrics_w16__reversed.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__shuffled",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "shuffled",
+    "wav_16k": "rusty_electrics_w16__shuffled.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__looped",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "looped",
+    "wav_16k": "rusty_electrics_w16__looped.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__machine_cont",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "machine_cont",
+    "wav_16k": "rusty_electrics_w16__machine_cont.wav"
+  },
+  {
+    "clip_id": "rusty_electrics_w16__ltas_noise",
+    "window_id": "rusty_electrics_w16",
+    "track_id": "rusty_electrics",
+    "win_idx": 16,
+    "start_sec": 160.0,
+    "end_sec": 180.0,
+    "version": "ltas_noise",
+    "wav_16k": "rusty_electrics_w16__ltas_noise.wav"
+  }
+]
