@@ -1,0 +1,176 @@
+[{"stream_name":"stderr","time":8.226792226,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.226836298,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.226840638,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.22684341,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.845354876,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.845384952,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.845389928,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.845395717,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":48.191991834,"data":"Loaded 18 stimuli from /kaggle/input/datasets/michaelluchtan/m4r-all-caught-up-1-sections\n"}
+,{"stream_name":"stdout","time":48.192947379,"data":"Loading microsoft/Phi-4-multimodal-instruct...\n"}
+,{"stream_name":"stderr","time":48.412534549,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":48.412569447,"data":"\n"}
+,{"stream_name":"stderr","time":48.412573762,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":48.736853471,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":48.736879595,"data":"- processing_phi4mm.py\n"}
+,{"stream_name":"stderr","time":48.736884832,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":48.736890051,"data":"\n"}
+,{"stream_name":"stderr","time":48.736899865,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":48.736903476,"data":"- processing_phi4mm.py\n"}
+,{"stream_name":"stderr","time":48.736906743,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":48.79091831,"data":"[transformers] `Phi4MMProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.\n"}
+,{"stream_name":"stderr","time":48.790942011,"data":"\n"}
+,{"stream_name":"stderr","time":48.790954111,"data":"[transformers] `Phi4MMProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.\n"}
+,{"stream_name":"stderr","time":48.88291521,"data":"[transformers] Requested torchvision backend is not available. Falling back to pil backend.\n"}
+,{"stream_name":"stderr","time":48.88293995,"data":"\n"}
+,{"stream_name":"stderr","time":48.882946462,"data":"[transformers] Requested torchvision backend is not available. Falling back to pil backend.\n"}
+,{"stream_name":"stderr","time":48.88375816,"data":"[transformers] `Phi4MMProcessor` defines `audio_processor_class = 'AutoFeatureExtractor'`, which is deprecated. Register the correct mapping in `AutoFeatureExtractor` instead.\n"}
+,{"stream_name":"stderr","time":48.883785869,"data":"\n"}
+,{"stream_name":"stderr","time":48.88379096,"data":"[transformers] `Phi4MMProcessor` defines `audio_processor_class = 'AutoFeatureExtractor'`, which is deprecated. Register the correct mapping in `AutoFeatureExtractor` instead.\n"}
+,{"stream_name":"stderr","time":49.096223351,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":49.096271169,"data":"- configuration_phi4mm.py\n"}
+,{"stream_name":"stderr","time":49.096279807,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":49.096284229,"data":"\n"}
+,{"stream_name":"stderr","time":49.096287893,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":49.096292133,"data":"- configuration_phi4mm.py\n"}
+,{"stream_name":"stderr","time":49.09629603,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":49.101716892,"data":"[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.\n"}
+,{"stream_name":"stderr","time":49.101735897,"data":"\n"}
+,{"stream_name":"stderr","time":49.10174014,"data":"[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.\n"}
+,{"stream_name":"stderr","time":51.661522732,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":51.661552727,"data":"\n"}
+,{"stream_name":"stderr","time":51.661561232,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":51.960357457,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":51.960384406,"data":"- speech_conformer_encoder.py\n"}
+,{"stream_name":"stderr","time":51.960389197,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":51.960393505,"data":"\n"}
+,{"stream_name":"stderr","time":51.960397179,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":51.960401475,"data":"- speech_conformer_encoder.py\n"}
+,{"stream_name":"stderr","time":51.960405298,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":52.070225872,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":52.070284505,"data":"- vision_siglip_navit.py\n"}
+,{"stream_name":"stderr","time":52.070293347,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":52.070297667,"data":"\n"}
+,{"stream_name":"stderr","time":52.070300912,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":52.070304543,"data":"- vision_siglip_navit.py\n"}
+,{"stream_name":"stderr","time":52.070307811,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":52.071101322,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":52.071109756,"data":"- modeling_phi4mm.py\n"}
+,{"stream_name":"stderr","time":52.071113457,"data":"- speech_conformer_encoder.py\n"}
+,{"stream_name":"stderr","time":52.071116998,"data":"- vision_siglip_navit.py\n"}
+,{"stream_name":"stderr","time":52.071120666,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":52.071124584,"data":"\n"}
+,{"stream_name":"stderr","time":52.071128536,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-4-multimodal-instruct:\n"}
+,{"stream_name":"stderr","time":52.071132778,"data":"- modeling_phi4mm.py\n"}
+,{"stream_name":"stderr","time":52.071136446,"data":"- speech_conformer_encoder.py\n"}
+,{"stream_name":"stderr","time":52.071140567,"data":"- vision_siglip_navit.py\n"}
+,{"stream_name":"stderr","time":52.071144555,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":110.497611764,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":110.498227163,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":110.498240419,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":110.498271553,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":110.498278802,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":110.498285088,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":110.498291151,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":110.498296556,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":110.498302471,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":110.498372645,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":110.498411904,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":110.498417987,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":110.498422112,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":110.498426558,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":110.498432039,"data":"/tmp/ipykernel_23/3570618125.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":110.49843627,"data":"     28 print(f\"Loading {MODEL_ID}...\", flush=True)\n"}
+,{"stream_name":"stderr","time":110.498440683,"data":"     29 processor = AutoProcessor.from_pretrained(MODEL_ID, trust_remote_code=True)\n"}
+,{"stream_name":"stderr","time":110.498444354,"data":"---\u003e 30 model = AutoModelForCausalLM.from_pretrained(\n"}
+,{"stream_name":"stderr","time":110.498448434,"data":"     31     MODEL_ID,\n"}
+,{"stream_name":"stderr","time":110.498452354,"data":"     32     trust_remote_code=True,\n"}
+,{"stream_name":"stderr","time":110.49845623,"data":"\n"}
+,{"stream_name":"stderr","time":110.498460177,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py in from_pretrained(cls, pretrained_model_name_or_path, *model_args, **kwargs)\n"}
+,{"stream_name":"stderr","time":110.498464694,"data":"    392             model_class.register_for_auto_class(auto_class=cls)\n"}
+,{"stream_name":"stderr","time":110.498468586,"data":"    393             model_class = add_generation_mixin_to_remote_model(model_class)\n"}
+,{"stream_name":"stderr","time":110.498473319,"data":"--\u003e 394             return model_class.from_pretrained(\n"}
+,{"stream_name":"stderr","time":110.498477211,"data":"    395                 pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs\n"}
+,{"stream_name":"stderr","time":110.498481146,"data":"    396             )\n"}
+,{"stream_name":"stderr","time":110.498485069,"data":"\n"}
+,{"stream_name":"stderr","time":110.498488873,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py in from_pretrained(cls, pretrained_model_name_or_path, config, cache_dir, ignore_mismatched_sizes, force_download, local_files_only, token, revision, use_safetensors, weights_only, fusion_config, disable_mmap, *model_args, **kwargs)\n"}
+,{"stream_name":"stderr","time":110.498493483,"data":"   4298         config = copy.deepcopy(config)  # We do not want to modify the config inplace in from_pretrained.\n"}
+,{"stream_name":"stderr","time":110.498497848,"data":"   4299         with ContextManagers(model_init_context):\n"}
+,{"stream_name":"stderr","time":110.498501777,"data":"-\u003e 4300             model = cls(config, *model_args, **model_kwargs)\n"}
+,{"stream_name":"stderr","time":110.49850604,"data":"   4301             patch_output_recorders(model)\n"}
+,{"stream_name":"stderr","time":110.498510125,"data":"   4302 \n"}
+,{"stream_name":"stderr","time":110.498513911,"data":"\n"}
+,{"stream_name":"stderr","time":110.498517699,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/modeling_phi4mm.py in __init__(self, config)\n"}
+,{"stream_name":"stderr","time":110.498522166,"data":"   1940     def __init__(self, config):\n"}
+,{"stream_name":"stderr","time":110.498526377,"data":"   1941         super().__init__(config)\n"}
+,{"stream_name":"stderr","time":110.498530415,"data":"-\u003e 1942         self.model = Phi4MMModel(config)\n"}
+,{"stream_name":"stderr","time":110.498536067,"data":"   1943         self.vocab_size = config.vocab_size\n"}
+,{"stream_name":"stderr","time":110.49854576,"data":"   1944         self.lm_head = nn.Linear(config.hidden_size, config.vocab_size, bias=False)\n"}
+,{"stream_name":"stderr","time":110.498550502,"data":"\n"}
+,{"stream_name":"stderr","time":110.498554084,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/modeling_phi4mm.py in __init__(self, config)\n"}
+,{"stream_name":"stderr","time":110.498558837,"data":"   1631                 **config.embd_layer\n"}
+,{"stream_name":"stderr","time":110.498562794,"data":"   1632             }\n"}
+,{"stream_name":"stderr","time":110.498566646,"data":"-\u003e 1633             self.embed_tokens_extend = Phi4MMImageAudioEmbedding(config, **embedding_config)\n"}
+,{"stream_name":"stderr","time":110.49857113,"data":"   1634 \n"}
+,{"stream_name":"stderr","time":110.498575471,"data":"   1635         self.layers = nn.ModuleList(\n"}
+,{"stream_name":"stderr","time":110.498579683,"data":"\n"}
+,{"stream_name":"stderr","time":110.498583611,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/modeling_phi4mm.py in __init__(self, config, **kwargs)\n"}
+,{"stream_name":"stderr","time":110.498588363,"data":"    671         self.image_embed = Phi4MMImageEmbedding(config, **self.image_embd_layer_kwargs)\n"}
+,{"stream_name":"stderr","time":110.498593094,"data":"    672         self.audio_embd_layer_kwargs = kwargs['audio_embd_layer']\n"}
+,{"stream_name":"stderr","time":110.498597388,"data":"--\u003e 673         self.audio_embed = Phi4MMAudioEmbedding(config, **self.audio_embd_layer_kwargs)\n"}
+,{"stream_name":"stderr","time":110.498601729,"data":"    674 \n"}
+,{"stream_name":"stderr","time":110.498605523,"data":"    675         self.input_image_embeds = None\n"}
+,{"stream_name":"stderr","time":110.498610129,"data":"\n"}
+,{"stream_name":"stderr","time":110.498614374,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/modeling_phi4mm.py in __init__(self, config, **kwargs)\n"}
+,{"stream_name":"stderr","time":110.498618863,"data":"    486             encoder_config = config.audio_processor.get(\"config\", None)\n"}
+,{"stream_name":"stderr","time":110.49862332,"data":"    487             assert encoder_config is not None\n"}
+,{"stream_name":"stderr","time":110.498627808,"data":"--\u003e 488             self.encoder = ConformerEncoder(**encoder_config)\n"}
+,{"stream_name":"stderr","time":110.498632397,"data":"    489 \n"}
+,{"stream_name":"stderr","time":110.498636702,"data":"    490             # fake initialization, create encoder_embedding layer only so that\n"}
+,{"stream_name":"stderr","time":110.498640931,"data":"\n"}
+,{"stream_name":"stderr","time":110.498650284,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/speech_conformer_encoder.py in __init__(self, input_size, chunk_size, left_chunk, num_lang, attention_dim, attention_heads, linear_units, num_blocks, dropout_rate, input_layer, causal, batch_norm, cnn_out, cnn_layer_norm, ext_pw_out_channel, ext_pw_kernel_size, depthwise_seperable_out_channel, depthwise_multiplier, chunk_se, kernel_size, activation, conv_activation, conv_glu_type, bias_in_glu, linear_glu_in_convm, attention_glu_type, export, extra_layer_output_idx, extra_multi_layer_output_idxs, activation_checkpointing, relative_attention_bias_args, time_reduction, use_pt_scaled_dot_product_attention, nemo_conv_settings, conv2d_extra_padding, replication_pad_for_subsample_embedding, attention_group_size, encoder_embedding_config)\n"}
+,{"stream_name":"stderr","time":110.498663227,"data":"   2744         encoder_embedding_config=None,\n"}
+,{"stream_name":"stderr","time":110.498667946,"data":"   2745     ):\n"}
+,{"stream_name":"stderr","time":110.498672192,"data":"-\u003e 2746         super().__init__(\n"}
+,{"stream_name":"stderr","time":110.498676738,"data":"   2747             input_size,\n"}
+,{"stream_name":"stderr","time":110.498680819,"data":"   2748             chunk_size,\n"}
+,{"stream_name":"stderr","time":110.498685043,"data":"\n"}
+,{"stream_name":"stderr","time":110.498689001,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/speech_conformer_encoder.py in __init__(self, input_size, chunk_size, left_chunk, attention_dim, attention_heads, input_layer, cnn_out, cnn_layer_norm, time_reduction, dropout_rate, padding_idx, relative_attention_bias_args, positional_dropout_rate, nemo_conv_settings, conv2d_extra_padding, attention_group_size, encoder_embedding_config)\n"}
+,{"stream_name":"stderr","time":110.498695181,"data":"   2296                     ), \"{i} should be specified outside of the NeMo dictionary\"\n"}
+,{"stream_name":"stderr","time":110.498699954,"data":"   2297 \n"}
+,{"stream_name":"stderr","time":110.498704254,"data":"-\u003e 2298             self.embed = NemoConvSubsampling(\n"}
+,{"stream_name":"stderr","time":110.498708466,"data":"   2299                 **default_nemo_conv_settings,\n"}
+,{"stream_name":"stderr","time":110.498713291,"data":"   2300             )\n"}
+,{"stream_name":"stderr","time":110.498717711,"data":"\n"}
+,{"stream_name":"stderr","time":110.498721711,"data":"~/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_4_hyphen_multimodal_hyphen_instruct/93f923e1a7727d1c4f446756212d9d3e8fcc5d81/speech_conformer_encoder.py in __init__(self, feat_in, feat_out, subsampling_factor, subsampling, conv_channels, subsampling_conv_chunking_factor, activation, is_causal)\n"}
+,{"stream_name":"stderr","time":110.498726943,"data":"   1433                 repeat_num=self._sampling_num,\n"}
+,{"stream_name":"stderr","time":110.498731073,"data":"   1434             )\n"}
+,{"stream_name":"stderr","time":110.498734946,"data":"-\u003e 1435             self.out = torch.nn.Linear(conv_channels * int(out_length), feat_out)\n"}
+,{"stream_name":"stderr","time":110.498738935,"data":"   1436             self.conv2d_subsampling = True\n"}
+,{"stream_name":"stderr","time":110.498742819,"data":"   1437         elif subsampling in [\"striding_conv1d\", \"dw_striding_conv1d\"]:\n"}
+,{"stream_name":"stderr","time":110.498747345,"data":"\n"}
+,{"stream_name":"stderr","time":110.498751346,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/_device.py in __torch_function__(self, func, types, args, kwargs)\n"}
+,{"stream_name":"stderr","time":110.498756739,"data":"    114         if func in _device_constructors() and kwargs.get(\"device\") is None:\n"}
+,{"stream_name":"stderr","time":110.498761383,"data":"    115             kwargs[\"device\"] = self.device\n"}
+,{"stream_name":"stderr","time":110.498765963,"data":"--\u003e 116         return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":110.498770418,"data":"    117 \n"}
+,{"stream_name":"stderr","time":110.498774597,"data":"    118 \n"}
+,{"stream_name":"stderr","time":110.498778964,"data":"\n"}
+,{"stream_name":"stderr","time":110.498783002,"data":"/usr/local/lib/python3.13/dist-packages/torch/_meta_registrations.py in meta_local_scalar_dense(self)\n"}
+,{"stream_name":"stderr","time":110.498787641,"data":"   8084 @register_meta(aten._local_scalar_dense)\n"}
+,{"stream_name":"stderr","time":110.498795748,"data":"   8085 def meta_local_scalar_dense(self: Tensor):\n"}
+,{"stream_name":"stderr","time":110.498800183,"data":"-\u003e 8086     raise RuntimeError(\"Tensor.item() cannot be called on meta tensors\")\n"}
+,{"stream_name":"stderr","time":110.498804738,"data":"   8087 \n"}
+,{"stream_name":"stderr","time":110.498809062,"data":"   8088 \n"}
+,{"stream_name":"stderr","time":110.498813432,"data":"\n"}
+,{"stream_name":"stderr","time":110.498817574,"data":"RuntimeError: Tensor.item() cannot be called on meta tensors\n"}
+,{"stream_name":"stderr","time":110.498822114,"data":"\n"}
+,{"stream_name":"stderr","time":112.730930634,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":112.730979074,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":112.88234,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":112.882366598,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":113.633481723,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":113.731835556,"data":"[NbConvertApp] Writing 260963 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":116.273227249,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":116.835418865,"data":"[NbConvertApp] Writing 528301 bytes to __results__.html\n"}
+]

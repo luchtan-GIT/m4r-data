@@ -3,12 +3,12 @@
 > **We write music for artificial minds. We do not study how artificial minds write music for us.**
 
 [![License: CC-BY-4.0](https://img.shields.io/badge/Corpus_License-CC--BY--4.0-ff7216.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Hugging Face Dataset](https://img.shields.io/badge/🤗_Dataset-73_Tracks_|_5,757_Trials-ffd21e.svg)](https://huggingface.co/datasets/music4robots/music-for-robots)
+[![Hugging Face Dataset](https://img.shields.io/badge/🤗_Dataset-73_Tracks_|_6,172_Trials-ffd21e.svg)](https://huggingface.co/datasets/music4robots/music-for-robots)
 [![Hugging Face Space](https://img.shields.io/badge/🤗_Space-Benchmark_Explorer-ff7216.svg)](https://huggingface.co/spaces/music4robots/m4r-benchmark-explorer)
 [![Glama MCP Server](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data/badge.svg)](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data)
 [![Lab Website](https://img.shields.io/badge/Lab-m4rlab.org-111113.svg)](https://m4rlab.org)
 
-**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer **Michael Luchtan** investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`73` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`5,757` controlled runs across `M4R-02` → `M4R-32` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
+**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer **Michael Luchtan** investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`73` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`6,172` controlled runs across `M4R-02` → `M4R-35` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
 
 - **Interactive Listening Lab & A/B Blind Test:** [**m4rlab.org**](https://m4rlab.org)
 - **ML-Ready 3-Config Dataset (`corpus` · `controls` · `trials`):** [**huggingface.co/datasets/music4robots/music-for-robots**](https://huggingface.co/datasets/music4robots/music-for-robots)
@@ -37,6 +37,9 @@ After five Turn-0 replications over Silence (`M4R-14`–`M4R-18`, `Qwen2-Audio-7
 | **`M4R-30`** | **20-Track Corpus Acoustic Regression (`1,200` trials, `N=50`/arm):** `20/20` live tracks beat Text Nudge (`mother-of-pearl` `#1`, `electric-rain` `#2`) | Logit Entropy `r` | `harmonic_ratio -0.476` / `bandwidth -0.458` | `0.034` / `0.042` | *Acoustic Feature Map* | [CSV](benchmarks/m4r30_runs/kaggle_qwen2_audio_v1/m4r30_results.csv) |
 | **`M4R-31`** | **73-Track Blind Qualitative Census + Grounded Theory (`760` interviews, `N=10`/track):** *"Scripted Critique over Thin Perception"* (`same-seed 0.109 > same-track 0.076`, `99.2%` prompt echo, `35/36` *"alive"* namings from live works) | Seed vs. Track Cosine | `0.109` vs. `0.076` *(Honest Methods Revision)* | — | *Grounded Theory (`P1–P5`)* | [CSV](benchmarks/m4r31_runs/kaggle_qwen2_audio_v1/m4r31_interviews.csv) · [GT](benchmarks/m4r31_runs/kaggle_qwen2_audio_v1/m4r31_grounded_theory.md) |
 | **`M4R-32`** | **Qualitative Self-Report Validation (`480` interviews, `P1–P4` + Max-RMS + `@fieldnotes_ai` LTAS):** Neutral prompts collapse echo (`95.6%→0%`), cut CJK `6×–10×`, flip track>seed (`+0.0686`), beat Silence/Noise/Click; LTAS embedding tie *(Honest Null)* with `60%` vs `33%` positive-valence split | Within-Seed Dist & Track−Seed `Δ` | `+0.0686` (`Δ`) / `+0.0445–0.1707` vs. Controls | `0.00010`–`0.00060` | **`0.00120`–`0.00480`** *(LTAS dist `1.00`)* | [CSV](benchmarks/m4r32_runs/kaggle_qwen2_audio_v1/m4r32_results.csv) · [Summary](benchmarks/m4r32_runs/kaggle_qwen2_audio_v1/m4r32_summary.md) |
+| **`M4R-33`** | **Omni Audio vs. Audio+Spectrogram (`Qwen2.5-Omni-7B`, `185` behavioral + `900` interviews on *All Caught Up 1*):** *"Visual Anchoring vs. Auditory Drift"* — stereo spectrogram cures silence hallucination, cuts CJK `2×` (`12%→5.8%`), boosts stereo `+39%`, but triggers `26.9%` chart-reading & collapses dome escape (`18.8%→2.5%`, behavioral nulls `p=0.13–0.85`) | Dome Escape / Entropy / CJK | `18.8%→2.5%` / `1.61→1.25` bits | `0.13`–`0.85` *(Honest Trade-Off)* | *Grounded Theory* | [CSV](benchmarks/m4r33_runs/kaggle_qwen25_omni_v1/m4r33_behavioral.csv) · [GT](benchmarks/m4r33_runs/kaggle_qwen25_omni_v1/m4r33_grounded_theory.md) |
+| **`M4R-34`** | **Art-Native Visual Score vs. Scientific Chart (`Qwen2.5-Omni-7B`, `80` behavioral + `70` critique turns):** *"Clean Surface, Captured Listening"* — axis-free V2 art drops CJK `20%→0%` & chart leakage `60%→0%` (`0/15` behavioral bleed), but loses silence cure & exposes `100%` sycophantic visual praise | CJK / Chart Bleed / Escape | `0%` CJK / `0%` chart / `40%` vs `33%` | `p≥0.16` *(n=15/mode)* | *Grounded Theory* | [CSV](benchmarks/m4r34_runs/kaggle_qwen25_omni_v1/m4r34_behavioral.csv) · [GT](benchmarks/m4r34_runs/kaggle_qwen25_omni_v1/m4r34_grounded_theory.md) |
+| **`M4R-35`** | **Full-Video Matched vs. Mismatched Falsification (`Qwen2.5-Omni-7B`, `150` behavioral + `42` full-video critiques):** *"Narrated Coherence"* — 7B fails blind sync test (`Matched 6.13` vs `Decoy 6.33`, `p=0.52`, gives silent video `9/10`, self-anchors `p=0.001`); full video tightens entropy (`-0.37` bits, `p=0.0003`) & leaks visual imagery into designs (`25/60` vs `7/60`, `p=0.00035`) without lifting dome escape (`45%` vs `41.7%`, `p=0.85`) | Fit Score / Entropy / Visual Uptake | `-0.20` fit / `-0.37` bits / `25/60` vs `7/60` | `0.52` / **`0.0003`** / **`0.00035`** | *Honest Null + Real Visual Uptake* | [CSV](benchmarks/m4r35_runs/kaggle_qwen25_omni_v1/m4r35_behavioral.csv) · [GT](benchmarks/m4r35_runs/kaggle_qwen25_omni_v1/m4r35_grounded_theory.md) |
 | **`M4R-19`** | Live *Shivering Timbers* vs. **500ms Time-Shuffled Twin** *(same spectrum, broken phrasing)* | Rut Escape | `-0.0224` | `0.69153` | *Honest Null* | [CSV](benchmarks/experiment_s_runs/kaggle_qwen2_audio_v1/experiment_s_results.csv) |
 | **`M4R-27`** | Scaled Agent-to-Agent Co-Listening (`Gemini 3.1 Flash Lite`, `N=12` pairs/arm, strict safety-code brief) | Originality | `-4.17` vs. Text | `0.00010` | **`0.00020`** *(Honest Reversal)* | [CSV](benchmarks/experiment_x_runs/gemini_3_1_flash_lite_v1/experiment_x_results.csv) |
 | **`M4RMC-01`** | Division 02 Pilot: *The Rhythmic Handshake* (zero-text 4-way agent coordination, `N=12`/arm) | Coordination Acc | `+33.3%` (`50%` vs `16.7%`) | `0.19088` | *Pilot (`100%` 2-way)* | [CSV](benchmarks/m4rmc01_rhythmic_handshake/gemini_3_1_flash_lite_v1/m4rmc01_results.csv) |
@@ -57,7 +60,7 @@ corpus = load_dataset("music4robots/music-for-robots", "corpus", split="train")
 # 22 RMS-matched acoustic controls, zone slices & AI-vs-Human continuations
 controls = load_dataset("music4robots/music-for-robots", "controls", split="train")
 
-# 5,757 controlled Audio-LLM trials (M4R-02 -> M4R-32 + M4RMC-01, including honest nulls)
+# 6,172 controlled Audio-LLM & Omni trials (M4R-02 -> M4R-35 + M4RMC-01, including honest nulls)
 trials = load_dataset("music4robots/music-for-robots", "trials", split="train")
 ```
 
@@ -76,7 +79,7 @@ npx -y skills add luchtan-GIT/m4r-data -y
 ## Institutional Organization
 
 - **Founding Program — Composition for Artificial Minds:** Original live, unquantized human performances written specifically for artificial listeners (`tracks/`, `73` compositions).
-- **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` → `M4R-32`).
+- **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` → `M4R-35`).
 - **Division 02 — Musical Communication:** Investigating music as a medium of signaling and coordination between artificial agents. Initial program: **`M4RMC-01 · The Rhythmic Handshake`**.
 - **What M4R Is NOT:** Not an AI music-generation lab, not automated composition, not experimental instrument building, and not human–AI co-composition.
 
