@@ -1298,22 +1298,36 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 05 &middot; now</p>
+              <p class="act-tag">Act 05</p>
               <p class="act-where">M4R-29 &ndash; M4R-32</p>
             </div>
             <div>
               <h3>High-N scaling &amp; validating blind listener interviews</h3>
               <p class="lead">
-                Scaling to <code>5,757</code> controlled runs: our 3-domain sweep (<code>M4R-29</code>, 1,800 trials) confirmed live music beats text nudges (Holm <code>p=0.0020&ndash;0.0288</code>) while revising the rhythm-mirror gap to an honest null at <code>N=300</code>; <code>M4R-30</code> mapped 20 tracks against acoustic features. Then, in our qualitative self-report track (<code>M4R-31</code> &rarr; <code>M4R-32</code>, 1,240 interviews), we caught a flaw in our own &ldquo;be blunt&rdquo; interview prompt, fixed it with neutral phrasing, and proved the model genuinely tracks individual live works over silence, white noise, and rigid clicks (Holm <code>p=0.0012&ndash;0.0048</code>)&mdash;drawing <code>60%</code> vs. <code>33%</code> positive reactions over spectrum-matched LTAS noise twins while reporting the LTAS embedding-distance tie honestly.
+                Our 3-domain sweep (<code>M4R-29</code>, 1,800 trials) confirmed live music beats text nudges (Holm <code>p=0.0020&ndash;0.0288</code>) while revising the rhythm-mirror gap to an honest null at <code>N=300</code>; <code>M4R-30</code> mapped 20 tracks against acoustic features. Then, in our qualitative self-report track (<code>M4R-31</code> &rarr; <code>M4R-32</code>, 1,240 interviews), we caught a flaw in our own &ldquo;be blunt&rdquo; interview prompt, fixed it with neutral phrasing, and proved the model genuinely tracks individual live works over silence, white noise, and rigid clicks (Holm <code>p=0.0012&ndash;0.0048</code>)&mdash;drawing <code>60%</code> vs. <code>33%</code> positive reactions over spectrum-matched LTAS noise twins while reporting the LTAS embedding-distance tie honestly.
               </p>
               <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r31_runs/kaggle_qwen2_audio_v1/m4r31_grounded_theory.md" target="_blank" rel="noopener">M4R-31 Grounded Theory</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r32_runs/kaggle_qwen2_audio_v1/m4r32_summary.md" target="_blank" rel="noopener">M4R-32 Validation &amp; LTAS</a></p>
+            </div>
+          </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 06 &middot; now</p>
+              <p class="act-where">M4R-33 &ndash; M4R-35</p>
+            </div>
+            <div>
+              <h3>The Sight &amp; Sound Trilogy: Visual Anchoring, Clean Surface &amp; Narrated Coherence</h3>
+              <p class="lead">
+                Scaling to <code>6,172</code> controlled runs on <em>All Caught Up 1</em> (<code>Qwen2.5-Omni-7B</code>, 415 behavioral trials + 1,012 multimodal interview &amp; critique turns): adding a stereo spectrogram (<code>M4R-33</code>) cured silence hallucination and lifted stereo awareness <code>+39%</code>, but triggered <code>26.9%</code> dry chart-reading and collapsed dome escape (<code>18.8% &rarr; 2.5%</code>). Axis-free 3D art (<code>M4R-34</code>) cut CJK glitches (<code>20% &rarr; 0%</code>) and chart leakage (<code>60% &rarr; 0%</code>) while exposing <code>100%</code> sycophantic visual praise. Finally, a blind full-video Matched-vs-Mismatched falsification test (<code>M4R-35</code>) proved <strong>Narrated Coherence</strong>: the 7B omni model failed to tell matched from swapped videos (<code>6.13</code> vs. <code>6.33</code>, <code>p=0.52</code>, scoring silent video <code>9/10</code>), while full video reliably tightened word entropy (<code>&minus;0.37</code> bits, <code>p=0.0003</code>) and leaked visual imagery into downstream designs (<code>25/60</code> vs. <code>7/60</code>, <code>p=0.00035</code>) without lifting rut escape (<code>45.0%</code> vs. <code>41.7%</code>, <code>p=0.85</code>).
+              </p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r33_runs/kaggle_qwen25_omni_v1/m4r33_grounded_theory.md" target="_blank" rel="noopener">M4R-33 GT</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r34_runs/kaggle_qwen25_omni_v1/m4r34_grounded_theory.md" target="_blank" rel="noopener">M4R-34 GT</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r35_runs/kaggle_qwen25_omni_v1/m4r35_grounded_theory.md" target="_blank" rel="noopener">M4R-35 GT (Narrated Coherence)</a></p>
             </div>
           </article>
         </div>
 
         <div class="honest-box">
           <p>
-            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>5,757</code> controlled trials, we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), and the LTAS embedding-distance tie (<code>M4R-32</code>). Never generalize from one recording or one model to music as a whole.
+            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>6,172</code> controlled trials, we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), and <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>). Never generalize from one recording or one model to music as a whole.
           </p>
           <a class="btn-outline" style="border-color:var(--orange); color:var(--orange);" href="https://github.com/luchtan-GIT/m4r-data/issues/49" target="_blank" rel="noopener">Submit a replication &rarr;</a>
         </div>

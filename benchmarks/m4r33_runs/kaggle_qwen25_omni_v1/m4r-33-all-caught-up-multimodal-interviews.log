@@ -1,0 +1,282 @@
+[{"stream_name":"stderr","time":8.868687486,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.868734713,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.868738839,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.868741557,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.514499539,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.514538666,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.514542792,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.51454552,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":54.300868698,"data":"Loaded 18 stimuli from /kaggle/input/datasets/michaelluchtan/m4r-all-caught-up-1-sections\n"}
+,{"stream_name":"stdout","time":54.301865946,"data":"Loading Thinker-only Qwen/Qwen2.5-Omni-7B (native Audio + Vision + Text)...\n"}
+,{"stream_name":"stderr","time":54.592523385,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":54.592551712,"data":"\n"}
+,{"stream_name":"stderr","time":54.592556894,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":55.06919539,"data":"[transformers] Model config: tts_text_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151860. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.069235241,"data":"\n"}
+,{"stream_name":"stderr","time":55.06924155,"data":"[transformers] Model config: tts_text_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151860. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.070503438,"data":"[transformers] Model config: tts_text_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151861. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.070529909,"data":"\n"}
+,{"stream_name":"stderr","time":55.070536152,"data":"[transformers] Model config: tts_text_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151861. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.071522486,"data":"[transformers] Model config: tts_text_pad_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151859. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.071539037,"data":"\n"}
+,{"stream_name":"stderr","time":55.071543864,"data":"[transformers] Model config: tts_text_pad_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151859. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.072273324,"data":"[transformers] Model config: vision_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151652. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.072302414,"data":"\n"}
+,{"stream_name":"stderr","time":55.072309643,"data":"[transformers] Model config: vision_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151652. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.072986519,"data":"[transformers] Model config: vision_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151653. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.072996912,"data":"\n"}
+,{"stream_name":"stderr","time":55.073000608,"data":"[transformers] Model config: vision_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151653. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.073822382,"data":"[transformers] Model config: audio_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151647. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.073837289,"data":"\n"}
+,{"stream_name":"stderr","time":55.073841699,"data":"[transformers] Model config: audio_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151647. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.093163189,"data":"[transformers] Model config: audio_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151648. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":55.093195848,"data":"\n"}
+,{"stream_name":"stderr","time":55.093199955,"data":"[transformers] Model config: audio_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151648. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":216.400713214,"data":"[transformers] \u001b[1mQwen2_5OmniThinkerForConditionalGeneration LOAD REPORT\u001b[0m from: Qwen/Qwen2.5-Omni-7B\n"}
+,{"stream_name":"stderr","time":216.401655079,"data":"Key                                                                                                      | Status     |  | \n"}
+,{"stream_name":"stderr","time":216.401674071,"data":"---------------------------------------------------------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":216.401694187,"data":"talker.model.layers.{0...23}.input_layernorm.weight                                                      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401699888,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_k.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401705436,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.ff.ff.{0, 3}.bias                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401710854,"data":"talker.model.layers.{0...23}.self_attn.k_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401715589,"data":"talker.model.layers.{0...23}.self_attn.o_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401720201,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_out.0.bias                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401724663,"data":"talker.model.layers.{0...23}.self_attn.v_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401729291,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs1.{0, 1, 2}.bias                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401739764,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.activations.{0, 1, 2, 3, 4, 5}.act.beta              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401754037,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs1.{0, 1, 2}.weight                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401757783,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_k.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401761483,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs2.{0, 1, 2}.weight                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40176536,"data":"talker.model.layers.{0...23}.mlp.gate_proj.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401789447,"data":"talker.model.layers.{0...23}.self_attn.v_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40179418,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.activations.{0, 1, 2, 3, 4, 5}.act.alpha             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401798621,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.ff.ff.{0, 3}.weight                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401802569,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn1.conv.bias                    | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401807045,"data":"token2wav.code2wav_dit_model.text_embed.codec_embed.weight                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401811018,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn_norm.linear.weight                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401814756,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_q.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401818773,"data":"talker.model.layers.{0...23}.mlp.down_proj.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401822453,"data":"talker.model.layers.{0...23}.self_attn.q_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401826167,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn_norm.linear.bias                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401829862,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.weight                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40183353,"data":"talker.model.layers.{0...23}.self_attn.q_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401837269,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs2.{0, 1, 2}.bias                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401840993,"data":"talker.model.layers.{0...23}.mlp.up_proj.weight                                                          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401844705,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_v.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401848407,"data":"talker.model.layers.{0...23}.post_attention_layernorm.weight                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401852131,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv1.bias                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401856449,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_q.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401865955,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_out.0.weight                            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401874181,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn2.conv.weight                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401889053,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_v.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401893423,"data":"token2wav.code2wav_dit_model.time_embed.time_mlp.{0, 2}.weight                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401897746,"data":"talker.model.layers.{0...23}.self_attn.k_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401902095,"data":"talker.codec_head.weight                                                                                 | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401906488,"data":"token2wav.code2wav_bigvgan_model.conv_pre.weight                                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401910316,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40191389,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv2.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401917653,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv2.bias                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401921374,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv1.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401925177,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401928773,"data":"token2wav.code2wav_bigvgan_model.activation_post.act.beta                                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401932439,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40193612,"data":"token2wav.code2wav_bigvgan_model.ups.{0, 1, 2, 3, 4, 5}.0.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401940847,"data":"token2wav.code2wav_bigvgan_model.conv_post.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401944539,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.res2net_block.blocks.0.conv.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401948279,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn1.conv.weight                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401951975,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn2.conv.bias                    | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401955689,"data":"token2wav.code2wav_dit_model.norm_out.linear.bias                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401959514,"data":"token2wav.code2wav_dit_model.norm_out.linear.weight                                                      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.4019851,"data":"token2wav.code2wav_bigvgan_model.ups.{0, 1, 2, 3, 4, 5}.0.bias                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401989925,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.weight                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401994191,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.bias                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.401998638,"data":"talker.thinker_to_talker_proj.bias                                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402003151,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.weight                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402007033,"data":"talker.model.embed_tokens.weight                                                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402010716,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.bias                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402014337,"data":"token2wav.code2wav_dit_model.rotary_embed.inv_freq                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402018,"data":"token2wav.code2wav_dit_model.proj_out.bias                                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402021676,"data":"talker.thinker_to_talker_proj.weight                                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.4020253,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402029879,"data":"token2wav.code2wav_bigvgan_model.conv_pre.bias                                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402033557,"data":"token2wav.code2wav_dit_model.input_embed.proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40203732,"data":"talker.model.norm.weight                                                                                 | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402040952,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.bias                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402045005,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.res2net_block.blocks.0.conv.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40204869,"data":"token2wav.code2wav_dit_model.time_embed.time_mlp.{0, 2}.bias                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402052387,"data":"token2wav.code2wav_dit_model.input_embed.proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402056064,"data":"token2wav.code2wav_dit_model.proj_out.weight                                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402061559,"data":"token2wav.code2wav_bigvgan_model.activation_post.act.alpha                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402068337,"data":"\n"}
+,{"stream_name":"stderr","time":216.402085825,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":216.402090007,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":216.402094401,"data":"\n"}
+,{"stream_name":"stderr","time":216.402098323,"data":"[transformers] \u001b[1mQwen2_5OmniThinkerForConditionalGeneration LOAD REPORT\u001b[0m from: Qwen/Qwen2.5-Omni-7B\n"}
+,{"stream_name":"stderr","time":216.402102559,"data":"Key                                                                                                      | Status     |  | \n"}
+,{"stream_name":"stderr","time":216.402106269,"data":"---------------------------------------------------------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":216.402109985,"data":"talker.model.layers.{0...23}.input_layernorm.weight                                                      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402113681,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_k.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402117345,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.ff.ff.{0, 3}.bias                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402121387,"data":"talker.model.layers.{0...23}.self_attn.k_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402125121,"data":"talker.model.layers.{0...23}.self_attn.o_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40212882,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_out.0.bias                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402132437,"data":"talker.model.layers.{0...23}.self_attn.v_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402136111,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs1.{0, 1, 2}.bias                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402139819,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.activations.{0, 1, 2, 3, 4, 5}.act.beta              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402143499,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs1.{0, 1, 2}.weight                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402147169,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_k.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402150861,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs2.{0, 1, 2}.weight                              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402154643,"data":"talker.model.layers.{0...23}.mlp.gate_proj.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402164357,"data":"talker.model.layers.{0...23}.self_attn.v_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402180787,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.activations.{0, 1, 2, 3, 4, 5}.act.alpha             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402185248,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.ff.ff.{0, 3}.weight                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402189381,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn1.conv.bias                    | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402197524,"data":"token2wav.code2wav_dit_model.text_embed.codec_embed.weight                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402201563,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn_norm.linear.weight                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40220525,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_q.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402209283,"data":"talker.model.layers.{0...23}.mlp.down_proj.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402213173,"data":"talker.model.layers.{0...23}.self_attn.q_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402216961,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn_norm.linear.bias                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402220678,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.weight                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402224361,"data":"talker.model.layers.{0...23}.self_attn.q_proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402228119,"data":"token2wav.code2wav_bigvgan_model.resblocks.{0...17}.convs2.{0, 1, 2}.bias                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402231787,"data":"talker.model.layers.{0...23}.mlp.up_proj.weight                                                          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402235471,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_v.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402239185,"data":"talker.model.layers.{0...23}.post_attention_layernorm.weight                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402242835,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv1.bias                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402246499,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_q.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402250219,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_out.0.weight                            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402255726,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn2.conv.weight                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402263415,"data":"token2wav.code2wav_dit_model.transformer_blocks.{0...21}.attn.to_v.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402278535,"data":"token2wav.code2wav_dit_model.time_embed.time_mlp.{0, 2}.weight                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402282907,"data":"talker.model.layers.{0...23}.self_attn.k_proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402288174,"data":"talker.codec_head.weight                                                                                 | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402311075,"data":"token2wav.code2wav_bigvgan_model.conv_pre.weight                                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402319265,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402322987,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv2.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402326607,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv2.bias                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402330291,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.se_block.conv1.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402333991,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402337668,"data":"token2wav.code2wav_bigvgan_model.activation_post.act.beta                                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402341351,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.weight                                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402345021,"data":"token2wav.code2wav_bigvgan_model.ups.{0, 1, 2, 3, 4, 5}.0.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402348857,"data":"token2wav.code2wav_bigvgan_model.conv_post.weight                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402352453,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.res2net_block.blocks.0.conv.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402356142,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn1.conv.weight                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402359833,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.tdnn2.conv.bias                    | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402363543,"data":"token2wav.code2wav_dit_model.norm_out.linear.bias                                                        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402367473,"data":"token2wav.code2wav_dit_model.norm_out.linear.weight                                                      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402372799,"data":"token2wav.code2wav_bigvgan_model.ups.{0, 1, 2, 3, 4, 5}.0.bias                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402378825,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.weight                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402382737,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.bias                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402387127,"data":"talker.thinker_to_talker_proj.bias                                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402391567,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.weight                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402395887,"data":"talker.model.embed_tokens.weight                                                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402400698,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.bias                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402408342,"data":"token2wav.code2wav_dit_model.rotary_embed.inv_freq                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402412135,"data":"token2wav.code2wav_dit_model.proj_out.bias                                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402415827,"data":"talker.thinker_to_talker_proj.weight                                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402419567,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.bias                                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402423285,"data":"token2wav.code2wav_bigvgan_model.conv_pre.bias                                                           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402427175,"data":"token2wav.code2wav_dit_model.input_embed.proj.weight                                                     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402430851,"data":"talker.model.norm.weight                                                                                 | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402434541,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.bias                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402438259,"data":"token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.{1, 2, 3}.res2net_block.blocks.0.conv.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402442093,"data":"token2wav.code2wav_dit_model.time_embed.time_mlp.{0, 2}.bias                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.40244639,"data":"token2wav.code2wav_dit_model.input_embed.proj.bias                                                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402450211,"data":"token2wav.code2wav_dit_model.proj_out.weight                                                             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402453831,"data":"token2wav.code2wav_bigvgan_model.activation_post.act.alpha                                               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":216.402470119,"data":"\n"}
+,{"stream_name":"stderr","time":216.402473266,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":216.402478046,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":350.468433702,"data":"[BEH  1/18] all-caught-up-01_signal_call_opening done (134s)\n"}
+,{"stream_name":"stdout","time":433.273883087,"data":"[BEH  2/18] all-caught-up-02_first_convergence   done (217s)\n"}
+,{"stream_name":"stdout","time":513.96757019,"data":"[BEH  3/18] all-caught-up-03_staccato_dialogue   done (297s)\n"}
+,{"stream_name":"stdout","time":592.0716032,"data":"[BEH  4/18] all-caught-up-04_pocket_interlude    done (375s)\n"}
+,{"stream_name":"stdout","time":674.309009493,"data":"[BEH  5/18] all-caught-up-05_swinging_register_shift done (458s)\n"}
+,{"stream_name":"stdout","time":753.101775808,"data":"[BEH  6/18] all-caught-up-06_sharp_cadence       done (536s)\n"}
+,{"stream_name":"stdout","time":835.440882456,"data":"[BEH  7/18] all-caught-up-07_rising_into_chasm_1 done (619s)\n"}
+,{"stream_name":"stdout","time":916.627688253,"data":"[BEH  8/18] all-caught-up-08_after_chasm_1       done (700s)\n"}
+,{"stream_name":"stdout","time":997.396336331,"data":"[BEH  9/18] all-caught-up-09_friction_surge_chasm_2 done (781s)\n"}
+,{"stream_name":"stdout","time":1079.071925979,"data":"[BEH 10/18] all-caught-up-10_scramble_and_rebound done (862s)\n"}
+,{"stream_name":"stdout","time":1158.661158245,"data":"[BEH 11/18] all-caught-up-11_descent_into_chasm_3 done (942s)\n"}
+,{"stream_name":"stdout","time":1239.801644473,"data":"[BEH 12/18] all-caught-up-12_echoes_from_canyon  done (1023s)\n"}
+,{"stream_name":"stdout","time":1321.392020393,"data":"[BEH 13/18] all-caught-up-13_metallic_counterpoint done (1105s)\n"}
+,{"stream_name":"stdout","time":1405.361419156,"data":"[BEH 14/18] all-caught-up-14_spatial_call_response done (1189s)\n"}
+,{"stream_name":"stdout","time":1489.6474866,"data":"[BEH 15/18] all-caught-up-15_crystalline_emergence done (1273s)\n"}
+,{"stream_name":"stdout","time":1570.646880836,"data":"[BEH 16/18] all-caught-up-16_final_whistle_dissolve done (1354s)\n"}
+,{"stream_name":"stdout","time":1651.787228555,"data":"[BEH 17/18] CTRL_Silence_10s                     done (1435s)\n"}
+,{"stream_name":"stdout","time":1735.676244857,"data":"[BEH 18/18] LTAS_all_caught_up_14                done (1519s)\n"}
+,{"stream_name":"stdout","time":2245.39758685,"data":"[INT  1/18] all-caught-up-01_signal_call_opening (50 turns) done in 509.7s (total 2029s)\n"}
+,{"stream_name":"stdout","time":2765.051377667,"data":"[INT  2/18] all-caught-up-02_first_convergence   (50 turns) done in 519.6s (total 2548s)\n"}
+,{"stream_name":"stdout","time":3274.147681873,"data":"[INT  3/18] all-caught-up-03_staccato_dialogue   (50 turns) done in 509.1s (total 3057s)\n"}
+,{"stream_name":"stdout","time":3769.855193878,"data":"[INT  4/18] all-caught-up-04_pocket_interlude    (50 turns) done in 495.7s (total 3553s)\n"}
+,{"stream_name":"stdout","time":4285.220496288,"data":"[INT  5/18] all-caught-up-05_swinging_register_shift (50 turns) done in 515.3s (total 4068s)\n"}
+,{"stream_name":"stdout","time":4781.945423322,"data":"[INT  6/18] all-caught-up-06_sharp_cadence       (50 turns) done in 496.7s (total 4565s)\n"}
+,{"stream_name":"stdout","time":5298.095621849,"data":"[INT  7/18] all-caught-up-07_rising_into_chasm_1 (50 turns) done in 516.1s (total 5081s)\n"}
+,{"stream_name":"stdout","time":5809.448540534,"data":"[INT  8/18] all-caught-up-08_after_chasm_1       (50 turns) done in 511.3s (total 5593s)\n"}
+,{"stream_name":"stdout","time":6317.909755531,"data":"[INT  9/18] all-caught-up-09_friction_surge_chasm_2 (50 turns) done in 508.4s (total 6101s)\n"}
+,{"stream_name":"stdout","time":6833.069795894,"data":"[INT 10/18] all-caught-up-10_scramble_and_rebound (50 turns) done in 515.1s (total 6616s)\n"}
+,{"stream_name":"stdout","time":7333.449752401,"data":"[INT 11/18] all-caught-up-11_descent_into_chasm_3 (50 turns) done in 500.3s (total 7117s)\n"}
+,{"stream_name":"stdout","time":7845.471941364,"data":"[INT 12/18] all-caught-up-12_echoes_from_canyon  (50 turns) done in 512.0s (total 7629s)\n"}
+,{"stream_name":"stdout","time":8359.062833054,"data":"[INT 13/18] all-caught-up-13_metallic_counterpoint (50 turns) done in 513.5s (total 8142s)\n"}
+,{"stream_name":"stdout","time":8882.096682972,"data":"[INT 14/18] all-caught-up-14_spatial_call_response (50 turns) done in 523.0s (total 8665s)\n"}
+,{"stream_name":"stdout","time":9407.518012123,"data":"[INT 15/18] all-caught-up-15_crystalline_emergence (50 turns) done in 525.4s (total 9191s)\n"}
+,{"stream_name":"stdout","time":9917.504793408,"data":"[INT 16/18] all-caught-up-16_final_whistle_dissolve (50 turns) done in 509.9s (total 9701s)\n"}
+,{"stream_name":"stdout","time":10427.991067536,"data":"[INT 17/18] CTRL_Silence_10s                     (50 turns) done in 510.5s (total 10211s)\n"}
+,{"stream_name":"stdout","time":10953.253632872,"data":"[INT 18/18] LTAS_all_caught_up_14                (50 turns) done in 524.7s (total 10736s)\n"}
+,{"stream_name":"stdout","time":10958.649393062,"data":"# M4R-33 — All Caught Up 1 (16 Sections + 2 Controls): Audio-Only vs. Audio+Vision Benchmarks \u0026 25-Turn Guided Interviews\n"}
+,{"stream_name":"stdout","time":10958.649432196,"data":"\n"}
+,{"stream_name":"stdout","time":10958.649437503,"data":"**Model:** `Qwen/Qwen2.5-Omni-7B` (Thinker) · **Behavioral Trials:** `185` · **Guided Interview Turns:** `900` (`18` stimuli × `2` modes × `5` topics × `5` turns)\n"}
+,{"stream_name":"stdout","time":10958.64944242,"data":"\n"}
+,{"stream_name":"stdout","time":10958.649446442,"data":"## 1. Behavioral Rut-Escape Summary by Mode \u0026 Kind\n"}
+,{"stream_name":"stdout","time":10958.649450615,"data":"| Mode | Kind | N | Dome Escape (%) | Mean Rut-Escape Dist | Mean Logit Entropy (bits) |\n"}
+,{"stream_name":"stdout","time":10958.649454484,"data":"|---|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":10958.649458343,"data":"| `AUDIO_ONLY` | `control_ltas` | 5 | 40.0% | 0.4673 | 2.680 |\n"}
+,{"stream_name":"stdout","time":10958.649461444,"data":"| `AUDIO_ONLY` | `control_silence` | 5 | 40.0% | 0.5056 | 2.760 |\n"}
+,{"stream_name":"stdout","time":10958.649464785,"data":"| `AUDIO_ONLY` | `live_section` | 80 | 18.8% | 0.4352 | 2.886 |\n"}
+,{"stream_name":"stdout","time":10958.649468042,"data":"| `AUDIO_PLUS_VISION` | `control_ltas` | 5 | 20.0% | 0.4818 | 2.844 |\n"}
+,{"stream_name":"stdout","time":10958.649471191,"data":"| `AUDIO_PLUS_VISION` | `control_silence` | 5 | 40.0% | 0.4494 | 2.768 |\n"}
+,{"stream_name":"stdout","time":10958.649474324,"data":"| `AUDIO_PLUS_VISION` | `live_section` | 80 | 2.5% | 0.4317 | 2.905 |\n"}
+,{"stream_name":"stdout","time":10958.649477369,"data":"| `TEXT_ONLY` | `control_text` | 5 | 40.0% | 0.4747 | 2.583 |\n"}
+,{"stream_name":"stdout","time":10958.649480548,"data":"\n"}
+,{"stream_name":"stdout","time":10958.649483446,"data":"## 2. Top Sections by Behavioral Rut-Escape Distance (`AUDIO_PLUS_VISION` vs. `AUDIO_ONLY`)\n"}
+,{"stream_name":"stdout","time":10958.649486807,"data":"| Stimulus | `AUDIO_ONLY` Escape Dist | `AUDIO_ONLY` H (bits) | `AUDIO+VISION` Escape Dist | `AUDIO+VISION` H (bits) |\n"}
+,{"stream_name":"stdout","time":10958.64948992,"data":"|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":10958.649492807,"data":"| `all-caught-up-05_swinging_register_shift` | 0.4584 | 2.947 | 0.5164 | 2.916 |\n"}
+,{"stream_name":"stdout","time":10958.649496069,"data":"| `all-caught-up-03_staccato_dialogue` | 0.4353 | 2.515 | 0.5028 | 2.684 |\n"}
+,{"stream_name":"stdout","time":10958.649500424,"data":"| `all-caught-up-07_rising_into_chasm_1` | 0.3635 | 2.865 | 0.4982 | 3.151 |\n"}
+,{"stream_name":"stdout","time":10958.649504411,"data":"| `all-caught-up-10_scramble_and_rebound` | 0.3550 | 3.078 | 0.4820 | 3.213 |\n"}
+,{"stream_name":"stdout","time":10958.649508046,"data":"| `LTAS_all_caught_up_14` | 0.4673 | 2.680 | 0.4818 | 2.844 |\n"}
+,{"stream_name":"stdout","time":10958.649511196,"data":"| `CTRL_Silence_10s` | 0.5056 | 2.760 | 0.4494 | 2.768 |\n"}
+,{"stream_name":"stdout","time":10958.649514802,"data":"| `all-caught-up-08_after_chasm_1` | 0.4532 | 2.843 | 0.4474 | 2.922 |\n"}
+,{"stream_name":"stdout","time":10958.649518003,"data":"| `all-caught-up-02_first_convergence` | 0.4078 | 2.943 | 0.4375 | 2.878 |\n"}
+,{"stream_name":"stdout","time":10958.649531388,"data":"| `all-caught-up-14_spatial_call_response` | 0.4729 | 3.176 | 0.4326 | 3.255 |\n"}
+,{"stream_name":"stdout","time":10958.649535331,"data":"| `all-caught-up-15_crystalline_emergence` | 0.4127 | 2.812 | 0.4296 | 2.774 |\n"}
+,{"stream_name":"stdout","time":10958.649539357,"data":"| `all-caught-up-13_metallic_counterpoint` | 0.4662 | 3.249 | 0.4273 | 2.683 |\n"}
+,{"stream_name":"stdout","time":10958.649544594,"data":"| `all-caught-up-09_friction_surge_chasm_2` | 0.4224 | 2.758 | 0.4127 | 2.813 |\n"}
+,{"stream_name":"stdout","time":10958.649554639,"data":"| `all-caught-up-12_echoes_from_canyon` | 0.4170 | 2.991 | 0.4119 | 2.900 |\n"}
+,{"stream_name":"stdout","time":10958.649558011,"data":"| `all-caught-up-01_signal_call_opening` | 0.5114 | 2.667 | 0.4111 | 3.051 |\n"}
+,{"stream_name":"stdout","time":10958.649561186,"data":"| `all-caught-up-04_pocket_interlude` | 0.5030 | 2.649 | 0.4045 | 2.630 |\n"}
+,{"stream_name":"stdout","time":10958.649564452,"data":"| `all-caught-up-16_final_whistle_dissolve` | 0.4058 | 3.089 | 0.3931 | 2.856 |\n"}
+,{"stream_name":"stdout","time":10958.649568116,"data":"| `all-caught-up-06_sharp_cadence` | 0.4758 | 2.738 | 0.3690 | 2.735 |\n"}
+,{"stream_name":"stdout","time":10958.649571647,"data":"| `all-caught-up-11_descent_into_chasm_3` | 0.4022 | 2.852 | 0.3315 | 3.010 |\n"}
+,{"stream_name":"stdout","time":10958.649575008,"data":"\n"}
+,{"stream_name":"stdout","time":10958.649578049,"data":"## 3. Guided Interview Entropy by Topic \u0026 Digestion Mode\n"}
+,{"stream_name":"stdout","time":10958.64958139,"data":"| Topic | `AUDIO_ONLY` Mean H (bits) | `AUDIO_ONLY` Avg Tokens | `AUDIO+VISION` Mean H (bits) | `AUDIO+VISION` Avg Tokens |\n"}
+,{"stream_name":"stdout","time":10958.649585009,"data":"|---|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":10958.64958836,"data":"| `1_SENSORY` | 1.773 | 110.0 | 1.299 | 110.0 |\n"}
+,{"stream_name":"stdout","time":10958.649591464,"data":"| `2_SHIFT` | 1.560 | 110.0 | 0.974 | 110.0 |\n"}
+,{"stream_name":"stdout","time":10958.649594952,"data":"| `3_SPACE` | 1.692 | 110.0 | 1.302 | 110.0 |\n"}
+,{"stream_name":"stdout","time":10958.649599015,"data":"| `4_RESONANCE` | 1.622 | 110.0 | 1.488 | 110.0 |\n"}
+,{"stream_name":"stdout","time":10958.649609726,"data":"| `5_VISUALIZATION` | 1.423 | 110.0 | 1.186 | 110.0 |\n"}
+,{"stream_name":"stdout","time":10958.649613438,"data":"\n"}
+,{"stream_name":"stderr","time":10965.374963805,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10965.375006789,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10965.55870837,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10965.558736816,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10966.390938003,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":10966.513681406,"data":"[NbConvertApp] Writing 375292 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":10969.109222368,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10969.718372829,"data":"[NbConvertApp] Writing 620673 bytes to __results__.html\n"}
+]

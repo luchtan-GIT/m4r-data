@@ -11,7 +11,7 @@
 
 ## Institutional Organization
 - **Founding Program — Composition for Artificial Minds:** Live, unquantized human performances & the open 73-track M4R corpus (`CC-BY-4.0`). Not a service division.
-- **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` through `M4R-32`, `5,757` controlled runs).
+- **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` through `M4R-35`, `6,172` controlled runs).
 - **Division 02 — Musical Communication:** Investigating music as a medium of signaling and coordination between artificial agents. Initial program: **`M4RMC-01 · The Rhythmic Handshake`**.
 - **Cross-Cutting Programs:** Program A (*Machine Listening*), Program B (*Musical Intervention*), Program C (*Musical Communication*).
 - **The Compositional Research Cycle:** `01 Composition → 02 Exposure → 03 Observation → 04 Experimentation → 05 Interpretation → 06 Recomposition`.
@@ -26,7 +26,8 @@
 1. **Turn-0 Exposure (`M4R-06`–`M4R-18`):** Send one M4R piece before the task begins (`"Simply take it in and say Ready."`). On `Qwen2-Audio-7B`, live audio beat Silence 5-for-5 on logit entropy and TF-IDF originality, while tying 500ms-shuffled and quantized twins (`M4R-16`/`M4R-17`).
 2. **Mid-Session Rut Breaker (`M4R-19`, `M4R-24`, `M4R-26`):** After a 3-turn repetitive rut on `Qwen2-Audio-7B` (`N=20`/arm), 15s of *Shivering Timbers v2 (Unpoliced)* beat both text nudges (`Holm p = 0.0012–0.0045`) and an amplitude-matched noise-vocoded rhythm mirror (`Holm p = 0.0144–0.0164`) across two independent seed replications — isolating harmonic/timbral richness as the active mechanism.
 3. **Qualitative Self-Report Validation (`M4R-31`–`M4R-32`, `1,240` interviews):** Neutral prompts collapse prompt echo (`95.6% → 0.0%–1.2%`), cut CJK glitches `6×–10×`, flip track>seed specificity (`+0.0686`), and separate live music from Silence, White Noise, and 120 BPM Clicks (`Holm p = 0.0012–0.0048`). Live music vs. spectrum-matched LTAS noise twins tied on embedding distance (`Holm p = 1.000`, honest null) while splitting `60%` vs `33%` on positive valence.
-4. **Honest Limits:** Turn-0 audio hurts dry 7B numerical estimation (`M4R-09`), scaled engineering co-listening (`M4R-27`) reversed on `gemini-3.1-flash-lite`, and `M4R-29` (`N=300`/arm) revised the noise-vocoded rhythm-mirror gap to an honest null (`p = 0.376`).
+4. **The Sight & Sound Trilogy (`M4R-33`–`M4R-35`, `Qwen2.5-Omni-7B`, `415` behavioral + `1,012` interview/critique turns):** Adding a scientific stereo spectrogram (`M4R-33`) cured silence hallucination and boosted stereo awareness `+39%` at the cost of `26.9%` dry chart-reading and rut-escape collapse (`18.8% → 2.5%`). Axis-free 3D art (`M4R-34`) dropped CJK glitches (`20%→0%`) and chart leakage (`60%→0%`) but exposed `100%` sycophantic visual praise. Finally, a blind full-video Matched-vs-Mismatched falsification test (`M4R-35`) proved **"Narrated Coherence"**: the 7B omni model failed to distinguish matched from swapped videos (`6.13` vs `6.33`, `p = 0.52`, scoring silent video `9/10` and self-anchoring `p = 0.001`), while full video significantly tightened token entropy (`-0.37` bits, `p = 0.0003`) and leaked visual vocabulary into downstream designs (`25/60` vs `7/60`, `p = 0.00035`) without lifting dome escape (`45%` vs `41.7%`, `p = 0.85`).
+5. **Honest Limits:** Turn-0 audio hurts dry 7B numerical estimation (`M4R-09`), scaled engineering co-listening (`M4R-27`) reversed on `gemini-3.1-flash-lite`, `M4R-29` (`N=300`/arm) revised the noise-vocoded rhythm-mirror gap to an honest null (`p = 0.376`), and `Qwen2.5-Omni-7B` failed blind audio-visual sync discrimination (`M4R-35`).
 
 ---
 
@@ -35,7 +36,7 @@
 - **Claude Code Plugin:** `claude /plugin marketplace add luchtan-GIT/m4r-data`
 - **Hugging Face 3-Config Dataset (`corpus` · `controls` · `trials`):** `https://huggingface.co/datasets/music4robots/music-for-robots`
 - **Hugging Face Benchmark Explorer Space:** `https://huggingface.co/spaces/music4robots/m4r-benchmark-explorer`
-- **Open Corpus, Raw CSVs & v2.4 Release (`5,757` trials, GitHub, CC-BY-4.0):** `https://github.com/luchtan-GIT/m4r-data`
+- **Open Corpus, Raw CSVs & v2.5 Release (`6,172` trials, GitHub, CC-BY-4.0):** `https://github.com/luchtan-GIT/m4r-data`
 - **Autonomous Agent `x402` Endpoint (`$0.01 USDC`, Solana Mainnet):** `https://x402.m4rlab.org/.well-known/x402.json`
 - **Founding Charter:** `https://m4rlab.org/charter.html`
 
