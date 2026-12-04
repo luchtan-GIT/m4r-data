@@ -1,0 +1,15 @@
+{
+  "id": "michaelluchtan/m4r-38-mapping-where-machine-listening-happens",
+  "title": "M4R 38 Mapping Where Machine Listening Happens",
+  "code_file": "m4r-38-mapping-where-machine-listening-happens.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
