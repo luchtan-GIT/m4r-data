@@ -62,6 +62,12 @@
       "path": "tracks/acid-rain/manifest.json"
     },
     {
+      "slug": "all-caught-up",
+      "title": "All Caught Up",
+      "duration_sec": 158.64,
+      "path": "tracks/all-caught-up/manifest.json"
+    },
+    {
       "slug": "beyond",
       "title": "BeYond",
       "duration_sec": 69.31,

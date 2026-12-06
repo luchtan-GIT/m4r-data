@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "project": "Music For Robots",
+  "publication": "The Mechanical Ear",
+  "composer": "Michael Luchtan",
+  "track": {
+    "title": "All Caught Up",
+    "slug": "all-caught-up",
+    "duration_sec": 158.642,
+    "tempo_bpm": 156.6,
+    "key": "B"
+  },
+  "analysis": {
+    "spectral": {
+      "centroid_mean_hz": 1669.6,
+      "centroid_std_hz": 914.9,
+      "bandwidth_mean_hz": 1643.4
+    },
+    "dynamics": {
+      "rms_mean": 0.05258,
+      "rms_max": 0.49793,
+      "dynamic_range_db": 24.52,
+      "n_onsets": 577,
+      "onset_rate_per_sec": 3.64
+    },
+    "duration_sec": 158.642,
+    "sample_rate": 44100,
+    "chroma_dominant": "B",
+    "chroma_profile": {
+      "C": 0.3252,
+      "C#": 0.2878,
+      "D": 0.3448,
+      "D#": 0.3007,
+      "E": 0.3032,
+      "F": 0.2624,
+      "F#": 0.2438,
+      "G": 0.2626,
+      "G#": 0.2374,
+      "A": 0.2843,
+      "A#": 0.2854,
+      "B": 0.3496
+    },
+    "harmonic_percussive_ratio": 3.022
+  },
+  "reviews": {
+    "machine": {
+      "title": "M4R-33 / M4R-36 Multimodal Listening Study",
+      "segments": []
+    }
+  },
+  "urls": {
+    "youtube": "https://www.youtube.com/watch?v=OhqPvVlFwE8",
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3"
+  }
+}
