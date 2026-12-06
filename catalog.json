@@ -266,6 +266,12 @@
       "path": "tracks/lost-digits-03/manifest.json"
     },
     {
+      "slug": "lost-digits-04",
+      "title": "Lost Digits 04",
+      "duration_sec": 28.62,
+      "path": "tracks/lost-digits-04/manifest.json"
+    },
+    {
       "slug": "lost-packet",
       "title": "Lost Packet",
       "duration_sec": 97.18,
@@ -356,6 +362,24 @@
       "path": "tracks/second-stasis/manifest.json"
     },
     {
+      "slug": "shivering-timbers",
+      "title": "Shivering Timbers",
+      "duration_sec": 65.64,
+      "path": "tracks/shivering-timbers/manifest.json"
+    },
+    {
+      "slug": "shivering-timbers-v2",
+      "title": "shivering-timbers-v2",
+      "duration_sec": 0.0,
+      "path": "tracks/shivering-timbers-v2/manifest.json"
+    },
+    {
+      "slug": "shivering-timbers-v3",
+      "title": "shivering-timbers-v3",
+      "duration_sec": 0.0,
+      "path": "tracks/shivering-timbers-v3/manifest.json"
+    },
+    {
       "slug": "staring-at-the-sky",
       "title": "Staring At The Sky",
       "duration_sec": 80.24,
@@ -366,6 +390,12 @@
       "title": "Static Stasis",
       "duration_sec": 89.33,
       "path": "tracks/static-stasis/manifest.json"
+    },
+    {
+      "slug": "stuttering-packets",
+      "title": "Stuttering Packets",
+      "duration_sec": 199.9,
+      "path": "tracks/stuttering-packets/manifest.json"
     },
     {
       "slug": "submerged-and-shorted",
