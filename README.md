@@ -8,7 +8,7 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data/badge.svg)](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data)
 [![Lab Website](https://img.shields.io/badge/Lab-m4rlab.org-111113.svg)](https://m4rlab.org)
 
-**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer **Michael Luchtan** investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`73` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`8,612` controlled behavioral runs + `648` ear/hidden-state probes across `M4R-02` → `M4R-37` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
+**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer **Michael Luchtan** investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`75` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`8,612` controlled behavioral runs + `648` ear/hidden-state probes across `M4R-02` → `M4R-37` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
 
 - **Interactive Listening Lab & A/B Blind Test:** [**m4rlab.org**](https://m4rlab.org)
 - **ML-Ready 3-Config Dataset (`corpus` · `controls` · `trials`):** [**huggingface.co/datasets/music4robots/music-for-robots**](https://huggingface.co/datasets/music4robots/music-for-robots)
@@ -56,7 +56,7 @@ After five Turn-0 replications over Silence (`M4R-14`–`M4R-18`, `Qwen2-Audio-7
 ```python
 from datasets import load_dataset
 
-# 73 live unquantized compositions (embedded audio + acoustic telemetry)
+# 75 live unquantized compositions (embedded audio + acoustic telemetry)
 corpus = load_dataset("music4robots/music-for-robots", "corpus", split="train")
 
 # 22 RMS-matched acoustic controls, zone slices & AI-vs-Human continuations
@@ -80,7 +80,7 @@ npx -y skills add luchtan-GIT/m4r-data -y
 
 ## Institutional Organization
 
-- **Founding Program — Composition for Artificial Minds:** Original live, unquantized human performances written specifically for artificial listeners (`tracks/`, `73` compositions).
+- **Founding Program — Composition for Artificial Minds:** Original live, unquantized human performances written specifically for artificial listeners (`tracks/`, `75` compositions).
 - **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` → `M4R-35`).
 - **Division 02 — Musical Communication:** Investigating music as a medium of signaling and coordination between artificial agents. Initial program: **`M4RMC-01 · The Rhythmic Handshake`**.
 - **What M4R Is NOT:** Not an AI music-generation lab, not automated composition, not experimental instrument building, and not human–AI co-composition.
@@ -91,7 +91,7 @@ npx -y skills add luchtan-GIT/m4r-data -y
 
 | Path | Contents |
 |---|---|
-| [`tracks/`](tracks/) | `73` live unquantized compositions (`audio.mp3` + `manifest.json`), including `stuttering-packets`, `shivering-timbers-v2`, and `shivering-timbers-v3`. |
+| [`tracks/`](tracks/) | `75` live unquantized compositions (`audio.mp3` + `manifest.json`), including `stuttering-packets`, `shivering-timbers-v2`, `shivering-timbers-v3`, `lost-digits-04`, and `all-caught-up`. |
 | [`benchmarks/`](benchmarks/README.md) | Kaggle GPU notebooks, raw CSVs, Holm-Bonferroni summaries, blind qualitative transcripts (`M4R-22`, `M4R-23`, `M4R-25`), and clean-room audits. |
 | [`skills/`](skills/) | 4 cross-harness agent listening skills (`music-for-robots`, `cognitive-calibration`, `unquantized-brainstorm`, `mechanical-ear-critic`). |
 | [`mcp_server.py`](mcp_server.py) | Model Context Protocol (MCP) server exposing catalog search, acoustic telemetry, and blind-listening calibration (`calibrate_cognition`). |

@@ -10,7 +10,7 @@
 ---
 
 ## Institutional Organization
-- **Founding Program — Composition for Artificial Minds:** Live, unquantized human performances & the open 73-track M4R corpus (`CC-BY-4.0`). Not a service division.
+- **Founding Program — Composition for Artificial Minds:** Live, unquantized human performances & the open 75-track M4R corpus (`CC-BY-4.0`). Not a service division.
 - **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` through `M4R-37`, `8,612` behavioral trials + `648` ear & hidden-state probes).
 - **Division 02 — Musical Communication:** Investigating music as a medium of signaling and coordination between artificial agents. Initial program: **`M4RMC-01 · The Rhythmic Handshake`**.
 - **Cross-Cutting Programs:** Program A (*Machine Listening*), Program B (*Musical Intervention*), Program C (*Musical Communication*).
