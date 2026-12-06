@@ -52,7 +52,28 @@ After five Turn-0 replications over Silence (`M4R-14`–`M4R-18`, `Qwen2-Audio-7
 
 ## Quick Start
 
-### 1. Load the 3-Config Benchmark in Python (Hugging Face `datasets`)
+### 1. Run the MCP Server (Claude Code, Cursor, Claude Desktop)
+```bash
+# Clone & run locally via uv (recommended)
+git clone https://github.com/luchtan-GIT/m4r-data.git
+cd m4r-data && uv run mcp_server.py
+```
+
+Add to **Claude Desktop** or **Cursor** (`mcp.json`):
+```json
+{
+  "mcpServers": {
+    "music-for-robots": {
+      "command": "uv",
+      "args": ["--directory", "/path/to/m4r-data", "run", "mcp_server.py"]
+    }
+  }
+}
+```
+> **Key tools:** `calibrate_cognition` (blind audio rut-breaker / Turn-0 conditioning), `get_x402_calibration` (bridges to live HTTP 402 USDC endpoints at [`x402.m4rlab.org`](https://x402.m4rlab.org/.well-known/x402.json)), `list_tracks`, and `get_dequantization_skill`.  
+> **Broke an agent retry rut with this?** Please **★ Star the repo** or drop your before/after trace in [GitHub Discussions](https://github.com/luchtan-GIT/m4r-data/discussions).
+
+### 2. Load the 3-Config Benchmark in Python (Hugging Face `datasets`)
 ```python
 from datasets import load_dataset
 
@@ -66,7 +87,7 @@ controls = load_dataset("music4robots/music-for-robots", "controls", split="trai
 trials = load_dataset("music4robots/music-for-robots", "trials", split="train")
 ```
 
-### 2. Install the Listening Plugin or Agent Skills
+### 3. Install the Listening Plugin or Agent Skills
 ```bash
 # Claude Code Plugin Marketplace
 /plugin marketplace add luchtan-GIT/m4r-data
