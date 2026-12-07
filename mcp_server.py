@@ -641,11 +641,13 @@ def get_x402_calibration(job: str = "coding_rut") -> str:
     """
     job_map = {
         "coding_rut": {
-            "mode": "Mode 2 — Mid-Session Rut-Breaker (<15s)",
+            "mode": "Mode 2 — Mid-Session Rut-Breaker (15.0s EXCLUSIVE)",
+            "exclusive_specimen": "Unforgotten Context (60 mix automations, 14.66 dB crest, 0.00s onset, unresolved tritone exit — NOT on GitHub)",
             "open_corpus_fallback": "shivering-timbers-v2",
-            "x402_endpoint": "https://x402.m4rlab.org/turn0/studio-pack",
-            "price_usdc": "$0.05",
-            "evidence": "M4R-24/26/29: significant mid-session rut escape vs. text nudge (Holm p=0.0012–0.0288).",
+            "x402_endpoint": "https://x402.m4rlab.org/jobs/coding-rut",
+            "x402_binary_mp3": "https://x402.m4rlab.org/jobs/coding-rut/audio.mp3",
+            "price_usdc": "$0.01",
+            "evidence": "M4R-24/26/29 rut escape (Holm p=0.0012-0.0288), M4R-36 60-automation diversity (+0.0422, p=0.0013), M4R-37 Robot Cheung Reversal.",
         },
         "de_stylome": {
             "mode": "Mode 1 — Turn-0 De-Stylome Conditioning",
