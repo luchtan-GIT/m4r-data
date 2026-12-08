@@ -1,0 +1,12 @@
+{
+  "condition_id": "LD04",
+  "max_abs_diff": {
+    "enc_layers.npy": 0.0,
+    "enc_pool.npy": 0.0,
+    "enc_pool_ln.npy": 0.0,
+    "projector.npy": 0.0,
+    "lm_input.npy": 0.0,
+    "dec_layers.npy": 0.0
+  },
+  "identical_generated_ids": true
+}
