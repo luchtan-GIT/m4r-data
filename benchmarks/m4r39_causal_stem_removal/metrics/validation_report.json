@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "errors": [],
+  "counts": {
+    "phase1": 10,
+    "phase2": 50,
+    "attention": 50
+  },
+  "figures": [
+    "fig1_causal_mask_impact.png",
+    "fig2_solo_vs_full.png",
+    "fig3_causal_time_layer_maps.png",
+    "fig4_attention_by_mask.png"
+  ]
+}
