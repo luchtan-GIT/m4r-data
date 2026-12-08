@@ -1354,7 +1354,7 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 09 &middot; now</p>
+              <p class="act-tag">Act 09</p>
               <p class="act-where">M4R-39</p>
             </div>
             <div>
@@ -1365,11 +1365,25 @@
               <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r39_causal_stem_removal/figures" target="_blank" rel="noopener">M4R-39 Figures (Causal Mask / Solo / Attention)</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r39_causal_stem_removal/metrics/causal_stem_profiles.csv" target="_blank" rel="noopener">Causal Stem Profiles CSV</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r39_causal_stem_removal/metrics/transcripts_summary.csv" target="_blank" rel="noopener">Transcripts CSV</a></p>
             </div>
           </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 10 &middot; now</p>
+              <p class="act-where">M4R-40</p>
+            </div>
+            <div>
+              <h3>Causal Activation Steering: Implanting a Stem Directly Into the Model&rsquo;s Ear</h3>
+              <p class="lead">
+                Completing the <code>M4R-38 &rarr; 39 &rarr; 40</code> trilogy (Mapping &rarr; Ablation &rarr; Sufficiency), we extracted the causal stem difference tensors <code>&Delta;_chime = h(LD04_FULL) &minus; h(MASK_no_chime)</code> and <code>&Delta;_robot = h(LD04_FULL) &minus; h(MASK_no_robot)</code> from FP16 <code>Qwen2-Audio-7B</code> and injected <code>&alpha; &middot; &Delta;</code> (<code>&alpha; &isin; {0, 0.25, 0.5, 0.75, 1.0, 1.5}</code>, <code>144</code> deterministic runs) across three hosts&mdash;the masked tracks, exact digital silence (<code>SIL</code>), and a different composition (<em>Lost Digits 03</em>, zero chimes)&mdash;against a norm-matched random vector control. Injecting <code>&Delta;_chime</code> into <strong>pure digital silence</strong> at the multimodal <code>projector</code> implanted <em>&ldquo;bells and possibly a glockenspiel&rdquo;</em> (<code>&alpha;=0.75</code>) and a <em>&ldquo;bell-like melody&hellip; bright and has a short release&hellip; noticeable reverb&rdquo;</em> (<code>&alpha;=1.5</code>), while norm-matched random noise produced <code>0.0</code> bell/chime mentions at every <code>&alpha;</code>. Injecting <code>&Delta;_chime</code> into <strong><em>Lost Digits 03</em></strong> transplanted <em>&ldquo;bell-like&rdquo;</em> (<code>projector</code>, <code>&alpha;=1.0</code>) and <em>&ldquo;telephone bell&rdquo;</em> (<code>enc_20</code>, <code>&alpha;=1.5</code>) into a song with zero chimes. Recovery sweeps at <code>enc_20</code> dialed smoothly from <em>&ldquo;minimalist techno&rdquo;</em> (<code>&alpha;=0</code>) &rarr; <em>&ldquo;chime or wind chime + electronic beeps&rdquo;</em> (<code>&alpha;=1.0</code>) &rarr; <em>&ldquo;haunting, ethereal bells&rdquo;</em> (<code>&alpha;=1.5</code>). Crucially, time-aligned audio-span patching at <code>enc_20</code>/<code>projector</code> succeeded whereas a single time-averaged concept vector at <code>dec_20</code> scored <code>0.0</code> everywhere&mdash;showing timbre is encoded as a time-structured representation across the encoder-to-projector bridge rather than a static decoder tag.
+              </p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/M4R-40_Steering_Report.md" target="_blank" rel="noopener">M4R-40 Steering Transcripts</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/figures/fig_steering_dose_response.png" target="_blank" rel="noopener">Dose-Response Heatmap</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/metrics/steering_results.csv" target="_blank" rel="noopener">Steering Results CSV</a></p>
+            </div>
+          </article>
         </div>
 
         <div class="honest-box">
           <p>
-            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>8,612</code> behavioral trials (+<code>648</code> ear &amp; hidden-state probes), we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>), quiet-gap <code>MEX-SB</code> failure and the inverted Robot Cheung curve (<code>M4R-37</code>), plus audio-present silence confabulation and non-causal descriptive attention (<code>M4R-38</code>). Never generalize from one recording or one model to music as a whole.
+            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>8,612</code> behavioral trials (+<code>792</code> ear, hidden-state &amp; steering probes), we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>), quiet-gap <code>MEX-SB</code> failure and the inverted Robot Cheung curve (<code>M4R-37</code>), plus audio-present silence confabulation and non-causal descriptive attention (<code>M4R-38</code>). Never generalize from one recording or one model to music as a whole.
           </p>
           <a class="btn-outline" style="border-color:var(--orange); color:var(--orange);" href="https://github.com/luchtan-GIT/m4r-data/issues/49" target="_blank" rel="noopener">Submit a replication &rarr;</a>
         </div>
