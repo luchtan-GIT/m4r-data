@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M4R-38 → M4R-40: Transplanting a Bell Into Silence — M4R Music For Robots Laboratory</title>
+  <meta name="description" content="A three-part mechanistic interpretability trilogy on Qwen2-Audio-7B-Instruct (FP16): mapping the enc_19 -> enc_20 acoustic cliff and silence confabulation (M4R-38), proving causal stem necessity and loudness-salience inversion via Ableton stem removal (M4R-39), and implanting bells into pure digital silence and Lost Digits 03 via causal activation steering at enc_20 and the multimodal projector (M4R-40)." />
+  <link rel="icon" type="image/jpeg" href="../favicon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111113;
+      --bg-elev: #161619;
+      --bg-card: #1a1a1e;
+      --ink: #f4f4f2;
+      --ink-dim: #9e9ea6;
+      --ink-faint: #66666e;
+      --orange: #ff7216;
+      --orange-hover: #ff8738;
+      --mint: #3dd6ab;
+      --rule: rgba(255, 255, 255, 0.11);
+      --rule-strong: rgba(255, 255, 255, 0.2);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { margin: 0; min-block-size: 100dvh; background: var(--bg); }
+    a { color: var(--orange); text-decoration: none; transition: color 0.15s ease, background 0.15s ease; }
+    a:hover { color: var(--orange-hover); }
+    code {
+      font-family: var(--font-mono); font-size: 0.86em; color: var(--ink);
+      background: rgba(255, 255, 255, 0.06); padding: 0.12em 0.36em; border-radius: 2px;
+    }
+
+    .topbar {
+      position: sticky; inset-block-start: 0; z-index: 40;
+      background: rgba(17, 17, 19, 0.86); backdrop-filter: blur(14px);
+      border-block-end: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .topbar-inner {
+      max-inline-size: 1320px; margin-inline: auto;
+      padding: 1.1rem clamp(1.25rem, 4vw, 3.5rem);
+      display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.85rem; color: var(--ink); }
+    .brand:hover { color: var(--ink); }
+    .brand-mark { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
+    .brand-sub { font-size: 0.78rem; line-height: 1.25; color: var(--ink-dim); font-weight: 400; }
+    .nav {
+      display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); flex-wrap: wrap;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .nav a { color: var(--ink-dim); }
+    .nav a:hover { color: var(--ink); }
+    .nav-journal {
+      color: var(--orange) !important; border: 1px solid rgba(255, 114, 22, 0.72);
+      padding: 0.45rem 0.95rem; border-radius: 2px;
+    }
+    .nav-journal:hover { background: var(--orange); color: #111113 !important; }
+
+    .wrap { max-inline-size: 880px; margin-inline: auto; padding: clamp(2.5rem, 5vw, 4.25rem) clamp(1.25rem, 4vw, 2.5rem) 5rem; }
+    .report-id {
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--orange);
+      letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    h1 {
+      font-family: var(--font-sans); font-weight: 400;
+      font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.35rem);
+      line-height: 1.08; letter-spacing: -0.03em; margin: 0.55rem 0 0.75rem;
+    }
+    .subtitle {
+      font-size: 1.12rem; color: var(--ink-dim); font-weight: 300; margin: 0 0 1.65rem;
+    }
+    .meta-bar {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem;
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-dim);
+      padding: 1rem 0; border-block: 1px solid var(--rule); margin-block-end: 2.25rem;
+    }
+    @media (max-width: 720px) { .meta-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .meta-bar strong { display: block; font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin-block-end: 0.25rem; font-weight: 500; }
+    .abstract {
+      padding: 1.35rem 1.5rem; background: var(--bg-elev);
+      border: 1px solid var(--rule); border-inline-start: 2px solid var(--orange);
+      margin-block-end: 2rem;
+    }
+    .abstract strong { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--orange); display: block; margin-block-end: 0.5rem; text-transform: uppercase; font-weight: 500; }
+    h2 {
+      font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--ink); margin: 2.85rem 0 0.95rem; padding-block-end: 0.45rem; border-block-end: 1px solid var(--rule);
+      font-weight: 500;
+    }
+    h3 {
+      font-family: var(--font-sans); font-size: 1.08rem; font-weight: 500; color: var(--ink);
+      margin: 1.6rem 0 0.6rem; letter-spacing: -0.01em;
+    }
+    p { color: var(--ink-dim); font-weight: 300; margin: 0 0 1.05rem; font-size: 0.98rem; }
+    p strong, li strong { color: var(--ink); font-weight: 500; }
+    blockquote {
+      margin: 1.25rem 0 1.5rem; padding: 0.95rem 1.25rem;
+      background: var(--bg-elev); border-inline-start: 2px solid var(--mint);
+      color: var(--ink); font-style: italic; font-size: 0.96rem;
+    }
+    ul, ol { padding-inline-start: 1.3rem; color: var(--ink-dim); margin: 0 0 1.15rem; }
+    li { margin-block-end: 0.5rem; font-size: 0.96rem; font-weight: 300; }
+    table { width: 100%; border-collapse: collapse; margin: 1.1rem 0 1.65rem; font-size: 0.86rem; background: var(--bg-elev); border: 1px solid var(--rule); }
+    th, td { padding: 0.75rem 0.95rem; border-block-end: 1px solid var(--rule); text-align: start; }
+    thead th { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-dim); background: var(--bg-card); font-weight: 500; }
+    tbody th { font-family: var(--font-mono); color: var(--ink); font-weight: 500; }
+    tbody td { color: var(--ink-dim); }
+    tbody td strong { color: var(--ink); font-weight: 500; }
+    .audio-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;
+      margin: 1.5rem 0 2.25rem;
+    }
+    @media (max-width: 720px) { .audio-grid { grid-template-columns: 1fr; } }
+    .audio-box {
+      padding: 1.1rem 1.25rem; background: var(--bg-elev); border: 1px solid var(--rule);
+    }
+    .audio-box label { display: block; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--orange); margin-block-end: 0.6rem; }
+    audio { width: 100%; height: 36px; }
+    figure {
+      margin: 1.65rem 0 2rem; padding: 0.85rem; background: #ffffff;
+      border: 1px solid var(--rule-strong); border-radius: 2px;
+    }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption {
+      margin-block-start: 0.65rem; padding: 0.5rem 0.6rem 0.1rem;
+      font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.5;
+      color: #333338;
+    }
+    .callout {
+      padding: 1.15rem 1.35rem; background: var(--bg-elev); border: 1px solid var(--rule);
+      border-inline-start: 2px solid var(--orange); margin: 1.5rem 0;
+    }
+    .pager {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      margin-block-start: 3.5rem; padding-block-start: 1.5rem; border-block-start: 1px solid var(--rule);
+      font-family: var(--font-mono); font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">M4R</span>
+        <span class="brand-sub">Music For Robots<br />Laboratory</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="../index.html#divisions">Divisions</a>
+        <a href="../index.html#reports">Reports</a>
+        <a href="../index.html#listen">Listen</a>
+        <a href="../index.html#data">Data</a>
+        <a href="../charter.html">Charter</a>
+        <a class="nav-journal" href="https://themechanicalear.substack.com" target="_blank" rel="noopener">Journal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="report-id">M4R-38 &rarr; M4R-40 &middot; Division 01 &middot; Robopsychology &middot; CC-BY-4.0</div>
+    <h1>Transplanting a Bell Into Silence</h1>
+    <p class="subtitle">How We Mapped a Machine Listener&rsquo;s Ear, Removed Our Stems, and Injected One Back Into Its Brain</p>
+
+    <div class="meta-bar">
+      <div><strong>Date</strong>2026-12-08</div>
+      <div><strong>Status</strong>Published &middot; Trilogy Report</div>
+      <div><strong>Empirical Scale</strong>308 Deterministic GPU Runs</div>
+      <div><strong>System</strong>Qwen2-Audio-7B-Instruct (FP16, 2&times;T4)</div>
+    </div>
+
+    <div class="abstract">
+      <strong>Abstract</strong>
+      <p style="margin:0; color:var(--ink); font-weight:300;">When an audio-language model describes a piece of music, is it genuinely hearing the instruments—or running a creative-writing autopilot? Across three linked experiments on FP16 <code>Qwen2-Audio-7B-Instruct</code> (Mapping &rarr; Ablation &rarr; Activation Steering), we first mapped all 68 internal stages on <em>Lost Digits 03</em> and <em>04</em> (<code>M4R-38</code>), locating a sharp acoustic-correspondence cliff at <code>enc_19 &rarr; enc_20</code> while exposing fluent hallucination on exact digital silence. Second, surgical stem removal on <em>Lost Digits 04</em> (<code>M4R-39</code>) proved causal necessity—muting <em>Chime</em> erased bell/chime perception entirely, while muting the <em>quietest</em> stem (<em>Chopped Robot</em>) shifted deep representations more than stems nearly 4&times; louder. Third, injecting the extracted neural difference tensor <code>&Delta;_chime</code> directly into <code>enc_20</code> or the multimodal <code>projector</code> (<code>M4R-40</code>) proved causal sufficiency: it implanted <em>&ldquo;bells and glockenspiel&rdquo;</em> into exact digital silence and <em>&ldquo;bell-like&rdquo;</em> into <em>Lost Digits 03</em> (zero chimes), while norm-matched random vectors and static decoder vectors at <code>dec_20</code> scored <code>0.0</code> everywhere.</p>
+    </div>
+
+    <div class="audio-grid">
+      <div class="audio-box">
+        <label>Specimen A &middot; Lost Digits 03 (25.25 s)</label>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-03/audio.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>Specimen B &middot; Lost Digits 04 (28.63 s)</label>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-04/audio.mp3"></audio>
+      </div>
+    </div>
+
+    <h2>Act I (M4R-38) / Mapping the Ear &mdash; and Catching the Hallucination</h2>
+    <p>In <code>M4R-38</code>, we presented <em>Lost Digits 03</em> and <em>Lost Digits 04</em> blind (neutral filenames, stripped metadata, scalar-gain matched to <code>-18.0 LUFS</code>) alongside three controls: exact digital silence (<code>26.5 s</code> of literal zeros), three white-noise seeds, and three takes of flat monotone speech. Using PyTorch forward hooks verified to <code>0.0</code> max difference against <code>output_hidden_states=True</code>, we recorded all <strong>68 internal checkpoints</strong>—32 audio-encoder layers, pooling, layer normalization, the linear multimodal projector, merged LM input embeddings, and 32 decoder layers—plus streaming audio-position attention across 54 core runs.</p>
+    <ul>
+      <li><strong>Clean control separation:</strong> Both compositions separated <code>2.5&times;&ndash;8&times;</code> outside within-control spread of white noise and monotone speech at every stage.</li>
+      <li><strong>The <code>enc_19 &rarr; enc_20</code> cliff:</strong> Through the first 20 encoder layers, internal geometry closely tracked measurable 1-second acoustics (Spearman <code>&rho; = 0.831</code> on <code>LD04</code>; cosine <code>&rho; = 0.703</code> on <code>LD03</code>). Right between Layer 19 and Layer 20, acoustic correspondence plunged (<code>0.473 &rarr; 0.183</code> on <code>LD04</code>; <code>0.397 &rarr; &minus;0.003</code> on <code>LD03</code>), splitting the model into four discrete linear-CKA regimes.</li>
+      <li><strong>Bimodal attention &amp; speech collapse:</strong> Audio-position attention peaked at <code>dec_03&ndash;06</code> and <code>dec_20&ndash;27</code>. Monotone speech collapsed to <code>0.276</code> mean audio attention (switching into literal transcription mode), while dense non-verbal <code>LD03</code> peaked at <code>0.60&ndash;0.62</code> in <code>dec_20&ndash;27</code> across all five prompts.</li>
+    </ul>
+
+    <figure>
+      <img src="../assets/m4r-38-40/fig3_rsa_LD04.png" alt="M4R-38 Acoustic vs Representational Geometry (RSA) on Lost Digits 04 showing sharp drop at enc_19 to enc_20" loading="lazy" />
+      <figcaption>Fig. 1 (M4R-38): Representational Similarity Analysis on <em>Lost Digits 04</em> (1s windows). Acoustic correspondence holds high through <code>enc_00&ndash;enc_19</code> (peaking at &rho; = 0.831) before dropping abruptly at <code>enc_19 &rarr; enc_20</code>.</figcaption>
+    </figure>
+
+    <p><strong>The skeptic&rsquo;s smoking gun:</strong> Given 26.5 seconds of exact digital zero (<code>SIL</code>), the model never once reported silence. It invented mechanical impacts in Chinese unprompted, a dramatic dynamic climax, a voice-like sound at <code>8.86&ndash;9.23 s</code>, and <em>&ldquo;a bustling, multi-layered city at night.&rdquo;</em> Yet in a text-only baseline with no audio payload, it politely declined every prompt. Meanwhile, on <em>Lost Digits 04</em> (zero clues), it wrote:</p>
+    <blockquote>&ldquo;The audio contains a bell-like sound with a bright quality that is both mellow and harsh&hellip; a chime or wind chime followed by a set of electronic beeps. There&rsquo;s no discernible human voice.&rdquo;</blockquote>
+    <p>Observation alone could not separate real listening from fluent confabulation. We needed causal ablation.</p>
+
+    <h2>Act II (M4R-39) / Surgical Stem Removal &amp; Loudness-Salience Inversion</h2>
+    <p><em>Lost Digits 04</em> was built in Ableton Live from four active stems: <code>1-A Brief History of Chime</code> (loudest), <code>2-Ambient Element</code>, <code>4-E-Piano Rusty</code>, and <code>3-Chopped Robot</code> (quietest). In <code>M4R-39</code>, we bounced four Leave-One-Stem-Out mixes using <code>LD04_FULL</code>&rsquo;s exact fixed <code>+19.551 dB</code> gain (so remaining stems kept identical physical amplitude), plus all four solo stems and a length-matched <code>28.625 s</code> silence anchor—every condition aligned to the exact same <code>716</code> pooled audio tokens.</p>
+
+    <ul>
+      <li><strong>Mute <code>Chime</code> (<code>MASK_no_chime</code>):</strong> Every mention of <em>&ldquo;bell&rdquo;</em> and <em>&ldquo;chime&rdquo;</em> vanished completely, flipping the model to <em>&ldquo;a sequence of electronic beeps and other ambient sounds, resembling a minimalist techno track.&rdquo;</em></li>
+      <li><strong>Mute <code>Chopped Robot</code> (<code>MASK_no_robot</code>):</strong> <em>&ldquo;electronic beeps&rdquo;</em> vanished, while <em>&ldquo;bell-like / chime-like&rdquo;</em> remained intact.</li>
+    </ul>
+
+    <table>
+      <thead><tr><th>Removed Stem (Fixed Full-Mix Gain)</th><th>Physical RMS in Mix</th><th>Audio Encoder Cosine Shift</th><th>LM Decoder Cosine Shift</th></tr></thead>
+      <tbody>
+        <tr><th>MASK_no_chime</th><td>0.02015 (1st &middot; loudest)</td><td><strong>0.490</strong></td><td><strong>0.597</strong></td></tr>
+        <tr><th>MASK_no_robot</th><td><strong>0.00274 (4th &middot; quietest)</strong></td><td>0.204</td><td><strong>0.379</strong></td></tr>
+        <tr><th>MASK_no_ambient</th><td>0.01015 (2nd &middot; 3.7&times; louder than Robot)</td><td>0.200</td><td>0.292</td></tr>
+        <tr><th>MASK_no_epiano</th><td>0.00506 (3rd &middot; 1.8&times; louder than Robot)</td><td>0.071</td><td>0.140</td></tr>
+      </tbody>
+    </table>
+
+    <figure>
+      <img src="../assets/m4r-38-40/fig1_causal_mask_impact.png" alt="M4R-39 Causal Leave-One-Stem-Out impact showing MASK_no_robot overtaking MASK_no_ambient right at enc_20" loading="lazy" />
+      <figcaption>Fig. 2 (M4R-39): 1-second-aligned causal displacement from <code>LD04_FULL</code>. Removing the quietest stem (<code>MASK_no_robot</code>, orange) overtakes <code>MASK_no_ambient</code> (teal, 3.7&times; louder) right at the <code>enc_19 &rarr; enc_20</code> cliff.</figcaption>
+    </figure>
+
+    <p>Physical loudness did not match machine salience: muting <code>3-Chopped Robot</code> changed total mix loudness by just <code>0.08 dB</code>, yet shifted deep representations more than muting <code>Ambient</code> (<code>3.7&times;</code> louder) or <code>E-Piano</code> (<code>1.8&times;</code> louder)—pulling ahead right at the <code>enc_19 &rarr; enc_20</code> cliff mapped in <code>M4R-38</code>.</p>
+
+    <h2>Act III (M4R-40) / Injecting a Stem Directly Into the Brain</h2>
+    <p><code>M4R-39</code> proved <em>necessity</em>. In <code>M4R-40</code>, we tested <em>sufficiency</em>: we extracted the internal difference tensors <code>&Delta;_chime = h(LD04_FULL) &minus; h(MASK_no_chime)</code> and <code>&Delta;_robot = h(LD04_FULL) &minus; h(MASK_no_robot)</code> and injected <code>&alpha; &middot; &Delta;</code> (<code>&alpha; &isin; {0, 0.25, 0.5, 0.75, 1.0, 1.5}</code>, <code>144</code> deterministic runs) via PyTorch forward hooks at three levels—<code>enc_20</code>, <code>projector</code>, and a single time-averaged concept vector at <code>dec_20</code>—against a norm-matched random vector control (<code>&Delta;_rand</code>).</p>
+
+    <h3>1. A clean neural volume dial (<code>recover_chime_enc20</code>)</h3>
+    <ul>
+      <li><strong><code>&alpha; = 0.0</code>:</strong> <em>&ldquo;electronic beeps and other ambient sounds, resembling a minimalist techno track&rdquo;</em> (<code>chime = 0</code>)</li>
+      <li><strong><code>&alpha; = 1.0</code>:</strong> 100% recovery &mdash; <em>&ldquo;resembles a chime or wind chime followed by a set of electronic beeps&rdquo;</em> (<code>chime = 3</code>)</li>
+      <li><strong><code>&alpha; = 1.5</code>:</strong> over-steered pure bells &mdash; <em>&ldquo;a melody played on what sounds like a bell, accompanied by background noises that resemble chimes or a wind chime&hellip; haunting, ethereal quality&rdquo;</em> (<code>chime = 3, robot = 0</code>)</li>
+    </ul>
+
+    <h3>2. Implanting bells into pure digital silence (<code>sil_chime_proj_span</code>)</h3>
+    <ul>
+      <li><strong><code>&alpha; = 0.0</code> (exact zero):</strong> <em>&ldquo;a single voice-like sound that lasts from 8.10 to 8.36 seconds.&rdquo;</em> (<code>chime = 0</code>)</li>
+      <li><strong><code>&alpha; = 0.75</code>:</strong> <em>&ldquo;sounds that resemble <strong>bells and possibly a glockenspiel</strong>&hellip;&rdquo;</em> (<code>chime = 2</code>)</li>
+      <li><strong><code>&alpha; = 1.5</code> (<code>P2_timbres</code>):</strong> <em>&ldquo;features a <strong>bell-like melody</strong> with a medium pitched tone. The quality of the sound is <strong>bright and has a short release</strong>. There&rsquo;s also a noticeable <strong>reverb effect</strong>&hellip;&rdquo;</em> (<code>chime = 3</code>)</li>
+      <li><strong>Norm-matched random control (<code>sil_rand_proj_span</code>):</strong> <strong><code>0.0</code></strong> bell/chime mentions at every <code>&alpha;</code>.</li>
+    </ul>
+
+    <h3>3. Cross-song transplant (<code>LD04</code> Chime &rarr; <em>Lost Digits 03</em>)</h3>
+    <p><em>Lost Digits 03</em> contains zero chimes (<code>&alpha; = 0.0</code>: <em>&ldquo;a series of electronic sounds&rdquo;</em>, <code>chime = 0</code>). Injecting <code>&Delta;_chime</code> from <em>Lost Digits 04</em> into <em>Lost Digits 03</em> produced <em>&ldquo;high-pitched, chirpy, and <strong>bell-like</strong>, creating a melody&rdquo;</em> at <code>projector</code> (<code>&alpha; = 1.0</code>) and <em>&ldquo;a <strong>telephone bell</strong> ringing&rdquo;</em> at <code>enc_20</code> (<code>&alpha; = 1.5</code>), while the norm-matched random control scored <strong><code>0.0</code></strong> everywhere.</p>
+
+    <figure>
+      <img src="../assets/m4r-38-40/fig_steering_dose_response.png" alt="M4R-40 Causal Activation Steering dose-response heatmap across injection sites and host tracks" loading="lazy" />
+      <figcaption>Fig. 3 (M4R-40): Dose-response heatmap across 144 deterministic runs. Time-aligned injection at <code>enc_20</code> and <code>projector</code> implants chimes into silence and <em>Lost Digits 03</em>; norm-matched random controls and single time-averaged <code>dec_20</code> vectors score <code>0.0</code> across every &alpha;.</figcaption>
+    </figure>
+
+    <div class="callout">
+      <p style="margin:0; color:var(--ink);"><strong>Where the instrument actually lives:</strong> Collapsing <code>&Delta;_chime</code> into a single time-averaged vector inside the language decoder (<code>dec_20</code>) scored <strong><code>0.0</code></strong> everywhere. Only time-aligned audio-span injection at <code>enc_20</code> or <code>projector</code> succeeded. In this model, timbre is not a static word-like tag in the decoder—it is a <strong>time-structured perceptual pattern across the ear-to-brain bridge</strong>.</p>
+    </div>
+
+    <h2>Honest Scope, Tools &amp; Compositional Takeaways</h2>
+    <p>Every conclusion here is bounded strictly to two recordings (<em>Lost Digits 03</em> and <em>04</em>) and one open-weight checkpoint (<code>Qwen2-Audio-7B-Instruct</code> FP16). Activation steering requires white-box hook access (PyTorch <code>register_forward_hook</code>, or toolkits like <code>nnsight</code>, <code>pyvene</code>, and <code>TransformerLens</code>)—available on open-weight models you run yourself, not on closed commercial APIs.</p>
+    <ol>
+      <li><strong>Silence is not neutral:</strong> Never trust an AI&rsquo;s fluent musical review without a digital-silence control.</li>
+      <li><strong>Mix for machine salience, not human loudness:</strong> Sparse, choppy, high-contrast synthetic events (<em>Chopped Robot</em>) punch far above their dB weight past <code>enc_20</code>, while warm blended mid-range pads (<em>E-Piano Rusty</em>) nearly disappear inside a dense mix.</li>
+      <li><strong>Music as neural geometry:</strong> Because individual stems correspond to transplantable, time-structured activation tensors at the ear-to-brain bridge, open-weight agents can in principle receive and recombine the neural vectors of individual instruments directly.</li>
+    </ol>
+
+    <h2>Open Data &amp; Reproducible Archives</h2>
+    <ul>
+      <li><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r38_mapping_machine_listening" target="_blank" rel="noopener">M4R-38 Archive (Report, 13 Figures, Metrics CSVs)</a></li>
+      <li><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r39_causal_stem_removal" target="_blank" rel="noopener">M4R-39 Archive (Causal Stem Profiles, Figures, Transcripts)</a></li>
+      <li><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r40_causal_activation_steering" target="_blank" rel="noopener">M4R-40 Archive (Steering Transcripts, Dose-Response Heatmap, 144-Run CSV)</a></li>
+    </ul>
+
+    <nav class="pager" aria-label="Report navigation">
+      <a href="m4r-13.html">&larr; Earlier Report (M4R-13)</a>
+      <a href="../index.html#reports">All Lab Reports</a>
+      <a href="../index.html#story">Back to Lab Story &rarr;</a>
+    </nav>
+  </main>
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "688db681309d4ec4b17f9f52c3e93f3e"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
