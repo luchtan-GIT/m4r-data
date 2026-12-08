@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "counts": {
+    "phase1_core": 9,
+    "phase1_repeat": 1,
+    "phase2_core": 45,
+    "core_total": 54,
+    "attention_extracted": 54,
+    "arrays_checked_finite": 245
+  },
+  "attention_max_rowsum_dev": 0.00038242340087890625,
+  "attention_max_invalid_mass": 0.0
+}

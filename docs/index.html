@@ -1326,7 +1326,7 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 07 &middot; now</p>
+              <p class="act-tag">Act 07</p>
               <p class="act-where">M4R-36 &ndash; M4R-37</p>
             </div>
             <div>
@@ -1337,11 +1337,25 @@
               <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/M4R-37_SUMMARY.md" target="_blank" rel="noopener">M4R-37 Summary (Studies 1&ndash;3)</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/PREREGISTRATION.md" target="_blank" rel="noopener">Pre-Registration</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/study3_behavior/study3_dat_trials.csv" target="_blank" rel="noopener">1,990 DAT Trials CSV</a></p>
             </div>
           </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 08 &middot; now</p>
+              <p class="act-where">M4R-38</p>
+            </div>
+            <div>
+              <h3>Mapping Where Machine Listening Happens: All 68 Stages, the Layer-20 Cliff &amp; Bimodal Attention</h3>
+              <p class="lead">
+                Moving from <em>whether</em> a model listens to <strong>how, where, and what happens inside it when it does</strong>: across <code>54</code> core runs and <code>54</code> streaming attention extractions on unquantized FP16 <code>Qwen2-Audio-7B</code>, we mapped <em>Lost Digits 03</em> (<code>LD03</code>) and <em>Lost Digits 04</em> (<code>LD04</code>) against digital silence (<code>SIL</code>), white noise (<code>WN1&ndash;WN3</code>), and monotone speech (<code>SP1&ndash;SP3</code>) through all <code>68</code> internal stages (<code>32</code> encoder layers &rarr; pool &rarr; LN &rarr; projector &rarr; <code>lm_input</code> &rarr; <code>32</code> decoder layers). Both compositions separated <code>2.5&times;&ndash;8&times;</code> outside the within-control spread at every stage, while linear CKA and RSA revealed four discrete geometric regimes split by a sharp acoustic-correspondence cliff at <strong><code>enc_19 &rarr; enc_20</code></strong> (<code>LD04</code> Spearman <code>&rho;: 0.831 &rarr; 0.183</code>; <code>LD03</code> cosine <code>&rho;: 0.703 &rarr; &minus;0.003</code>), with <code>LD04</code>&rsquo;s resonant chimes partially rebounding in the decoder (<code>~0.31</code>) as <code>LD03</code> stayed decoupled (<code>0.057</code>). In the decoder, audio-position attention peaked bimodally at <strong><code>dec_03&ndash;dec_06</code></strong> and <strong><code>dec_20&ndash;dec_27</code></strong>: intelligible speech collapsed into transcription mode (<code>0.276</code> mean audio attention), whereas non-verbal <code>LD03</code> drew the highest attention of any condition (<code>0.469</code> mean; <code>0.60&ndash;0.62</code> in <code>dec_20&ndash;dec_27</code>), with the voice probe (<code>P3_voices</code>) peaking across every condition. Crucially, real timbral grounding (<em>&ldquo;bell-like sound&hellip; chime or wind chime&rdquo;</em>, <em>&ldquo;conversation between two or more entities&rdquo;</em>) coexisted directly beside fluent audio-present confabulation&mdash;given <code>26.5 s</code> of exact digital zero (<code>SIL</code>), the model never reported silence and invented a nocturnal cityscape plus a timestamped voice (<code>8.86&ndash;9.23 s</code>), whereas the text-only baseline declined every prompt cleanly.
+              </p>
+              <p class="act-refs"><a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r38_mapping_machine_listening/M4R-38_Case_Study_Report.md" target="_blank" rel="noopener">M4R-38 Case Study Report</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r38_mapping_machine_listening/figures" target="_blank" rel="noopener">13 Figures (RSA / CKA / Attention)</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r38_mapping_machine_listening/metrics" target="_blank" rel="noopener">Metrics CSVs</a></p>
+            </div>
+          </article>
         </div>
 
         <div class="honest-box">
           <p>
-            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>8,612</code> behavioral trials (+<code>648</code> ear &amp; hidden-state probes), we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>), quiet-gap <code>MEX-SB</code> failure and the inverted Robot Cheung curve (<code>M4R-37</code>). Never generalize from one recording or one model to music as a whole.
+            <strong style="color:var(--ink);">Honest scale &amp; limits:</strong> across <code>8,612</code> behavioral trials (+<code>648</code> ear &amp; hidden-state probes), we preserve every null, reversal, and high-<code>N</code> revision&mdash;including dry numerical anchoring (<code>M4R-09</code>), Turn-0 rubato-vs-shuffled ties (<code>M4R-16</code>/<code>M4R-17</code>), a scaled co-listening reversal (<code>M4R-27</code>), the <code>N=300</code> rhythm-mirror null (<code>M4R-29</code>), the LTAS embedding-distance tie (<code>M4R-32</code>), <code>Qwen2.5-Omni-7B</code> failing blind full-video sync discrimination (<code>M4R-35</code>), quiet-gap <code>MEX-SB</code> failure and the inverted Robot Cheung curve (<code>M4R-37</code>), plus audio-present silence confabulation and non-causal descriptive attention (<code>M4R-38</code>). Never generalize from one recording or one model to music as a whole.
           </p>
           <a class="btn-outline" style="border-color:var(--orange); color:var(--orange);" href="https://github.com/luchtan-GIT/m4r-data/issues/49" target="_blank" rel="noopener">Submit a replication &rarr;</a>
         </div>
