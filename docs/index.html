@@ -1369,7 +1369,7 @@
 
           <article class="act-row">
             <div>
-              <p class="act-tag accent">Act 10 &middot; now</p>
+              <p class="act-tag">Act 10 &middot; 2026-12</p>
               <p class="act-where">M4R-40</p>
             </div>
             <div>
@@ -1378,6 +1378,20 @@
                 Completing the <code>M4R-38 &rarr; 39 &rarr; 40</code> trilogy (Mapping &rarr; Ablation &rarr; Sufficiency), we extracted the causal stem difference tensors <code>&Delta;_chime = h(LD04_FULL) &minus; h(MASK_no_chime)</code> and <code>&Delta;_robot = h(LD04_FULL) &minus; h(MASK_no_robot)</code> from FP16 <code>Qwen2-Audio-7B</code> and injected <code>&alpha; &middot; &Delta;</code> (<code>&alpha; &isin; {0, 0.25, 0.5, 0.75, 1.0, 1.5}</code>, <code>144</code> deterministic runs) across three hosts&mdash;the masked tracks, exact digital silence (<code>SIL</code>), and a different composition (<em>Lost Digits 03</em>, zero chimes)&mdash;against a norm-matched random vector control. Injecting <code>&Delta;_chime</code> into <strong>pure digital silence</strong> at the multimodal <code>projector</code> implanted <em>&ldquo;bells and possibly a glockenspiel&rdquo;</em> (<code>&alpha;=0.75</code>) and a <em>&ldquo;bell-like melody&hellip; bright and has a short release&hellip; noticeable reverb&rdquo;</em> (<code>&alpha;=1.5</code>), while norm-matched random noise produced <code>0.0</code> bell/chime mentions at every <code>&alpha;</code>. Injecting <code>&Delta;_chime</code> into <strong><em>Lost Digits 03</em></strong> transplanted <em>&ldquo;bell-like&rdquo;</em> (<code>projector</code>, <code>&alpha;=1.0</code>) and <em>&ldquo;telephone bell&rdquo;</em> (<code>enc_20</code>, <code>&alpha;=1.5</code>) into a song with zero chimes. Recovery sweeps at <code>enc_20</code> dialed smoothly from <em>&ldquo;minimalist techno&rdquo;</em> (<code>&alpha;=0</code>) &rarr; <em>&ldquo;chime or wind chime + electronic beeps&rdquo;</em> (<code>&alpha;=1.0</code>) &rarr; <em>&ldquo;haunting, ethereal bells&rdquo;</em> (<code>&alpha;=1.5</code>). Crucially, time-aligned audio-span patching at <code>enc_20</code>/<code>projector</code> succeeded whereas a single time-averaged concept vector at <code>dec_20</code> scored <code>0.0</code> everywhere&mdash;showing timbre is encoded as a time-structured representation across the encoder-to-projector bridge rather than a static decoder tag.
               </p>
               <p class="act-refs"><a href="reports/m4r-40.html"><strong>Read Standalone Trilogy Report (M4R-38 &rarr; M4R-40)</strong></a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/M4R-40_Steering_Report.md" target="_blank" rel="noopener">M4R-40 Steering Transcripts</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/figures/fig_steering_dose_response.png" target="_blank" rel="noopener">Dose-Response Heatmap</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r40_causal_activation_steering/metrics/steering_results.csv" target="_blank" rel="noopener">Steering Results CSV</a></p>
+            </div>
+          </article>
+
+          <article class="act-row">
+            <div>
+              <p class="act-tag accent">Act 11 &middot; now</p>
+              <p class="act-where">M4R-41</p>
+            </div>
+            <div>
+              <h3>Silent Composition &amp; The One-Way Ear: Composing With Vectors and Pulling Them Back Into Sound</h3>
+              <p class="lead">
+                Building directly on <code>M4R-40</code>, we tested whether you can <strong>compose</strong> purely in <code>enc_20</code> / <code>projector</code> vector space on exact digital silence (<code>78</code> deterministic runs) and then invert those composed vectors back into playable <code>.wav</code> files via differentiable <code>float32</code> delta-inversion (<code>15</code> reconstructions + blind round-trip listening). Subtracting <code>&minus;1.5 &middot; &Delta;_chime</code> from real <em>Lost Digits 04</em> achieved <strong>100% vector muting</strong> (erasing bells <code>10 &rarr; 0</code> while the real bells played untouched in the audio), and hybrid algebra (<code>+1.2 &Delta;_chime &minus; 0.8 &Delta;_ambient</code> on silence) sharpened bells to <code>6</code> mentions with <code>0</code> ambient mentions&mdash;while time-shuffled frames still retained timbre (<code>4</code> hits) and macro-form sequencing (<code>A&rarr;B</code> vs. <code>B&rarr;A</code>) remained fragile against silence priors. Crucially, brain-scan-to-audio inversion revealed that the <code>enc_19 &rarr; enc_20</code> cliff is a <strong>one-way door</strong>: rebuilding from shallow Layer 8 (<code>enc_08</code>) recovers recognizable song fragments (<code>delta_cos = 0.996</code>), whereas rebuilding from deep Layer 20 (<code>enc_20</code>) collapses both real tracks and Silent Compositions into eerie bubbling-water <em>neural audio metamers</em> (<code>0.375</code> / <code>&minus;0.018</code> round-trip on silence)&mdash;making Silent Compositions literally un-recordable music.
+              </p>
+              <p class="act-refs"><a href="reports/m4r-41.html"><strong>Read Standalone Report + Hear enc_08 vs. enc_20 Audio (M4R-41)</strong></a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r41_silent_composition/M4R-41_Silent_Composition_Report.md" target="_blank" rel="noopener">M4R-41 Markdown Report</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r41_silent_composition/metrics/silent_composition_results.csv" target="_blank" rel="noopener">Part 1 CSV</a> &middot; <a href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r41_silent_composition/metrics/inversion_v2_results.csv" target="_blank" rel="noopener">Part 2 Inversion CSV</a></p>
             </div>
           </article>
         </div>
@@ -1505,6 +1519,7 @@
               <a class="report-row" href="reports/m4r-12.html"><span class="report-code">M4R-12</span>Evidence for an Inverted-U</a>
               <a class="report-row" href="reports/m4r-13.html"><span class="report-code">M4R-13</span>Composition as Parameter</a>
               <a class="report-row" href="reports/m4r-40.html"><span class="report-code">M4R-40</span>Transplanting a Bell Into Silence (M4R-38&ndash;40 Trilogy)</a>
+              <a class="report-row" href="reports/m4r-41.html"><span class="report-code">M4R-41</span>Silent Composition &amp; The One-Way Ear</a>
               <a class="report-row" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_n_runs/kaggle_qwen2_audio_v2" target="_blank" rel="noopener"><span class="report-code">M4R-14..18</span>Logit Entropy &amp; Null Controls</a>
               <a class="report-row" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_v_runs/kaggle_qwen2_audio_v1" target="_blank" rel="noopener"><span class="report-code">M4R-19..24</span>Mid-Session Rut Breaker &amp; Bracket</a>
             </div>
@@ -1527,7 +1542,7 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <span>M4R &middot; Music For Robots Laboratory &middot; Barcelona &middot; CC-BY-4.0</span>
+      <span>M4R &middot; Music For Robots Laboratory &middot; <a href="https://michaelluchtan.com" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline; text-underline-offset:3px; text-decoration-color:rgba(255,255,255,0.22);">Michael Luchtan</a> &middot; Barcelona &middot; CC-BY-4.0</span>
       <span class="footer-links">
         <a href="https://github.com/luchtan-GIT/m4r-data" target="_blank" rel="noopener">GitHub</a>
         <a href="https://huggingface.co/datasets/music4robots/music-for-robots" target="_blank" rel="noopener">Hugging Face</a>
