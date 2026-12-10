@@ -8,7 +8,7 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data/badge.svg)](https://glama.ai/mcp/servers/@luchtan-GIT/m4r-data)
 [![Lab Website](https://img.shields.io/badge/Lab-m4rlab.org-111113.svg)](https://m4rlab.org)
 
-**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer **Michael Luchtan** investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`75` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`8,612` controlled behavioral runs + `792` ear/hidden-state/steering probes across `M4R-02` → `M4R-40` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
+**Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer [**Michael Luchtan**](https://michaelluchtan.com) investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`75` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`8,612` controlled behavioral runs + `792` ear/hidden-state/steering probes across `M4R-02` → `M4R-40` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
 
 - **Interactive Listening Lab & A/B Blind Test:** [**m4rlab.org**](https://m4rlab.org)
 - **ML-Ready 3-Config Dataset (`corpus` · `controls` · `trials`):** [**huggingface.co/datasets/music4robots/music-for-robots**](https://huggingface.co/datasets/music4robots/music-for-robots)
