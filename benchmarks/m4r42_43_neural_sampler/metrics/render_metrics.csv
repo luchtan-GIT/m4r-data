@@ -1,0 +1,5 @@
+render_id,layer,composition,listen_file,delta_cos_start,delta_cos_end,roundtrip_delta_cos,envelope_corr_vs_acoustic
+piece_4voice_enc04,enc_04,VEC_4VOICE_FULL,piece_4voice_enc04_listen.wav,0.5304194688796997,0.8838723301887512,0.5609418749809265,0.32824677891776805
+piece_4voice_enc08,enc_08,VEC_4VOICE_FULL,piece_4voice_enc08_listen.wav,0.4687150716781616,0.8812105059623718,0.42254719138145447,0.09397029979885946
+piece_4voice_enc20,enc_20,VEC_4VOICE_FULL,piece_4voice_enc20_listen.wav,0.3664402663707733,0.7156850695610046,0.3923221826553345,-0.029264766004860672
+piece_v1_solo_enc08,enc_08,VEC_V1_SOLO,piece_v1_solo_enc08_listen.wav,0.37870970368385315,0.8683452010154724,0.4647161364555359,0.42144767459085486

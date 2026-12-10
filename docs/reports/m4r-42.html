@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M4R-42 &amp; M4R-43: The Neural Sampler &amp; Polyphonic Vector Composition — M4R Music For Robots Laboratory</title>
+  <meta name="description" content="Isolating single-note vectors in time inside Qwen2-Audio-7B, programming a 120 BPM triplet + half-note rhythm purely with vectors on silence (M4R-42, r=0.78 rendered audio fidelity), and scaling to a 4-voice 15-second polyphonic composition at 96 BPM (M4R-43) that reveals how polyphony shifts the usable latent layer from enc_08 to enc_04." />
+  <link rel="icon" type="image/jpeg" href="../favicon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111113;
+      --bg-elev: #161619;
+      --bg-card: #1a1a1e;
+      --ink: #f4f4f2;
+      --ink-dim: #9e9ea6;
+      --ink-faint: #66666e;
+      --orange: #ff7216;
+      --orange-hover: #ff8738;
+      --mint: #3dd6ab;
+      --rule: rgba(255, 255, 255, 0.11);
+      --rule-strong: rgba(255, 255, 255, 0.2);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { margin: 0; min-block-size: 100dvh; background: var(--bg); }
+    a { color: var(--orange); text-decoration: none; transition: color 0.15s ease, background 0.15s ease; }
+    a:hover { color: var(--orange-hover); }
+    code {
+      font-family: var(--font-mono); font-size: 0.86em; color: var(--ink);
+      background: rgba(255, 255, 255, 0.06); padding: 0.12em 0.36em; border-radius: 2px;
+    }
+
+    .topbar {
+      position: sticky; inset-block-start: 0; z-index: 40;
+      background: rgba(17, 17, 19, 0.86); backdrop-filter: blur(14px);
+      border-block-end: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .topbar-inner {
+      max-inline-size: 1320px; margin-inline: auto;
+      padding: 1.1rem clamp(1.25rem, 4vw, 3.5rem);
+      display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.85rem; color: var(--ink); }
+    .brand:hover { color: var(--ink); }
+    .brand-mark { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
+    .brand-sub { font-size: 0.78rem; line-height: 1.25; color: var(--ink-dim); font-weight: 400; }
+    .nav {
+      display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); flex-wrap: wrap;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .nav a { color: var(--ink-dim); }
+    .nav a:hover { color: var(--ink); }
+    .nav-journal {
+      color: var(--orange) !important; border: 1px solid rgba(255, 114, 22, 0.72);
+      padding: 0.45rem 0.95rem; border-radius: 2px;
+    }
+    .nav-journal:hover { background: var(--orange); color: #111113 !important; }
+
+    .wrap { max-inline-size: 880px; margin-inline: auto; padding: clamp(2.5rem, 5vw, 4.25rem) clamp(1.25rem, 4vw, 2.5rem) 5rem; }
+    .report-id {
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--orange);
+      letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    h1 {
+      font-family: var(--font-sans); font-weight: 400;
+      font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.35rem);
+      line-height: 1.08; letter-spacing: -0.03em; margin: 0.55rem 0 0.75rem;
+    }
+    .subtitle {
+      font-size: 1.12rem; color: var(--ink-dim); font-weight: 300; margin: 0 0 1.65rem;
+    }
+    .meta-bar {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem;
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-dim);
+      padding: 1rem 0; border-block: 1px solid var(--rule); margin-block-end: 2.25rem;
+    }
+    @media (max-width: 720px) { .meta-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .meta-bar strong { display: block; font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin-block-end: 0.25rem; font-weight: 500; }
+    .abstract {
+      padding: 1.35rem 1.5rem; background: var(--bg-elev);
+      border: 1px solid var(--rule); border-inline-start: 2px solid var(--orange);
+      margin-block-end: 2rem;
+    }
+    .abstract strong { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--orange); display: block; margin-block-end: 0.5rem; text-transform: uppercase; font-weight: 500; }
+    h2 {
+      font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--ink); margin: 2.85rem 0 0.95rem; padding-block-end: 0.45rem; border-block-end: 1px solid var(--rule);
+      font-weight: 500;
+    }
+    h3 {
+      font-family: var(--font-sans); font-size: 1.08rem; font-weight: 500; color: var(--ink);
+      margin: 1.6rem 0 0.6rem; letter-spacing: -0.01em;
+    }
+    p { color: var(--ink-dim); font-weight: 300; margin: 0 0 1.05rem; font-size: 0.98rem; }
+    p strong, li strong { color: var(--ink); font-weight: 500; }
+    blockquote {
+      margin: 1.25rem 0 1.5rem; padding: 0.95rem 1.25rem;
+      background: var(--bg-elev); border-inline-start: 2px solid var(--mint);
+      color: var(--ink); font-style: italic; font-size: 0.96rem;
+    }
+    ul, ol { padding-inline-start: 1.3rem; color: var(--ink-dim); margin: 0 0 1.15rem; }
+    li { margin-block-end: 0.5rem; font-size: 0.96rem; font-weight: 300; }
+    table { width: 100%; border-collapse: collapse; margin: 1.1rem 0 1.65rem; font-size: 0.84rem; background: var(--bg-elev); border: 1px solid var(--rule); }
+    th, td { padding: 0.7rem 0.85rem; border-block-end: 1px solid var(--rule); text-align: start; vertical-align: top; }
+    thead th { font-family: var(--font-mono); font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-dim); background: var(--bg-card); font-weight: 500; }
+    tbody th { font-family: var(--font-mono); color: var(--ink); font-weight: 500; }
+    tbody td { color: var(--ink-dim); }
+    tbody td strong { color: var(--ink); font-weight: 500; }
+    .audio-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;
+      margin: 1.5rem 0 2.25rem;
+    }
+    @media (max-width: 720px) { .audio-grid { grid-template-columns: 1fr; } }
+    .audio-box {
+      padding: 1.1rem 1.25rem; background: var(--bg-elev); border: 1px solid var(--rule);
+    }
+    .audio-box label { display: block; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--orange); margin-block-end: 0.35rem; }
+    .audio-box .audio-note { font-size: 0.8rem; color: var(--ink-dim); margin: 0 0 0.65rem; line-height: 1.45; }
+    audio { width: 100%; height: 36px; }
+    figure {
+      margin: 1.65rem 0 2rem; padding: 0.85rem; background: #ffffff;
+      border: 1px solid var(--rule-strong); border-radius: 2px;
+    }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption {
+      margin-block-start: 0.65rem; padding: 0.5rem 0.6rem 0.1rem;
+      font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.5;
+      color: #333338;
+    }
+    .callout {
+      padding: 1.15rem 1.35rem; background: var(--bg-elev); border: 1px solid var(--rule);
+      border-inline-start: 2px solid var(--orange); margin: 1.5rem 0;
+    }
+    .pager {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      margin-block-start: 3.5rem; padding-block-start: 1.5rem; border-block-start: 1px solid var(--rule);
+      font-family: var(--font-mono); font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">M4R</span>
+        <span class="brand-sub">Music For Robots<br />Laboratory</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="../index.html#divisions">Divisions</a>
+        <a href="../index.html#reports">Reports</a>
+        <a href="../index.html#listen">Listen</a>
+        <a href="../index.html#data">Data</a>
+        <a href="../charter.html">Charter</a>
+        <a class="nav-journal" href="https://themechanicalear.substack.com" target="_blank" rel="noopener">Journal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="report-id">M4R-42 &amp; M4R-43 &middot; Division 01 &middot; Robopsychology &middot; CC-BY-4.0</div>
+    <h1>The Neural Sampler &amp; Polyphonic Vector Composition</h1>
+    <p class="subtitle">Isolating Note Atoms in Time, Programming Triplets &amp; Half Notes Purely With Vectors, and Rendering a 4-Voice 15-Second Piece Back Into Sound</p>
+
+    <div class="meta-bar">
+      <div><strong>Date</strong>2026-12-10</div>
+      <div><strong>Status</strong>Published &middot; Lab Report</div>
+      <div><strong>Empirical Scale</strong>63 Steering + 8 Float32 Renders</div>
+      <div><strong>System</strong>Qwen2-Audio-7B-Instruct (FP16 / FP32)</div>
+    </div>
+
+    <div class="abstract">
+      <strong>Abstract</strong>
+      <p style="margin:0; color:var(--ink); font-weight:300;">In <a href="m4r-41.html">M4R-41</a>, injecting full-track stem vectors at Layer 20 (<code>enc_20</code>) implanted and muted timbres cleanly, yet macro-form sequencing remained fragile and audio inversion collapsed into bubbling-water metamers. Here we ask: <strong>can we isolate single notes in time inside the audio encoder to program exact musical rhythms—and build a 4-voice polyphonic piece purely out of vectors?</strong> In <code>M4R-42</code>, single-note impulse probing revealed that Layers <code>enc_00&ndash;enc_12</code> stay locked to the physical timeline within <code>20 ms</code> (one frame), whereas <code>enc_20</code> displaces the peak backward by <code>1.36 s</code> and explodes <code>90&times;</code> in norm. Stamping isolated single-note vector atoms onto pure digital silence at <code>enc_04</code> / <code>enc_08</code> cleanly programmed a <code>120 BPM</code> <strong>Triplet + Half Note</strong> rhythm—and <code>float32</code> delta-inversion rendered playable <code>.wav</code> files matching the true rhythm envelope at <strong><code>r = 0.777</code></strong> (reversed <code>Half + Triplet</code>: <strong><code>r = 0.755</code></strong>; <code>enc_20</code> collapse: <code>r = 0.074</code>). Scaling to a full 4-voice, <code>96 BPM</code>, <code>15.0 s</code> polyphonic score in <code>M4R-43</code> uncovered a <strong>polyphony-vs.-depth tradeoff</strong>: linear 4-voice superposition works cleanly at <code>enc_04</code> (<code>delta_cos = 0.884</code>, <code>env_r = 0.328</code>, blind LLM recovering triplets, half notes, and the eighth-note ending), develops nonlinear interference at <code>enc_08</code> (<code>env_r = 0.094</code>), and collapses into pouring-water metamers at <code>enc_20</code> (<code>env_r = &minus;0.029</code>).</p>
+    </div>
+
+    <h2>M4R-42 Part 1 / Where Does the Physical Timeline Break?</h2>
+    <p><code>Qwen2-Audio-7B</code>&rsquo;s 32-layer audio encoder runs at an exact clock of <strong><code>50</code> frames/second</strong> (<code>20 ms</code> per frame; <code>25</code> tokens/second after pooling at the projector). To test where a single musical event remains localized in time, we fed a single <code>155 ms</code> bell strike at <code>t = 4.000 s</code> inside <code>10.0 s</code> of pure digital silence and measured <code>||h(ATOM_SHORT) &minus; h(SIL)||</code> across depth.</p>
+
+    <table>
+      <thead>
+        <tr><th>Layer</th><th>Local Energy (<code>3.8&ndash;4.4 s</code>)</th><th>Peak Time (s)</th><th>Max <code>&Vert;&Delta;&Vert;</code></th><th>Background Median <code>&Vert;&Delta;&Vert;</code></th></tr>
+      </thead>
+      <tbody>
+        <tr><th><code>enc_00</code></th><td>10.95%</td><td><strong>4.02</strong></td><td>12.62</td><td>5.33</td></tr>
+        <tr><th><code>enc_04</code></th><td>12.41%</td><td><strong>4.02</strong></td><td>9.48</td><td>4.14</td></tr>
+        <tr><th><code>enc_08</code></th><td>13.69%</td><td><strong>4.02</strong></td><td>8.81</td><td>3.67</td></tr>
+        <tr><th><code>enc_12</code></th><td>13.87%</td><td><strong>4.02</strong></td><td>8.45</td><td>3.71</td></tr>
+        <tr><th><code>enc_20</code></th><td>8.80%</td><td><strong>2.64 (&minus;1.36 s!)</strong></td><td><strong>780.13 (90&times;)</strong></td><td>3.47</td></tr>
+        <tr><th><code>projector</code></th><td>13.11%</td><td>4.24</td><td>64.32</td><td>28.63</td></tr>
+      </tbody>
+    </table>
+
+    <figure>
+      <img src="../assets/m4r-42-43/fig1_temporal_impulse_response.png" alt="M4R-42 single-note temporal impulse response across encoder layers showing enc_00 to enc_12 locked at 4.02s and enc_20 jumping to 2.64s" loading="lazy" />
+      <figcaption>Fig. 1 (M4R-42 Part 1): Impulse response to a single 155 ms bell strike at <code>t = 4.000 s</code>. Through <code>enc_12</code>, the peak stays locked to <code>4.02 s</code> (single-frame 20 ms precision). At <code>enc_20</code>, bidirectional attention sinks pull the peak backward to <code>2.64 s</code> and explode norm <code>90&times;</code>.</figcaption>
+    </figure>
+
+    <h2>M4R-42 Part 2 &amp; 3 / Programming a Triplet + Half Note on Silence</h2>
+    <p>Using two isolated single-note atoms (<code>ATOM_SHORT</code>: <code>155 ms</code> C5 bell; <code>ATOM_LONG</code>: <code>1000 ms</code> G5 bell), we sliced cosine-tapered vector windows around <code>t = 4.0 s</code> and stamped them onto pure digital silence <code>h(SIL)</code> at <code>120 BPM</code>: three eighth-note triplets (<code>167 ms</code> apart) followed by a sustained half note (<code>1000 ms</code>), repeated across three bars—plus reversed (<code>Half + Triplet</code>) and isochronous (<code>Steady Quarters</code>) controls.</p>
+    <ul>
+      <li><strong>Direct vector steering on silence:</strong> At <code>enc_04</code>, <code>Qwen2-Audio-7B</code> heard <em>&ldquo;short, quick bursts of three notes followed by longer notes&rdquo;</em> (matching the real audio ground truth). At <code>enc_20</code>, it nailed the exact tempo (<em>&ldquo;tempo of <strong>120.0 bpm</strong>&hellip; quick bursts followed by a longer held note&rdquo;</em>), while the steady-quarters control gave <em>&ldquo;evenly spaced&hellip; <strong>0.5 and 0.5 seconds</strong>&hellip; no specific groupings.&rdquo;</em></li>
+      <li><strong>Rendering the vector rhythm back to sound:</strong> Running <code>float32</code> delta-inversion at <code>enc_04</code> and <code>enc_08</code> produced playable audio whose RMS envelope correlated with the ground-truth rhythm at <strong><code>r = 0.722</code></strong> (<code>enc_04</code>), <strong><code>r = 0.777</code></strong> (<code>enc_08</code>), and <strong><code>r = 0.755</code></strong> (reversed <code>Half + Triplet</code> at <code>enc_08</code>). Post-cliff <code>enc_20</code> collapsed to <strong><code>r = 0.074</code></strong>.</li>
+    </ul>
+
+    <div class="audio-grid">
+      <div class="audio-box">
+        <label>Ground Truth &middot; Real Audio (120 BPM Triplet + Half)</label>
+        <p class="audio-note">Reference acoustic rendering of the 3-bar Triplet + Half Note motif.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/stim_audio_triplet_half.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>Rendered From Vector &middot; enc_08 (r = 0.777)</label>
+        <p class="audio-note">Programmed purely by stamping note atoms onto silence at Layer 8, then inverted to audio.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/rendered_triplet_half_enc08_listen.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>Reversed Vector Rhythm &middot; Half + Triplet @ enc_08 (r = 0.755)</label>
+        <p class="audio-note">Same atoms stamped in reversed order (Half Note first, then Triplet) at Layer 8.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/rendered_half_triplet_enc08_listen.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>Post-Cliff Collapse &middot; enc_20 (r = 0.074)</label>
+        <p class="audio-note">Same vector score inverted from Layer 20&mdash;the rhythm dissolves completely.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/rendered_triplet_half_enc20_listen.mp3"></audio>
+      </div>
+    </div>
+
+    <figure>
+      <img src="../assets/m4r-42-43/fig2_rendered_rhythm_envelopes.png" alt="M4R-42 rendered rhythm RMS envelopes overlaid with exact triplet and half-note timestamps" loading="lazy" />
+      <figcaption>Fig. 2 (M4R-42 Part 3): RMS envelopes of the rendered WAVs vs. the target 120 BPM Triplet (green dashed) + Half Note (blue span) grid. Pre-cliff renders at <code>enc_04</code> (<code>r=0.72</code>) and <code>enc_08</code> (<code>r=0.78</code>) track every note onset; <code>enc_20</code> (<code>r=0.07</code>) loses rhythmic structure.</figcaption>
+    </figure>
+
+    <h2>M4R-43 / Scaling to a 4-Voice 15-Second Polyphonic Composition</h2>
+    <p>With monophonic rhythm solved, we tested full polyphony using a 4-voice score by <a href="https://michaelluchtan.com" target="_blank" rel="noopener">Michael Luchtan</a> at <strong><code>96 BPM</code></strong> (<code>3/4</code> time, <code>1 bar = 1.875 s</code>, <code>8 bars = 15.000 s</code> exact):</p>
+    <ul>
+      <li><strong>Voice 1 (Bright Bell):</strong> Bars 1&ndash;4 (<code>0&ndash;7.5 s</code>) = <code>4&times; [Triplet (D5) + Half (A5)]</code>; Bars 5&ndash;8 (<code>7.5&ndash;15.0 s</code>) = <code>4&times; [Half (A5) + Triplet (D5)]</code>.</li>
+      <li><strong>Voice 2 (Warm Marimba):</strong> <code>12</code> half notes (<code>F4</code>, <code>1.250 s</code> spacing)&mdash;forming a <strong>2-against-3 hemiola</strong> against Voice 1.</li>
+      <li><strong>Voice 3 (Reedy Bowed Synth):</strong> <code>7</code> dotted half notes (<code>C4</code>, Bars 1&ndash;7) ending with <strong><code>6</code> eighth notes</strong> (<code>E4</code>, Bar 8 cadence, <code>13.125&ndash;15.000 s</code>).</li>
+      <li><strong>Voice 4 (Low <code>D2+A2</code> Drone):</strong> Continuous sustained drone vector multiplied by a fluctuating breathing envelope <code>&alpha;(t)</code> purely in vector space.</li>
+    </ul>
+
+    <div class="audio-grid">
+      <div class="audio-box">
+        <label>Acoustic Reference Mix &middot; 4-Voice Score (15.0 s)</label>
+        <p class="audio-note">Standard linear audio mix of all 4 voices for direct A/B comparison.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/acoustic_4voice_mix.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>4-Voice Vector Render &middot; enc_04 (delta_cos = 0.884, r = 0.328)</label>
+        <p class="audio-note">Cleanest polyphonic render. Blind LLM hears <em>&ldquo;triplets and half notes&hellip; faster eighth notes&rdquo;</em> near the end.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/piece_4voice_enc04_listen.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>4-Voice Vector Render &middot; enc_08 (delta_cos = 0.881, r = 0.094)</label>
+        <p class="audio-note">Solo Voice 1 works cleanly at <code>enc_08</code> (<code>r=0.421</code>), but 4 stacked voices create nonlinear interference.</p>
+        <audio controls preload="none" src="../assets/m4r-42-43/piece_4voice_enc08_listen.mp3"></audio>
+      </div>
+      <div class="audio-box">
+        <label>4-Voice Vector Render &middot; enc_20 (r = &minus;0.029)</label>
+        <p class="audio-note">Post-cliff collapse: blind LLM hears <em>&ldquo;the sound of water begins to pour.&rdquo;</em></p>
+        <audio controls preload="none" src="../assets/m4r-42-43/piece_4voice_enc20_listen.mp3"></audio>
+      </div>
+    </div>
+
+    <figure>
+      <img src="../assets/m4r-42-43/fig_m4r43_4voice_spectrograms.png" alt="M4R-43 spectrogram comparison of Acoustic 4-Voice Mix vs enc_04, enc_08, and enc_20 vector renders" loading="lazy" />
+      <figcaption>Fig. 3 (M4R-43): Mel-spectrogram comparison across all 15 seconds (green dashed @ <code>7.5 s</code> = Voice 1 motif reversal; blue dotted @ <code>13.125 s</code> = Voice 3 eighth-note cadence). <code>enc_04</code> preserves the harmonic and rhythmic scaffolding; <code>enc_08</code> smears under 4-voice polyphonic nonlinearity; <code>enc_20</code> collapses into broadband noise.</figcaption>
+    </figure>
+
+    <div class="callout">
+      <p style="margin:0; color:var(--ink);"><strong>The Polyphony-vs.-Depth Law:</strong> Inside <code>Qwen2-Audio-7B</code>, linearity degrades with depth faster as polyphonic density rises. A single monophonic voice sequences and renders cleanly up to <strong><code>enc_08</code></strong> (<code>r = 0.78</code>), whereas linearly adding <strong>4 simultaneous voices</strong> pushes the additive sweet spot back to <strong><code>enc_04</code></strong> (<code>r = 0.33</code>, blind LLM recovering triplets, half notes, and the eighth-note cadence). Past <code>enc_20</code>, both monophonic and polyphonic scores cross the one-way semantic cliff.</p>
+    </div>
+
+    <h2>Open Data &amp; Reproducible Notebooks</h2>
+    <ul>
+      <li><a href="https://www.kaggle.com/code/michaelluchtan/m4r-42-neural-sampler" target="_blank" rel="noopener">Kaggle GPU Notebook &mdash; M4R-42 (The Neural Sampler)</a></li>
+      <li><a href="https://www.kaggle.com/code/michaelluchtan/m4r-43-four-voice-composition" target="_blank" rel="noopener">Kaggle GPU Notebook &mdash; M4R-43 (4-Voice Polyphonic Vector Composition)</a></li>
+      <li><a href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r42_43_neural_sampler" target="_blank" rel="noopener">GitHub Archive (Markdown Report, Figures, and Full CSV Metrics)</a></li>
+    </ul>
+
+    <nav class="pager" aria-label="Report navigation">
+      <a href="m4r-41.html">&larr; Previous Report (M4R-41)</a>
+      <a href="../index.html#reports">All Lab Reports</a>
+      <a href="../index.html#story">Back to Lab Story &rarr;</a>
+    </nav>
+  </main>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "688db681309d4ec4b17f9f52c3e93f3e"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
