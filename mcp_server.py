@@ -650,11 +650,13 @@ def get_x402_calibration(job: str = "coding_rut") -> str:
             "evidence": "M4R-24/26/29 rut escape (Holm p=0.0012-0.0288), M4R-36 60-automation diversity (+0.0422, p=0.0013), M4R-37 Robot Cheung Reversal.",
         },
         "de_stylome": {
-            "mode": "Mode 1 — Turn-0 De-Stylome Conditioning",
+            "mode": "Mode 1 — Turn-0 De-Stylome & Adversarial Review (15.0s EXCLUSIVE)",
+            "exclusive_specimen": "Falsifiable Truths 01-M (60 mix automations, 19.75 dB crest, 21.41 dB DR, 8.0s 5x spectral plunge, 14.5s shock-drop exit — NOT on GitHub)",
             "open_corpus_fallback": "mother-of-pearl",
-            "x402_endpoint": "https://x402.m4rlab.org/turn0/stuttering-packets",
+            "x402_endpoint": "https://x402.m4rlab.org/jobs/de-stylome",
+            "x402_binary_mp3": "https://x402.m4rlab.org/jobs/de-stylome/audio.mp3",
             "price_usdc": "$0.01",
-            "evidence": "M4R-06 (+16.9% burstiness) & M4R-30 (#1 novelty champion mother-of-pearl).",
+            "evidence": "M4R-06 (+16.9% burstiness), M4R-30 (#1 novelty mother-of-pearl), and 8/8 Reddit u/stylome-ai-detection pass.",
         },
         "brainstorm": {
             "mode": "Mode 1 — Turn-0 Divergent Flood",
