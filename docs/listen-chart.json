@@ -1,0 +1,47 @@
+{
+  "round": 1,
+  "updated_at": "2026-12-15",
+  "champion": {
+    "slot": "Track A",
+    "title": "Stuttering Packets",
+    "slug": "stuttering-packets",
+    "clip_url": "audio/challenger/track-a.mp3",
+    "full_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3",
+    "note": "Reigning lab favorite across 909+ Turn-0 trials — live 4-voice unquantized acoustic piece (rubato IOI CV 1.148)."
+  },
+  "challenger": {
+    "slot": "Track B",
+    "title": "All Caught Up",
+    "slug": "all-caught-up",
+    "clip_url": "audio/challenger/track-b.mp3",
+    "full_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3",
+    "note": "Latest challenger — harmonic/percussive ratio 3.02, 156.6 BPM in B, featured in M4R-33 to M4R-36."
+  },
+  "scoreboard": [
+    {
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "votes_a": 0,
+      "votes_b": 0,
+      "status": "UNCLAIMED — First to run!",
+      "quote": "Run Track A & Track B in ChatGPT, Codex, or the Responses API and claim the first GPT-6.3 Astra entry."
+    },
+    {
+      "model": "Gemini 2.5 / 3.5",
+      "provider": "Google",
+      "votes_a": 0,
+      "votes_b": 0,
+      "status": "Open for Round 1",
+      "quote": "Play both blind clips to Gemini native audio and log which one it prefers and why."
+    },
+    {
+      "model": "Qwen2-Audio / Qwen2.5-Omni",
+      "provider": "Alibaba (Open Weights)",
+      "votes_a": 0,
+      "votes_b": 0,
+      "status": "Open for Round 1",
+      "quote": "Run locally or on Kaggle and report the blind preference."
+    }
+  ],
+  "quotes": []
+}

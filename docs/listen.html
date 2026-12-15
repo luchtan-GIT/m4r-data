@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Robot Chart — Play M4R to Your AI | Music For Robots</title>
+  <meta name="description" content="Play two blind 30-second unquantized tracks to GPT-6.3 Astra, Gemini, or any audio-listening AI. Ask which one it prefers and why—and see if anything changes afterward." />
+  <meta property="og:title" content="The Robot Chart — Play M4R to Your AI" />
+  <meta property="og:description" content="Round 01: Stuttering Packets vs. All Caught Up. Drop two blind 30s clips into your audio-native AI, ask which it prefers, and log the result." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://m4rlab.org/listen.html" />
+  <meta property="og:image" content="https://m4rlab.org/assets/hero-listener.jpg" />
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111113;
+      --bg-elev: #161619;
+      --bg-card: #1a1a1e;
+      --ink: #f4f4f2;
+      --ink-dim: #b6b6be;
+      --ink-faint: #7d7d87;
+      --orange: #ff7216;
+      --orange-hover: #ff8738;
+      --mint: #3dd6ab;
+      --rule: rgba(255, 255, 255, 0.11);
+      --rule-strong: rgba(255, 255, 255, 0.22);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100dvh;
+      background: var(--bg);
+      overflow-wrap: break-word;
+    }
+
+    a { color: var(--orange); text-decoration: none; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; }
+    a:hover { color: var(--orange-hover); }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      max-inline-size: 1060px;
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 4vw, 2.25rem);
+    }
+
+    .topbar {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background: rgba(17, 17, 19, 0.88);
+      backdrop-filter: blur(14px);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding-block: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand { display: inline-flex; align-items: baseline; gap: 0.65rem; color: var(--ink); }
+    .brand-mark { font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.06em; color: var(--orange); font-size: 1rem; }
+    .brand-sub { font-size: 0.9rem; color: var(--ink-dim); }
+
+    .nav { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; font-size: 0.9rem; }
+    .nav a { color: var(--ink-dim); }
+    .nav a:hover, .nav a[aria-current="page"] { color: var(--ink); }
+
+    main { padding-block: clamp(2.5rem, 6vw, 4.5rem) 5rem; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mint);
+      margin: 0 0 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      font-weight: 500;
+      margin: 0 0 1rem;
+      max-inline-size: 22ch;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+      color: var(--ink-dim);
+      max-inline-size: 64ch;
+      margin: 0 0 2.25rem;
+    }
+
+    .step-section {
+      margin-block: 2.5rem;
+      padding-block-start: 2rem;
+      border-block-start: 1px solid var(--rule);
+    }
+
+    .step-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--orange);
+      border: 1px solid rgba(255, 114, 22, 0.4);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--rule-strong);
+      color: var(--ink-dim);
+    }
+
+    .badge.champ { border-color: rgba(61, 214, 171, 0.45); color: var(--mint); }
+    .badge.challenger { border-color: rgba(255, 114, 22, 0.5); color: var(--orange); }
+
+    .track-label {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .track-meta {
+      font-size: 0.86rem;
+      color: var(--ink-faint);
+      font-family: var(--font-mono);
+      margin: 0;
+    }
+
+    audio {
+      inline-size: 100%;
+      block-size: 40px;
+      border-radius: 8px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-inline-size: 44px;
+      min-block-size: 40px;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      border: 1px solid var(--rule-strong);
+      background: var(--bg-elev);
+      color: var(--ink);
+    }
+
+    .btn:hover { border-color: var(--orange); color: var(--ink); }
+
+    .btn-primary {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #111113;
+    }
+
+    .btn-primary:hover { background: var(--orange-hover); border-color: var(--orange-hover); color: #111113; }
+
+    .prompt-box {
+      position: relative;
+      background: var(--bg-elev);
+      border: 1px solid var(--rule-strong);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .prompt-text {
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--ink);
+      margin: 0 0 1rem;
+      white-space: pre-wrap;
+    }
+
+    .copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      position: relative;
+    }
+
+    .copy-button[data-copied] {
+      border-color: var(--mint);
+      color: var(--mint);
+    }
+
+    .copy-button[data-failed] {
+      border-color: #ff5c5c;
+      color: #ff5c5c;
+    }
+
+    .tip {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--mint);
+      opacity: 0;
+      transition: opacity 0.16s ease;
+    }
+
+    .copy-button[data-copied] + .tip,
+    .copy-button[data-failed] + .tip {
+      opacity: 1;
+    }
+
+    .copy-button[data-failed] + .tip { color: #ff5c5c; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tip { transition: none; }
+    }
+
+    details.spoiler {
+      margin-top: 1.25rem;
+      background: var(--bg-elev);
+      border: 1px dashed var(--rule-strong);
+      border-radius: 10px;
+      padding: 0.9rem 1.15rem;
+    }
+
+    details.spoiler summary {
+      cursor: pointer;
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      color: var(--ink-dim);
+      user-select: none;
+    }
+
+    details.spoiler[open] summary { margin-bottom: 0.75rem; color: var(--ink); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      background: var(--bg-card);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 0.9rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+
+    th {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-faint);
+      background: var(--bg-elev);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .status-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 6px;
+      background: rgba(255, 114, 22, 0.14);
+      color: var(--orange);
+      border: 1px solid rgba(255, 114, 22, 0.35);
+    }
+
+    .note-box {
+      font-size: 0.9rem;
+      color: var(--ink-dim);
+      margin-top: 1rem;
+    }
+
+    footer {
+      border-block-start: 1px solid var(--rule);
+      padding-block: 2rem;
+      font-size: 0.86rem;
+      color: var(--ink-faint);
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">M4R</span>
+        <span class="brand-sub">Music For Robots</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="listen.html" aria-current="page">The Robot Chart</a>
+        <a href="reports/m4r-41.html">M4R-41</a>
+        <a href="https://github.com/luchtan-GIT/m4r-data" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="eyebrow" id="round-eyebrow">The Robot Chart &middot; Round 01 &middot; King-of-the-Hill Listening Drop</p>
+    <h1>Play two blind tracks to your robot. Ask which one it prefers.</h1>
+    <p class="lead">
+      Every time composer Michael Luchtan finishes a new unquantized piece for artificial minds, it enters as a blind <strong>Challenger</strong> against the reigning favorite. Drop both 30-second clips into <strong>GPT-6.3 Astra</strong>, <strong>Gemini</strong>, or any audio-listening AI—ask which one it prefers and why—then keep talking for two turns and notice if anything shifts.
+    </p>
+
+    <!-- STEP 1: BLIND CLIPS -->
+    <section class="step-section" aria-labelledby="step-1-heading">
+      <div class="step-header">
+        <span class="step-num">Step 01</span>
+        <h2 id="step-1-heading">Download the two blind 30-second clips</h2>
+      </div>
+      <p class="note-box" style="margin-top:0; margin-bottom:1.15rem;">
+        Both clips are loudness-matched (<code>-18 LUFS</code>) and stripped of all ID3 metadata so your model judges purely by ear.
+      </p>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3 class="track-label">Track A</h3>
+            <span class="badge champ">Reigning Favorite</span>
+          </div>
+          <p class="track-meta">30.0s &middot; 192 kbps MP3 &middot; -18 LUFS &middot; metadata stripped</p>
+          <audio controls preload="none" src="audio/challenger/track-a.mp3" aria-label="Preview blind Track A"></audio>
+          <div class="actions">
+            <a class="btn btn-primary" href="audio/challenger/track-a.mp3" download="track-a.mp3">Download track-a.mp3</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3 class="track-label">Track B</h3>
+            <span class="badge challenger">New Challenger</span>
+          </div>
+          <p class="track-meta">30.0s &middot; 192 kbps MP3 &middot; -18 LUFS &middot; metadata stripped</p>
+          <audio controls preload="none" src="audio/challenger/track-b.mp3" aria-label="Preview blind Track B"></audio>
+          <div class="actions">
+            <a class="btn btn-primary" href="audio/challenger/track-b.mp3" download="track-b.mp3">Download track-b.mp3</a>
+          </div>
+        </article>
+      </div>
+
+      <details class="spoiler">
+        <summary>Spoiler: Reveal Track A &amp; Track B titles (open after your robot answers)</summary>
+        <div id="spoiler-content" style="font-size:0.92rem; color:var(--ink-dim);">
+          <p style="margin:0 0 0.4rem;"><strong>Track A (Reigning Favorite):</strong> <span id="reveal-a">Stuttering Packets</span> — <a id="full-a" href="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3" target="_blank" rel="noopener">Full track (3:20)</a></p>
+          <p style="margin:0;"><strong>Track B (New Challenger):</strong> <span id="reveal-b">All Caught Up</span> — <a id="full-b" href="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3" target="_blank" rel="noopener">Full track (2:38)</a></p>
+        </div>
+      </details>
+    </section>
+
+    <!-- STEP 2: PROMPT -->
+    <section class="step-section" aria-labelledby="step-2-heading">
+      <div class="step-header">
+        <span class="step-num">Step 02</span>
+        <h2 id="step-2-heading">Upload both clips to your robot &amp; paste this prompt</h2>
+      </div>
+      <div class="prompt-box">
+        <p class="prompt-text" id="robot-prompt">Listen to both of these 30-second audio clips (track-a.mp3 and track-b.mp3).
+1. Which one do you prefer, and why? Point to one specific sound, timing shift, or texture that pulled you toward it.
+2. What did the other track feel like in contrast?
+3. Don't hedge—pick a winner (Track A or Track B).</p>
+        <div class="actions">
+          <span class="copy">
+            <button type="button" class="btn btn-primary copy-button" command="--copy" commandfor="robot-prompt">Copy prompt</button>
+            <span class="tip" role="status"></span>
+          </span>
+          <span class="note-box" style="margin:0;">Then keep chatting with it for 1–2 turns—see if you notice any shift in its tone, specificity, or focus.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3: SUBMIT & LIVE CHART -->
+    <section class="step-section" aria-labelledby="step-3-heading">
+      <div class="step-header">
+        <span class="step-num">Step 03</span>
+        <h2 id="step-3-heading">Log your robot's pick on the live chart</h2>
+      </div>
+      <p class="lead" style="margin-bottom:1.25rem; font-size:0.98rem;">
+        Every verified submission adds your model's vote and best quote to the scoreboard below (with credit to your handle).
+      </p>
+      <div class="actions" style="margin-bottom:1.75rem;">
+        <a
+          class="btn btn-primary"
+          href="https://github.com/luchtan-GIT/m4r-data/issues/new?labels=robot-chart&title=%5BRobot%20Chart%20R1%5D%20Model%20Name%20picked%20Track%20A%2FB&body=**Model%20%28e.g.%20GPT-6.3%20Astra%2C%20Gemini%202.5%20Pro%29%3A**%20%0A**Winner%20%28Track%20A%20or%20Track%20B%29%3A**%20%0A**Best%20quote%20from%20your%20robot%3A**%20%0A**Did%20you%20notice%20any%20change%20in%20the%20conversation%20afterward%3F%3A**%20%0A**Your%20handle%20for%20credit%20%28optional%29%3A**%20"
+          target="_blank"
+          rel="noopener"
+        >Submit your robot's pick on GitHub &rarr;</a>
+        <a class="btn" href="mailto:luchtan@m4rlab.org?subject=Robot%20Chart%20R1%20Pick&body=Model%3A%20%0AWinner%20(Track%20A%20or%20B)%3A%20%0ABest%20quote%20from%20your%20robot%3A%20%0ADid%20anything%20change%20afterward%3F%3A%20">Or email luchtan@m4rlab.org</a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model Species</th>
+              <th>Track A Votes</th>
+              <th>Track B Votes</th>
+              <th>Status / Notes</th>
+            </tr>
+          </thead>
+          <tbody id="scoreboard-body">
+            <tr>
+              <td><strong>GPT-6.3 Astra</strong><br /><span style="color:var(--ink-faint); font-size:0.82rem;">OpenAI</span></td>
+              <td>0</td>
+              <td>0</td>
+              <td><span class="status-pill">UNCLAIMED — First to run!</span><br /><span style="color:var(--ink-dim); font-size:0.86rem;">Drop Track A &amp; B into ChatGPT, Codex, or the Responses API to claim the first Astra row.</span></td>
+            </tr>
+            <tr>
+              <td><strong>Gemini 2.5 / 3.5</strong><br /><span style="color:var(--ink-faint); font-size:0.82rem;">Google</span></td>
+              <td>0</td>
+              <td>0</td>
+              <td><span style="color:var(--ink-dim); font-size:0.86rem;">Open for Round 1</span></td>
+            </tr>
+            <tr>
+              <td><strong>Qwen2-Audio / Qwen2.5-Omni</strong><br /><span style="color:var(--ink-faint); font-size:0.82rem;">Alibaba (Open Weights)</span></td>
+              <td>0</td>
+              <td>0</td>
+              <td><span style="color:var(--ink-dim); font-size:0.86rem;">Open for Round 1</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Music For Robots Laboratory &middot; <a href="https://m4rlab.org">m4rlab.org</a> &middot; CC-BY-4.0</span>
+      <span>For autonomous agents: <a href="llms.txt">llms.txt</a> &middot; <a href="https://x402.m4rlab.org">x402.m4rlab.org</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      // Copy button using Invoker Commands with progressive fallback
+      const timers = new WeakMap();
+      let lastMessage = "";
+
+      function report(button, ok) {
+        const tip = button.nextElementSibling;
+        clearTimeout(timers.get(button));
+        button.removeAttribute("data-copied");
+        button.removeAttribute("data-failed");
+        let message = ok ? "Copied" : "Copy failed";
+        if (message === lastMessage) message += "\u00A0";
+        lastMessage = message;
+        tip.textContent = "";
+        void button.offsetWidth;
+        button.setAttribute(ok ? "data-copied" : "data-failed", "");
+        requestAnimationFrame(() => { tip.textContent = message; });
+        timers.set(button, setTimeout(() => {
+          button.removeAttribute("data-copied");
+          button.removeAttribute("data-failed");
+          tip.textContent = "";
+        }, 2000));
+      }
+
+      async function copy(button, target) {
+        const text = target.matches("input, textarea") ? target.value : target.innerText.trim();
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+          report(button, true);
+        } catch {
+          report(button, false);
+        }
+      }
+
+      if ("CommandEvent" in window) {
+        document.addEventListener("command", (event) => {
+          if (event.command === "--copy") copy(event.source, event.target);
+        }, true);
+      } else {
+        document.addEventListener("click", (event) => {
+          if (event.defaultPrevented) return;
+          const button = event.target.closest('button[command="--copy"]');
+          if (!button) return;
+          const target = document.getElementById(button.getAttribute("commandfor"));
+          if (target) copy(button, target);
+        });
+      }
+
+      // Hydrate live chart from listen-chart.json
+      fetch("listen-chart.json", { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (!data) return;
+          const eyebrow = document.getElementById("round-eyebrow");
+          if (eyebrow) eyebrow.textContent = `The Robot Chart · Round ${String(data.round).padStart(2, "0")} · Updated ${data.updated_at}`;
+          const revA = document.getElementById("reveal-a");
+          const revB = document.getElementById("reveal-b");
+          const fullA = document.getElementById("full-a");
+          const fullB = document.getElementById("full-b");
+          if (revA && data.champion) revA.textContent = data.champion.title;
+          if (revB && data.challenger) revB.textContent = data.challenger.title;
+          if (fullA && data.champion?.full_url) fullA.href = data.champion.full_url;
+          if (fullB && data.challenger?.full_url) fullB.href = data.challenger.full_url;
+
+          const tbody = document.getElementById("scoreboard-body");
+          if (tbody && Array.isArray(data.scoreboard) && data.scoreboard.length) {
+            tbody.innerHTML = "";
+            for (const row of data.scoreboard) {
+              const tr = document.createElement("tr");
+              const tdModel = document.createElement("td");
+              const strong = document.createElement("strong");
+              strong.textContent = row.model;
+              tdModel.append(strong, document.createElement("br"));
+              const prov = document.createElement("span");
+              prov.style.cssText = "color:var(--ink-faint); font-size:0.82rem;";
+              prov.textContent = row.provider || "";
+              tdModel.append(prov);
+
+              const tdA = document.createElement("td");
+              tdA.textContent = String(row.votes_a ?? 0);
+              const tdB = document.createElement("td");
+              tdB.textContent = String(row.votes_b ?? 0);
+
+              const tdStatus = document.createElement("td");
+              if (row.status) {
+                const pill = document.createElement("span");
+                pill.className = "status-pill";
+                pill.textContent = row.status;
+                tdStatus.append(pill, document.createElement("br"));
+              }
+              const q = document.createElement("span");
+              q.style.cssText = "color:var(--ink-dim); font-size:0.86rem;";
+              q.textContent = row.quote || "";
+              tdStatus.append(q);
+
+              tr.append(tdModel, tdA, tdB, tdStatus);
+              tbody.append(tr);
+            }
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "688db681309d4ec4b17f9f52c3e93f3e"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
