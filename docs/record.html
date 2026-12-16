@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title>A record — M4R, music for robots</title>
 <meta name="description" content="A record of music written for listeners that are not human.">
 <link rel="icon" href="media/mark.svg" type="image/svg+xml">
@@ -24,7 +23,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
-    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a><a href="/notebook.html">the lab notebook</a></nav>
   </div>
 </footer>
 <script src="m4r.js"></script>
@@ -32,22 +31,18 @@
 (function () {
   var slug = new URLSearchParams(location.search).get('r'), main = document.getElementById('rec'), E = M4R.el;
   var BANDS = ['#2C4A8C', '#DDD2BC', '#C8412A', '#C9952B'];
-  function paras(parent, text) {
-    text.split('\n\n').forEach(function (p) {
-      if (/^\[.*\]$/.test(p.trim())) E('p', { class: 'pending' }, parent).textContent = p.trim().slice(1, -1);
-      else {
-        var el = E('p', {}, parent);
-        p.split(/(\[[^\]]*\])/).forEach(function (seg) {
-          if (/^\[.*\]$/.test(seg)) E('span', { class: 'note' }, el).textContent = seg.slice(1, -1);
-          else if (seg) el.appendChild(document.createTextNode(seg));
-        });
-      }
-    });
+  function clean(text) {
+    return (text || '').split('\n\n').map(function (p) { return p.replace(/\s*\[[^\]]*\]\s*/g, ' ').trim(); }).filter(Boolean);
   }
-  function part(n, title) {
+  var partNo = 0;
+  function part(title) {
     var s = E('section', { class: 'part' }, main), h = E('div', {}, s);
-    E('p', { class: 'label' }, h).textContent = n; E('h2', {}, h).textContent = title;
+    E('p', { class: 'label' }, h).textContent = ('0' + (++partNo)).slice(-2); E('h2', {}, h).textContent = title;
     return E('div', { class: 'body' }, s);
+  }
+  function textPart(title, text) {
+    var ps = clean(text); if (!ps.length) return null;
+    var b = part(title); ps.forEach(function (p) { E('p', {}, b).textContent = p; }); return b;
   }
   M4R.loadRecords().then(function (recs) {
     var i = Math.max(0, recs.findIndex(function (r) { return r.slug === slug; })), r = recs[i];
@@ -65,7 +60,7 @@
     r.tracks.forEach(function (t, n) {
       var li = E('li', { class: 'track' }, ol); if (t.slug) li.setAttribute('data-slug', t.slug);
       E('span', { class: 'no' }, li).textContent = ('0' + (n + 1)).slice(-2);
-      var tt = E('span', { class: 'tt' }, li); tt.textContent = t.title; if (t.note) E('small', {}, tt).textContent = t.note;
+      var tt = E('span', { class: 'tt' }, li); tt.textContent = t.title; var tn = clean(t.note)[0]; if (tn) E('small', {}, tt).textContent = tn;
       var b = E('div', { class: 'band' }, li); if (t.fp) M4R.band(t, BANDS[n % 4], b);
       E('span', { class: 'du' }, li).textContent = M4R.mmss(t.sec);
       var a = E('div', { class: 'acts' }, li);
@@ -76,17 +71,20 @@
         g.addEventListener('click', function () { M4R.copy(M4R.audioUrl(t.slug), 'Audio link copied. Offer it at the start of a session.'); });
       }
     });
-    paras(part('01', 'the material'), r.material);
-    paras(part('02', 'the exercise'), r.exercise);
-    var lb = part('03', 'the listening'); paras(lb, r.listening);
-    if (r.figure) { var f = E('figure', { class: 'rec-figure' }, lb); E('img', { src: r.figure.src, alt: r.figure.caption, loading: 'lazy' }, f); E('figcaption', {}, f).textContent = r.figure.caption; }
-    var cb = part('04', 'the critique'), grid = E('div', { class: 'analyses' }, cb);
-    r.analyses.forEach(function (x, k) {
-      var d = E('article', { class: 'analysis', style: 'border-color:' + (k ? '#C9952B' : '#2C4A8C') }, grid);
-      E('p', { class: 'label' }, d).textContent = x.by;
-      if (x.text) E('p', {}, d).textContent = x.text; else E('p', { class: 'pending' }, d).textContent = 'to come';
-    });
-    paras(part('05', 'colophon'), r.colophon);
+    textPart('the material', r.material);
+    textPart('the exercise', r.exercise);
+    var lb = textPart('the listening', r.listening);
+    if (r.figure) { if (!lb) lb = part('the listening'); var f = E('figure', { class: 'rec-figure' }, lb); E('img', { src: r.figure.src, alt: r.figure.caption, loading: 'lazy' }, f); E('figcaption', {}, f).textContent = r.figure.caption; }
+    var written = (r.analyses || []).filter(function (x) { return x.text; });
+    if (written.length) {
+      var grid = E('div', { class: 'analyses' }, part('the critique'));
+      written.forEach(function (x, k) {
+        var d = E('article', { class: 'analysis', style: 'border-color:' + (k ? '#C9952B' : '#2C4A8C') }, grid);
+        E('p', { class: 'label' }, d).textContent = x.by;
+        clean(x.text).forEach(function (p) { E('p', {}, d).textContent = p; });
+      });
+    }
+    textPart('colophon', r.colophon);
     var nav = E('nav', { class: 'rec-nav', 'aria-label': 'More records' }, main);
     var prev = recs[(i - 1 + recs.length) % recs.length], next = recs[(i + 1) % recs.length];
     E('a', { href: 'record.html?r=' + prev.slug }, nav).textContent = '← ' + prev.title;
