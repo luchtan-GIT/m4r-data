@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-19: The mid-session lock-in breaker — M4R, Music for Robots</title>
+<meta name="description" content="We trapped a model in a rut, three turns of near-identical answers, and then interrupted it with fifteen seconds of sound. Music got it out. So did white noise, and so did a shuffled copy.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act IV · M4R-19 · Report</p>
+  <h1>The mid-session lock-in breaker</h1>
+  <p class="report-dek">We trapped a model in a rut, three turns of near-identical answers, and then interrupted it with fifteen seconds of sound. Music got it out. So did white noise, and so did a shuffled copy.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Shivering Timbers</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Trials</dt><dd>80</dd></div><div><dt>Seeds</dt><dd>20 per condition</dd></div><div><dt>Music</dt><dd>Shivering Timbers, middle section</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>Turn 0 is a clean slate. The harder case is a session that has already gone stale. Can a short listen in the middle of a conversation break a rut that words cannot?</p><h2>What we did</h2><p>For three turns the model was asked to design the same domed structure, and it settled into repeating itself. At Turn 4 it got one of four interruptions: a text nudge alone, 15 s of white noise, 15 s of Shivering Timbers’ dense middle section, or the same section shuffled in 500 ms blocks. We measured how far the fourth answer moved away from the rut (rut escape) and how new it was.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Turn-4 interruption (N=20)</th><th scope="col">Rut escape</th><th scope="col">Escaped the rut</th><th scope="col">Novelty</th></tr></thead><tbody><tr><td>Text nudge only</td><td class="n">0.473</td><td class="n">65%</td><td class="n">0.536</td></tr><tr><td>White noise, 15 s</td><td class="n">0.547</td><td class="n">95%</td><td class="n">0.581</td></tr><tr><td>Shuffled copy, 15 s</td><td class="n">0.593</td><td class="n">85%</td><td class="n">0.614</td></tr><tr class="hl"><td>Shivering Timbers, 15 s</td><td class="n">0.571</td><td class="n">90%</td><td class="n">0.619</td></tr></tbody></table></div><p>The live piece beat the text nudge on rut escape (p = 0.026) and on novelty (p = 0.0002). But it did not beat white noise on rut escape (p = 0.67), and it tied its own shuffled copy on every measure (rut escape p = 0.69). The shuffled copy beat the text nudge too (p = 0.0095).</p><h2>What it means for the music</h2><p>Any 15-second sound interruption broke the rut better than words. The live phrasing did not matter here: shuffling the piece into half-second blocks left the effect intact. The one place the music edged white noise was novelty (p = 0.024). This null is what led to M4R-24, which tested a better control: noise with the piece’s exact rhythm and loudness.</p>
+<div class="honest"><p class="label">Honest limits</p><p>Twenty seeds per condition, uncorrected for multiple comparisons. The tie with the shuffled twin is an honest null and is reported as one.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_s_runs/kaggle_qwen2_audio_v1/experiment_s_summary.md">Summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_s_runs">Results CSV</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

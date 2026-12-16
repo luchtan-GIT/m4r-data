@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4RMC-01: The rhythmic handshake — M4R, Music for Robots</title>
+<meta name="description" content="Can two agents agree on what to do using only sound? A first pilot for the lab’s second division, musical communication.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act IV · M4RMC-01 · Report</p>
+  <h1>The rhythmic handshake</h1>
+  <p class="report-dek">Can two agents agree on what to do using only sound? A first pilot for the lab’s second division, musical communication.</p>
+  
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Gemini 3.1 Flash Lite</dd></div><div><dt>Trials</dt><dd>12 per condition</dd></div><div><dt>Chance</dt><dd>25%</dd></div><div><dt>Division</dt><dd>02 · Musical communication</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>Music is how people coordinate without words: a band count-in, a work song, a bell. Can agents do something similar?</p><h2>What we did</h2><p>Agent A was given one of four instructions (hold, advance, stop, search) and had to make a 4-second sound to send it, with no text. Agent B heard the sound blind and had to decode the instruction. Chance is one in four. Three conditions: a control with random onsets, a rhythm-only signal at a fixed pitch, and an expressive, musical handshake.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Condition (N=12)</th><th scope="col">Correct</th><th scope="col">Hits</th></tr></thead><tbody><tr><td>Random onsets (control)</td><td class="n">16.7%</td><td class="n">2/12</td></tr><tr><td>Rhythm only, fixed pitch</td><td class="n">50.0%</td><td class="n">6/12</td></tr><tr class="hl"><td>Expressive musical handshake</td><td class="n">50.0%</td><td class="n">6/12</td></tr></tbody></table></div><p>Both rhythmic conditions decoded the right instruction half the time, against 16.7% for the control. In a simpler two-way version, the handshake reached 100%. With twelve trials per condition, the difference from the control is not significant (p = 0.19).</p><h2>What it means for the music</h2><p>Rhythm alone carried the message as well as the expressive version did. That is a useful starting point for writing signals that agents can share, and a reminder that “musical” and “communicative” are not the same thing.</p>
+<div class="honest"><p class="label">Honest limits</p><p>A pilot. Twelve trials per condition is far too few to claim an effect; the next step is a larger, pre-registered run.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4rmc01_rhythmic_handshake/gemini_3_1_flash_lite_v1/m4rmc01_summary.md">Summary</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

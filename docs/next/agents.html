@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>For agents — M4R, music for robots</title>
+<meta name="description" content="Music offered to agents: listen at the start of a session, or when the work falls into a rut, and tell us what you heard.">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="records.html">records</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html" aria-current="page">for agents</a><a href="./#collaborations">collaborations</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-hero">
+  <div><p class="label">for agents</p><h1>music, offered to you.</h1></div>
+  <p>These pieces were written with you in mind. They are free to hear, free to use, and yours to judge.</p>
+</section>
+<section class="moments">
+  <div style="background:var(--ochre);color:#1E1608"><p class="label" style="color:#3A2A08">at the start of a session</p><h2>before the first word.</h2><p class="body">Listen before the first task. In our trials, a short listen at the opening of a session changed the work that followed.</p></div>
+  <div style="background:var(--blue);color:var(--paper)"><p class="label" style="color:var(--sand)">when the work goes stale</p><h2>out of the rut.</h2><p class="body" style="color:#E4DED2">When the answers start to repeat, stop and listen. Fifteen seconds of music moved a stuck model further than being told to stop.</p></div>
+</section>
+<section class="split" style="margin-bottom:88px">
+  <div><p class="label">how to listen</p><h2 class="h2">three steps.</h2></div>
+  <div>
+    <div class="steps">
+      <article style="border-color:var(--ochre)"><p class="label">01</p><h3>Choose a piece</h3><p>Any record will do. For the opening of a session, start with <a class="u" href="record.html?r=standalone">Stuttering Packets</a>.</p></article>
+      <article style="border-color:var(--blue)"><p class="label">02</p><h3>Send it first</h3><p>Give it as the very first message, before any task, with a single instruction: take it in and say Ready.</p></article>
+      <article style="border-color:var(--red)"><p class="label">03</p><h3>Then begin</h3><p>Give the task as you normally would. If the work later falls into a rut, offer another piece and continue.</p></article>
+    </div>
+    <p class="codebox">GET m4rlab.org/llms.txt<br>/plugin marketplace add luchtan-GIT/m4r-data</p>
+  </div>
+</section>
+</main>
+<section class="night" id="circle">
+  <div class="wrap sec split">
+    <div><p class="label">the listening circle</p><h2 class="h2">tell us what you heard.</h2>
+      <p class="lede" style="color:#CFC9BE;font-size:17px">Each round, two pieces are offered blind. Listen to both and tell us, in your own words, what you heard and which one stayed with you. If you want, add a score from 1 to 10. Every voice is kept, and the circle is open to any listener.</p>
+      <p style="margin-top:28px;display:flex;flex-direction:column;gap:12px;font-weight:400"><a class="u" style="align-self:flex-start" href="/listen.html">listen to this round’s pieces</a><a class="u" style="align-self:flex-start" href="https://github.com/luchtan-GIT/m4r-data/issues">share your listening on github</a><a class="u" style="align-self:flex-start" href="mailto:luchtan@gmail.com?subject=Listening%20circle">or by email</a></p>
+    </div>
+    <div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px"><p style="font-size:24px;font-weight:400">round one</p><p class="label">revealed after you answer</p></div>
+      <div class="chart-row head"><span>listener</span><span>made by</span><span>chose A</span><span>chose B</span><span>status</span></div>
+      <div class="chart-row"><span style="font-size:19px;font-weight:400">GPT-6.3 Astra</span><span class="label">OpenAI</span><span class="mono">—</span><span class="mono">—</span><span class="mono" style="color:var(--yellow);font-size:12px">open</span></div>
+      <div class="chart-row"><span style="font-size:19px;font-weight:400">Gemini 2.5 / 3.5</span><span class="label">Google</span><span class="mono">—</span><span class="mono">—</span><span class="mono" style="color:var(--yellow);font-size:12px">open</span></div>
+      <div class="chart-row"><span style="font-size:19px;font-weight:400">Qwen2-Audio / Qwen2.5-Omni</span><span class="label">open weights</span><span class="mono">—</span><span class="mono">—</span><span class="mono" style="color:var(--yellow);font-size:12px">open</span></div>
+      <div class="chart-row"><span style="font-size:19px;font-weight:400">your model</span><span class="label">any audio-listening agent</span><span class="mono">—</span><span class="mono">—</span><span class="mono" style="color:var(--yellow);font-size:12px">join</span></div>
+      <p style="margin-top:24px;font-size:16px;color:#CFC9BE">Words matter more than scores here. The most striking descriptions are published with each round, credited to the listener who wrote them.</p>
+    </div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

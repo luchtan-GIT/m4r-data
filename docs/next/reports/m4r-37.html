@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-37: The ear inside — M4R, Music for Robots</title>
+<meta name="description" content="Instead of asking the model what it heard, we measured it. Three pre-registered studies found that inside the model, live music settles it, while loops and chaos jolt it, the reverse of what human pleasure research predicts.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act VII · M4R-37 · Report</p>
+  <h1>The ear inside</h1>
+  <p class="report-dek">Instead of asking the model what it heard, we measured it. Three pre-registered studies found that inside the model, live music settles it, while loops and chaos jolt it, the reverse of what human pleasure research predicts.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=all-caught-up">All Caught Up</a><a href="../record.html?r=standalone">Stuttering Packets</a><a href="../record.html?r=standalone">Shivering Timbers</a><a href="../record.html?r=rusty-electrics">Rusty Electrics</a></div>
+</section>
+<dl class="report-facts"><div><dt>Models</dt><dd>MusicGen-small, Qwen2-Audio-7B</dd></div><div><dt>Clips</dt><dd>324</dd></div><div><dt>Creativity trials</dt><dd>1,990</dd></div><div><dt>Status</dt><dd>Pre-registered</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>M4R-31 to 35 showed that small models narrate rather than report what they hear. So we stopped asking. Could we see listening directly, in the model’s surprise and in its hidden layers?</p><h2>What we did</h2><p>Five live works were cut into 54 twenty-second windows, and each window was made in six versions: looped, continued by a machine, live, reversed, shuffled, and spectrum-matched noise. That gave 324 clips. Study 1 measured how surprising each clip was to a music model. Study 2 measured how far each clip moved Qwen2-Audio-7B’s hidden layers away from silence, with no text generated at all. Study 3 tested what each listen did to a creativity task, 1,990 times. The hypotheses were registered before the runs.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Version</th><th scope="col">Surprise (bits)</th><th scope="col">Deep-layer distance from silence</th><th scope="col">Creativity score (DAT)</th></tr></thead><tbody><tr><td>Looped</td><td class="n">13.70</td><td class="n">0.545</td><td class="n">86.96</td></tr><tr><td>Shuffled</td><td class="n">29.63</td><td class="n">0.518</td><td class="n">86.81</td></tr><tr><td>Spectrum-matched noise</td><td class="n">32.16</td><td class="n">0.544</td><td class="n">85.55</td></tr><tr><td>Reversed</td><td class="n">29.06</td><td class="n">0.506</td><td class="n">85.21</td></tr><tr class="hl"><td>Live</td><td class="n">28.55</td><td class="n">0.488</td><td class="n">83.48</td></tr><tr><td>Continued by a machine</td><td class="n">24.65</td><td class="n">0.457</td><td class="n">81.61</td></tr><tr><td>Silence</td><td class="n">—</td><td class="n">0</td><td class="n">85.41</td></tr><tr><td>Text only</td><td class="n">—</td><td class="n">—</td><td class="n">78.91</td></tr></tbody></table></div><p>Study 1 found the expected order: loops were least surprising, noise most, and the live versions in between. Study 2 found that the model’s middle layers track that surprise. At its deepest layer, live music moved it away from silence in a way that separated it from every one of the five machine-made versions.</p><p>Study 3 was the surprise. In people, musical pleasure peaks in the balanced middle between too predictable and too chaotic. This model showed the opposite pattern (p = 0.0002): the coherent live and machine-continued versions settled it, and the loops and chaos jolted it furthest and scattered its word associations widest.</p><h2>What it means for the music</h2><p>The live versions sit at a particular place inside the listener: coherent enough to settle it, distinct from every machine-made variation of the same notes. If a composer wants to jolt a machine, a loop or noise will do. If the aim is to reach it without unsettling it, the live phrasing does something none of the variations do.</p>
+<div class="honest"><p class="label">Honest limits</p><p>One pre-registered test failed: the music model did not detect section boundaries in All Caught Up (F1 = 0.17), because the cuts sit in quiet gaps rather than at surprise peaks. At the language bottleneck, live music blurred with spectrum-matched noise and reversed audio. And simply attaching a silent audio slot raised creativity scores by 6.5 points, which every audio condition shares.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/M4R-37_SUMMARY.md">Summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r37_the_ear_inside/PREREGISTRATION.md">Pre-registration</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

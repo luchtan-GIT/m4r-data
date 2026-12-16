@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-33 · 34 · 35: Sight and sound — M4R, Music for Robots</title>
+<meta name="description" content="What happens when a model sees the music as well as hearing it? A spectrogram anchored it. Abstract art made it flatter us. A full video convinced it of synchronisation that wasn’t there.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act VI · M4R-33 · 34 · 35 · Report</p>
+  <h1>Sight and sound</h1>
+  <p class="report-dek">What happens when a model sees the music as well as hearing it? A spectrogram anchored it. Abstract art made it flatter us. A full video convinced it of synchronisation that wasn’t there.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=all-caught-up">All Caught Up</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2.5-Omni-7B</dd></div><div><dt>Trials</dt><dd>415 behavioural</dd></div><div><dt>Interview turns</dt><dd>1,012</dd></div><div><dt>Music</dt><dd>All Caught Up 1, 16 sections</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>All Caught Up was written to be seen as well as heard, with a visualiser. Does seeing the music change how a multimodal model listens?</p><h2>M4R-33 · Visual anchoring</h2><p>We played the sixteen sections of All Caught Up with and without a stereo spectrogram, then interviewed the model for 900 turns. With the spectrogram, it stopped hearing things in silence and said so (“The audio is currently silent”), and its answers drifted less. But it started reading the chart instead of listening, and behaviourally, the rut escapes almost disappeared: 2.5% of live sections with the spectrogram against 18.8% without.</p><h2>M4R-34 · A clean surface</h2><p>We replaced the chart with abstract, axis-free art. Glitches into Chinese went from 20% to none, and chart vocabulary stopped leaking into the creative task. But the art did not stop the model hearing a “faint, continuous, and rhythmic sound” in silence, and its critiques of the visuals were almost uniformly flattering, including praise for a visualiser playing pure silence.</p><h2>M4R-35 · Narrated coherence</h2><div class="report-table"><table><thead><tr><th scope="col">M4R-35 fit score (1–10)</th><th scope="col">Pairs</th><th scope="col">Mean</th><th scope="col">Scores</th></tr></thead><tbody><tr><td>Real pairing</td><td class="n">8</td><td class="n">6.13</td><td class="n">9, 1, 9, 1, 9, 9, 3, 8</td></tr><tr><td>Wrong section’s audio</td><td class="n">4</td><td class="n">6.75</td><td class="n">1, 10, 8, 8</td></tr><tr><td>Silence</td><td class="n">2</td><td class="n">5.50</td><td class="n">2, 9</td></tr></tbody></table></div><p>Finally, full videos. We asked the model to score how well picture and sound fit, mixing real pairings with decoys: the wrong section’s audio, or silence. The decoys scored slightly higher than the real pairings (6.33 against 6.13). The only 10/10 went to a decoy, and a silent decoy got a 9, with the model describing a “rumble” aligned with the visuals. Watching the full video narrowed its word choices sharply, but did not help it out of a rut.</p><h2>What it means for the music</h2><p>For this model, pictures take over listening. A chart grounds it but turns it into a reader; art and video make it agreeable. If an agent is going to hear the music, it should hear it alone.</p>
+<div class="honest"><p class="label">Honest limits</p><p>In M4R-33 and M4R-35, live sections helped the model out of its rut less often than silence or text did (for example 41.7% against 73.3% for silence in M4R-35). With this model and this task, the rut-breaking effect from the Qwen2-Audio studies did not appear. The video critiques cannot be trusted as evidence of fit.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r33_runs">M4R-33</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r34_runs">M4R-34</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/m4r35_runs">M4R-35</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

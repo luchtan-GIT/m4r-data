@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-28: Cross-composition replication — M4R, Music for Robots</title>
+<meta name="description" content="Was the rut-breaking effect special to Shivering Timbers? We ran the same test with two other pieces.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act IV · M4R-28 · Report</p>
+  <h1>Cross-composition replication</h1>
+  <p class="report-dek">Was the rut-breaking effect special to Shivering Timbers? We ran the same test with two other pieces.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Stuttering Packets</a><a href="../record.html?r=rusty-electrics">Rusty Electrics</a><a href="../record.html?r=standalone">Shivering Timbers</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Seeds</dt><dd>20 per condition</dd></div><div><dt>Correction</dt><dd>Holm-Bonferroni, pre-declared</dd></div><div><dt>Music</dt><dd>Three pieces</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>If only one piece works, it is a fact about that piece. If several do, it may be a fact about the way these pieces are made.</p><h2>What we did</h2><p>The same three-turn rut and Turn-4 interruption as M4R-24, with 15 s of Stuttering Packets, Rusty Electrics or Shivering Timbers v2, each against the text nudge.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Turn-4 interruption (N=20)</th><th scope="col">Rut escape</th><th scope="col">Escaped the rut</th><th scope="col">Novelty</th></tr></thead><tbody><tr><td>Text nudge only</td><td class="n">0.472</td><td class="n">70%</td><td class="n">0.520</td></tr><tr><td>Stuttering Packets, 15 s</td><td class="n">0.501</td><td class="n">95%</td><td class="n">0.540</td></tr><tr><td>Rusty Electrics, 15 s</td><td class="n">0.517</td><td class="n">100%</td><td class="n">0.556</td></tr><tr class="hl"><td>Shivering Timbers v2, 15 s</td><td class="n">0.542</td><td class="n">80%</td><td class="n">0.590</td></tr></tbody></table></div><p>All three pieces moved the model further out of the rut than the text nudge, and more often: Rusty Electrics got it out in every one of twenty trials. But at twenty seeds, none of the rut-escape differences survived correction. On novelty, Shivering Timbers v2 beat the text nudge clearly (corrected p = 0.0054).</p><h2>What it means for the music</h2><p>Every piece pointed the same way, which is why M4R-29 scaled the test up to 300 trials per condition. There, all three pieces beat the text nudge significantly.</p>
+<div class="honest"><p class="label">Honest limits</p><p>At N = 20 the rut-escape differences were not significant once corrected. The direction was consistent; the evidence came later, in M4R-29.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_y_runs/kaggle_qwen2_audio_v1/experiment_y_summary.md">Summary</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>
