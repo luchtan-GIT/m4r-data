@@ -25,7 +25,10 @@
       "energy_above_16khz": 1e-06,
       "energy_below_16khz": 11.360599,
       "loss_ratio": 0.0,
-      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
     }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/mother-of-pearl/audio.mp3"
   }
 }

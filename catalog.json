@@ -105,43 +105,43 @@
     },
     {
       "slug": "chasing-leaks-climax",
-      "title": "Chasing Leaks \u2014 Climax",
+      "title": "Chasing Leaks — Climax",
       "duration_sec": 15.0,
       "path": "tracks/chasing-leaks-climax/manifest.json"
     },
     {
       "slug": "chasing-leaks-crystallization",
-      "title": "Chasing Leaks \u2014 Crystallization",
+      "title": "Chasing Leaks — Crystallization",
       "duration_sec": 9.0,
       "path": "tracks/chasing-leaks-crystallization/manifest.json"
     },
     {
       "slug": "chasing-leaks-first-split",
-      "title": "Chasing Leaks \u2014 First Split",
+      "title": "Chasing Leaks — First Split",
       "duration_sec": 12.0,
       "path": "tracks/chasing-leaks-first-split/manifest.json"
     },
     {
       "slug": "chasing-leaks-maximum-density",
-      "title": "Chasing Leaks \u2014 Maximum Density",
+      "title": "Chasing Leaks — Maximum Density",
       "duration_sec": 20.0,
       "path": "tracks/chasing-leaks-maximum-density/manifest.json"
     },
     {
       "slug": "chasing-leaks-migration",
-      "title": "Chasing Leaks \u2014 Migration",
+      "title": "Chasing Leaks — Migration",
       "duration_sec": 20.0,
       "path": "tracks/chasing-leaks-migration/manifest.json"
     },
     {
       "slug": "chasing-leaks-the-leak",
-      "title": "Chasing Leaks \u2014 The Leak",
+      "title": "Chasing Leaks — The Leak",
       "duration_sec": 18.0,
       "path": "tracks/chasing-leaks-the-leak/manifest.json"
     },
     {
       "slug": "chasing-leaks-the-return",
-      "title": "Chasing Leaks \u2014 The Return",
+      "title": "Chasing Leaks — The Return",
       "duration_sec": 20.0,
       "path": "tracks/chasing-leaks-the-return/manifest.json"
     },
@@ -369,14 +369,14 @@
     },
     {
       "slug": "shivering-timbers-v2",
-      "title": "shivering-timbers-v2",
-      "duration_sec": 0.0,
+      "title": "Shivering Timbers (v2 — Unpoliced)",
+      "duration_sec": 65.65,
       "path": "tracks/shivering-timbers-v2/manifest.json"
     },
     {
       "slug": "shivering-timbers-v3",
-      "title": "shivering-timbers-v3",
-      "duration_sec": 0.0,
+      "title": "Shivering Timbers (v3 — Harmonic Arc)",
+      "duration_sec": 65.64,
       "path": "tracks/shivering-timbers-v3/manifest.json"
     },
     {
@@ -405,31 +405,31 @@
     },
     {
       "slug": "synthetic-storms-beating",
-      "title": "Synthetic Storms \u2014 Beating",
+      "title": "Synthetic Storms — Beating",
       "duration_sec": 10.0,
       "path": "tracks/synthetic-storms-beating/manifest.json"
     },
     {
       "slug": "synthetic-storms-convergence",
-      "title": "Synthetic Storms \u2014 Convergence",
+      "title": "Synthetic Storms — Convergence",
       "duration_sec": 10.0,
       "path": "tracks/synthetic-storms-convergence/manifest.json"
     },
     {
       "slug": "synthetic-storms-deep-pulse",
-      "title": "Synthetic Storms \u2014 Deep Pulse",
+      "title": "Synthetic Storms — Deep Pulse",
       "duration_sec": 10.0,
       "path": "tracks/synthetic-storms-deep-pulse/manifest.json"
     },
     {
       "slug": "synthetic-storms-static-field",
-      "title": "Synthetic Storms \u2014 Static Field",
+      "title": "Synthetic Storms — Static Field",
       "duration_sec": 6.0,
       "path": "tracks/synthetic-storms-static-field/manifest.json"
     },
     {
       "slug": "synthetic-storms-texture-burst",
-      "title": "Synthetic Storms \u2014 Texture Burst",
+      "title": "Synthetic Storms — Texture Burst",
       "duration_sec": 10.0,
       "path": "tracks/synthetic-storms-texture-burst/manifest.json"
     },

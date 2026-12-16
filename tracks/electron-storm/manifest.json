@@ -25,7 +25,10 @@
       "energy_above_16khz": 3.5e-05,
       "energy_below_16khz": 3.456461,
       "loss_ratio": 1e-05,
-      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
     }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/electron-storm/audio.mp3"
   }
 }

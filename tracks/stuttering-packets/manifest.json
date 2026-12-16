@@ -25,5 +25,9 @@
       "bandwidth_mean_hz": 3972.2,
       "rolloff_85pct_hz": 7414.8
     }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3",
+    "youtube": "https://www.youtube.com/watch?v=VcRZJw2XTqk"
   }
 }

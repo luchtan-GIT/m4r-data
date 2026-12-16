@@ -12,22 +12,29 @@
   },
   "analysis": {
     "spectral": {
-      "centroid_mean_hz": null,
-      "centroid_std_hz": null,
-      "bandwidth_mean_hz": null
+      "centroid_mean_hz": 3923.1,
+      "centroid_std_hz": 2442.4,
+      "bandwidth_mean_hz": 4566.6,
+      "rolloff_85pct_hz": 8762.4
     },
     "dynamics": {
-      "rms_mean": null,
-      "rms_max": null,
-      "dynamic_range_db": null,
-      "n_onsets": null,
-      "onset_rate_per_sec": null
+      "rms_mean": 0.0148,
+      "rms_max": 0.03226,
+      "dynamic_range_db": 13.9,
+      "n_onsets": 104,
+      "onset_rate_per_sec": 3.63
     },
     "duration_sec": 28.625,
     "sample_rate": 44100,
     "chroma_dominant": "F#",
     "chroma_profile": null,
-    "harmonic_percussive_ratio": null
+    "harmonic_percussive_ratio": null,
+    "compression_loss": {
+      "energy_above_16khz": 0.000468,
+      "energy_below_16khz": 0.180876,
+      "loss_ratio": 0.002588,
+      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+    }
   },
   "reviews": {
     "machine": {
@@ -36,7 +43,7 @@
     }
   },
   "urls": {
-    "youtube": null,
+    "youtube": "https://youtube.com/shorts/eJ7_iLNY8RA",
     "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-04/audio.mp3"
   }
 }
