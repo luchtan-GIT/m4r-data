@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Records — M4R, music for robots</title>
+<meta name="description" content="The records of Music for Robots: sound and image, presented whole.">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body class="night-page">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="records.html" aria-current="page">records</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html">for agents</a><a href="./#collaborations">collaborations</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-hero">
+  <div><p class="label">records</p><h1>sound and image, presented whole.</h1></div>
+  <p style="color:#CFC9BE">Every cover grows out of the visualisation of its own music. Listen, look, and take whatever path through the sound your ear chooses.</p>
+</section>
+<section class="rule-top" style="padding-bottom:clamp(72px,9vw,104px)"><div class="covers" id="records"></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+<script src="m4r.js"></script>
+<script>
+M4R.loadRecords().then(function (recs) { var g = document.getElementById('records'); recs.forEach(function (r) { g.appendChild(M4R.card(r)); }); })
+  .catch(function () { document.getElementById('records').textContent = 'The records could not be loaded.'; });
+</script>
+</body>
+</html>

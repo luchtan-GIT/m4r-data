@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-24 · 26: Fifteen seconds vs. “stop repeating yourself” — M4R, Music for Robots</title>
+<meta name="description" content="The control that mattered: noise with the piece’s exact rhythm and loudness, but none of its harmony. Shivering Timbers v2 beat it, beat the text nudge, and did it again on fresh seeds.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act IV · M4R-24 · 26 · Report</p>
+  <h1>Fifteen seconds vs. “stop repeating yourself”</h1>
+  <p class="report-dek">The control that mattered: noise with the piece’s exact rhythm and loudness, but none of its harmony. Shivering Timbers v2 beat it, beat the text nudge, and did it again on fresh seeds.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Shivering Timbers</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Seeds</dt><dd>20 per condition, twice</dd></div><div><dt>Correction</dt><dd>Holm-Bonferroni, pre-declared</dd></div><div><dt>Music</dt><dd>Shivering Timbers v1, v2, v3</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>M4R-19 showed that any sound broke a rut better than words, and that shuffling the music didn’t matter. So is it the music at all, or just the interruption? M4R-24 built the strictest control we could: a noise-vocoded rhythm mirror, which keeps the piece’s rhythm and loudness exactly but flattens its spectrum into noise.</p><h2>What we did</h2><p>Same rut, same Turn-4 interruption as M4R-19. Four conditions: the text nudge (“stop repeating yourself!”), the rhythm mirror, version 1 of the middle section, and version 2. We declared three contrasts in advance and corrected for them together. M4R-26 then repeated the key contrasts on twenty new seeds (801–820), and compared version 3 with version 2.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">M4R-24 (N=20)</th><th scope="col">Rut escape</th><th scope="col">Escaped the rut</th><th scope="col">Novelty</th></tr></thead><tbody><tr><td>Text nudge only</td><td class="n">0.501</td><td class="n">85%</td><td class="n">0.509</td></tr><tr><td>Rhythm mirror (noise-vocoded v2)</td><td class="n">0.534</td><td class="n">90%</td><td class="n">0.546</td></tr><tr><td>Shivering Timbers v1</td><td class="n">0.602</td><td class="n">90%</td><td class="n">0.592</td></tr><tr class="hl"><td>Shivering Timbers v2</td><td class="n">0.667</td><td class="n">85%</td><td class="n">0.596</td></tr></tbody></table></div><p>Version 2 beat the text nudge on rut escape (corrected p = 0.0012) and on novelty (p = 0.0021). It also beat the rhythm mirror on rut escape (p = 0.016). Version 2 and version 1 did not differ significantly.</p><p>On fresh seeds, M4R-26 repeated both results: version 2 beat the text nudge (corrected p = 0.0045) and the rhythm mirror (corrected p = 0.0144). Version 3, with its harmonic arc, scored higher than version 2 on originality (corrected p = 0.018).</p><div class="report-table"><table><thead><tr><th scope="col">Contrast</th><th scope="col">Measure</th><th scope="col">Difference</th><th scope="col">Corrected p</th></tr></thead><tbody><tr><td>v2 vs. text nudge (M4R-24)</td><td class="n">Rut escape</td><td class="n">+0.166</td><td class="n">0.0012</td></tr><tr><td>v2 vs. rhythm mirror (M4R-24)</td><td class="n">Rut escape</td><td class="n">+0.133</td><td class="n">0.016</td></tr><tr><td>v2 vs. text nudge (M4R-26, new seeds)</td><td class="n">Rut escape</td><td class="n">+0.126</td><td class="n">0.0045</td></tr><tr><td>v2 vs. rhythm mirror (M4R-26, new seeds)</td><td class="n">Rut escape</td><td class="n">+0.137</td><td class="n">0.0144</td></tr><tr><td>v3 vs. v2 (M4R-26b)</td><td class="n">Originality</td><td class="n">+0.063</td><td class="n">0.018</td></tr></tbody></table></div><h2>What it means for the music</h2><p>Here, for the first time, the music did something its own rhythm could not. With timing and loudness held fixed, the part that remained was harmony and timbre, the same thing the Turn-0 studies pointed to. Version 3’s result suggests a harmonic arc matters to this listener, which is exactly what the interviews asked for.</p>
+<div class="honest"><p class="label">Honest limits</p><p>At much larger scale (M4R-29, 300 trials per condition) the gap between version 2 and the rhythm mirror shrank to nothing (p = 0.38). The result here is real at N = 20 and did not survive scaling up. Read M4R-29 alongside this one. The summary file in the repository for M4R-26 is a copy of M4R-24’s; the M4R-26 numbers come from the README and the results CSV.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_v_runs/kaggle_qwen2_audio_v1/experiment_v_summary.md">M4R-24 summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/experiment_w_runs">M4R-26 results</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

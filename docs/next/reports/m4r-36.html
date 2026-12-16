@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-36: The mix vs. the raw take — M4R, Music for Robots</title>
+<meta name="description" content="Does the composer’s mix matter to a machine listener? The automated mix of All Caught Up beat the raw take, and tied white noise.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act VI · M4R-36 · Report</p>
+  <h1>The mix vs. the raw take</h1>
+  <p class="report-dek">Does the composer’s mix matter to a machine listener? The automated mix of All Caught Up beat the raw take, and tied white noise.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=all-caught-up">All Caught Up</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Seeds</dt><dd>450</dd></div><div><dt>Measure</dt><dd>Diversity of creative openings</dd></div><div><dt>Music</dt><dd>All Caught Up</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>All Caught Up exists as a raw take and as a mix with sixty automation moves. To a person, the mix is the finished piece. Does a model hear the difference?</p><h2>What we did</h2><p>Each version was played at Turn 0 before a creative opening task, across 450 independent seeds, alongside silence and white noise. We measured how varied the openings were.</p><h2>What happened</h2><p>The mixed version produced more varied openings than the raw take (+0.042, p = 0.0013) and than silence (p = 0.047). But it tied white noise almost exactly (0.4806 against 0.4794, p = 0.96).</p><h2>What it means for the music</h2><p>The mix moves the model further than the raw take, so production choices are audible to it. Yet on this measure, white noise moves it just as far. Like M4R-29, this pointed the lab toward measuring inside the model rather than only what it writes.</p>
+<div class="honest"><p class="label">Honest limits</p><p>The detailed results for M4R-36 are in its Kaggle notebook and the lab README; there is no separate summary file in the archive yet.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/benchmarks/kaggle_m4r36_raw_vs_automated">Notebook</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

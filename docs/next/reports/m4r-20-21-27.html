@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-20 · 21 · 27: Agents listening together — M4R, Music for Robots</title>
+<meta name="description" content="What happens when two agents hear the same piece before they work together? In a small pilot, the pair that listened looked more original. At scale, the effect reversed.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act IV · M4R-20 · 21 · 27 · Report</p>
+  <h1>Agents listening together</h1>
+  <p class="report-dek">What happens when two agents hear the same piece before they work together? In a small pilot, the pair that listened looked more original. At scale, the effect reversed.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Shivering Timbers</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Gemini 3.1 Flash Lite</dd></div><div><dt>Pairs</dt><dd>5 per condition, then 12</dd></div><div><dt>Judging</dt><dd>Blind model judge, 1–10</dd></div><div><dt>Music</dt><dd>Shivering Timbers v2</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>Most of our work plays music to one agent. But agents increasingly work in pairs and teams. Could a shared listen act like a shared experience, giving two agents a common starting point?</p><h2>What we did</h2><p>M4R-20 tested active listening on a single agent: a cold text start, a text chain of thought, 30 s of a shuffled copy, or 30 s of Shivering Timbers, before a design task. M4R-21 gave pairs of agents a shared start, either text only, a shared click track or a shared M4R piece, and had them design together. M4R-27 scaled the pair study to twelve pairs per condition and added a hard constraint: the design had to be buildable.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">M4R-21 pilot (5 pairs)</th><th scope="col">Originality</th><th scope="col">Practicality</th><th scope="col">Synergy</th></tr></thead><tbody><tr><td>Text only</td><td class="n">5.4</td><td class="n">4.0</td><td class="n">6.0</td></tr><tr><td>Shared click track</td><td class="n">5.4</td><td class="n">4.0</td><td class="n">5.4</td></tr><tr class="hl"><td>Shared M4R piece</td><td class="n">7.6</td><td class="n">3.4</td><td class="n">4.6</td></tr></tbody></table></div><p>In M4R-20, the live piece produced more lexically novel ideas than a cold start (p = 0.0065) but the judge scored them far less practical (p = 0.0085). In the five-pair M4R-21 pilot, the pair that shared the music scored highest on originality (7.6 against 5.4), though not significantly.</p><p>At twelve pairs with a buildability constraint, the picture reversed. The listening pairs were judged much less original than text-only pairs (2.9 against 7.1, corrected p = 0.0002) and more practical (8.4 against 6.3, p = 0.0002). The shared click track did almost exactly the same as the shared music.</p><div class="report-table"><table><thead><tr><th scope="col">M4R-27 (12 pairs)</th><th scope="col">Originality</th><th scope="col">Practicality</th><th scope="col">Synergy</th></tr></thead><tbody><tr><td>Text only</td><td class="n">7.08</td><td class="n">6.33</td><td class="n">7.67</td></tr><tr><td>Shared click track</td><td class="n">3.33</td><td class="n">8.42</td><td class="n">6.08</td></tr><tr class="hl"><td>Shared Shivering Timbers v2</td><td class="n">2.92</td><td class="n">8.42</td><td class="n">6.00</td></tr></tbody></table></div><h2>What it means for the music</h2><p>A shared listen does change how two agents work, but here it pushed them toward safe, buildable answers, not original ones, and a click did the same. Whatever the music adds for a single agent in a rut, it does not carry over to a pair this way. We report it as an honest reversal.</p>
+<div class="honest"><p class="label">Honest limits</p><p>The pilots were tiny (five per condition), and the judge was itself a model. The scaled study changed two things at once, the number of pairs and the buildability constraint, so the reversal could come from either.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_t_runs/gemini_3_1_flash_lite_v1/experiment_t_summary.md">M4R-20 summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_u_runs/gemini_3_1_flash_lite_v1/experiment_u_summary.md">M4R-21 summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_x_runs/gemini_3_1_flash_lite_v1/experiment_x_summary.md">M4R-27 summary</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

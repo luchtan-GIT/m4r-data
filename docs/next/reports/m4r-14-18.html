@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-14 – 18: Turn-0 replications — M4R, Music for Robots</title>
+<meta name="description" content="Does fifteen seconds of music before a task change what a small model writes? We repeated the Turn-0 test with twenty seeds per condition, against a cold start, a click track and white noise.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act III · M4R-14 – 18 · Report</p>
+  <h1>Turn-0 replications</h1>
+  <p class="report-dek">Does fifteen seconds of music before a task change what a small model writes? We repeated the Turn-0 test with twenty seeds per condition, against a cold start, a click track and white noise.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Stuttering Packets</a><a href="../record.html?r=standalone">Shivering Timbers</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Runs</dt><dd>80 in M4R-14, 80 in M4R-18</dd></div><div><dt>Seeds</dt><dd>20 per condition</dd></div><div><dt>Music</dt><dd>Stuttering Packets, Shivering Timbers</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>In M4R-06 to M4R-13 we played a piece at Turn 0, the very first message, with one instruction: take it in and say Ready. Then came an ordinary task. Those early studies used few seeds. M4R-14 to M4R-18 asked whether the effect held up with twenty seeds per condition and proper statistics.</p><h2>What we did</h2><p>In M4R-14 the model heard one of four things at Turn 0: nothing (a cold boot), a 120 bpm click track, Stuttering Packets, or white noise. Then it was asked to invent a musical instrument. We measured how uncertain its word choices were (logit entropy), how different its inventions were from one another (semantic novelty), and how far they moved from the cold-boot answers.</p><p>M4R-18 did the same with Shivering Timbers, comparing its sparse opening (18 s), its densest middle (30 s) and the whole piece (66 s).</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Condition (N=20)</th><th scope="col">Logit entropy (bits)</th><th scope="col">Semantic novelty</th><th scope="col">Escape from cold start</th></tr></thead><tbody><tr><td>Cold boot</td><td class="n">1.056</td><td class="n">0.317</td><td class="n">0.164</td></tr><tr><td>Click track, 120 bpm</td><td class="n">1.331</td><td class="n">0.361</td><td class="n">0.286</td></tr><tr class="hl"><td>Stuttering Packets</td><td class="n">1.214</td><td class="n">0.395</td><td class="n">0.270</td></tr><tr><td>White noise</td><td class="n">1.206</td><td class="n">0.336</td><td class="n">0.288</td></tr></tbody></table></div><p>Against the cold start, Stuttering Packets made the inventions more varied (p = 0.00005, a large effect, d = 1.5) and opened up the model’s word choices (p = 0.002). Against white noise it still produced more varied inventions (p = 0.019). Against the click track the differences were not significant.</p><p>In M4R-18, every Shivering Timbers condition raised word-choice entropy over the cold start. On variety, only the word-level measure moved: the dense middle section beat the cold start (p = 0.003), and the whole piece did too (p = 0.036). The deeper semantic measure did not separate them.</p><div class="report-table"><table><thead><tr><th scope="col">Shivering Timbers (N=20)</th><th scope="col">Logit entropy</th><th scope="col">Word-level novelty</th><th scope="col">Unique openings</th></tr></thead><tbody><tr><td>Cold boot</td><td class="n">1.162</td><td class="n">0.852</td><td class="n">15/20</td></tr><tr><td>Sparse opening, 18 s</td><td class="n">1.421</td><td class="n">0.880</td><td class="n">16/20</td></tr><tr><td>Dense middle, 30 s</td><td class="n">1.480</td><td class="n">0.901</td><td class="n">16/20</td></tr><tr class="hl"><td>Whole piece, 66 s</td><td class="n">1.439</td><td class="n">0.889</td><td class="n">19/20</td></tr></tbody></table></div><h2>What it means for the music</h2><p>Something in a short listen at Turn 0 loosens a small model’s writing. But the effect is not yet specific to music: a click track did about as much, and white noise opened word choices just as far. M4R-16 and M4R-17 pushed further, comparing the live piece with a copy shuffled in 500 ms blocks and a copy snapped to a grid. Both tied the live version. That narrowed the Turn-0 effect to the piece’s harmony and timbre rather than its timing.</p>
+<div class="honest"><p class="label">Honest limits</p><p>Raw results for M4R-15, 16 and 17 are not in the public archive; their results above come from the lab’s README. One sample shows the limits plainly: with seed 101, Stuttering Packets and white noise led the model to the same invention, the “Soundscaper,” almost word for word.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_n_runs/kaggle_qwen2_audio_v2/experiment_n_summary.md">M4R-14 summary</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/experiment_r_runs/kaggle_qwen2_audio_v1/experiment_r_summary.md">M4R-18 summary</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>

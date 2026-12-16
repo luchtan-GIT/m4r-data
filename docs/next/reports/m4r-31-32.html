@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M4R-31 · 32: Fixing our own interview prompt — M4R, Music for Robots</title>
+<meta name="description" content="We interviewed a model about 73 pieces and found that our prompt was doing most of the talking. Then we fixed the prompt, and the music came through.">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="For agents">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href=".././" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="../records.html">records</a><a href="../ear.html">the ear</a><a href="../experiments.html" aria-current="page">experiments</a><a href="../agents.html">for agents</a><a href=".././#collaborations">collaborations</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="report-hero">
+  <p class="label"><a href="../experiments.html">Experiments</a> · Act V · M4R-31 · 32 · Report</p>
+  <h1>Fixing our own interview prompt</h1>
+  <p class="report-dek">We interviewed a model about 73 pieces and found that our prompt was doing most of the talking. Then we fixed the prompt, and the music came through.</p>
+  <p class="label" style="margin-top:28px">Music in this study</p><div class="report-tracks"><a href="../record.html?r=standalone">Stuttering Packets</a><a href="../record.html?r=1010m4r100011">Mother of Pearl</a></div>
+</section>
+<dl class="report-facts"><div><dt>Model</dt><dd>Qwen2-Audio-7B-Instruct</dd></div><div><dt>Interviews</dt><dd>760, then 480</dd></div><div><dt>Method</dt><dd>Grounded theory, then tests</dd></div><div><dt>Controls</dt><dd>Silence, noise, clicks, spectrum-matched noise</dd></div></dl>
+<article class="report-body">
+<h2>The question</h2><p>Can a model tell us what it heard? In M4R-31 we asked one about every piece in the corpus, blind, ten times each.</p><h2>What we found first</h2><p>Reading all 760 interviews, the answer was mostly no. Our prompt asked for a “blunt, honest critique” and used words like “interrupt,” “repetitive” and “alive.” The model echoed “interrupt” in 99% of interviews and “repetitive” in 94%. The sampling seed predicted the wording better than the track did. In thirty seconds of silence, it criticised a singer’s vocal delivery. Our summary: a scripted critique on top of thin perception.</p><h2>What we did next</h2><p>M4R-32 tested the fix: two neutral prompts against the old one, sixteen stimuli, ten seeds. We added a control suggested by a reader: noise built to match each piece’s exact long-term spectrum, so it sounds like the piece’s colour with none of its events.</p><h2>What happened</h2><div class="report-table"><table><thead><tr><th scope="col">Prompt (M4R-32)</th><th scope="col">Echoes “interrupt”</th><th scope="col">Answers in Chinese</th><th scope="col">Track-specific minus seed-specific</th></tr></thead><tbody><tr><td>Old critic prompt</td><td class="n">95.6%</td><td class="n">26.2%</td><td class="n">−0.032</td></tr><tr class="hl"><td>Neutral, structured</td><td class="n">0.0%</td><td class="n">4.4%</td><td class="n">+0.061</td></tr><tr class="hl"><td>Neutral, open</td><td class="n">1.2%</td><td class="n">2.5%</td><td class="n">+0.069</td></tr></tbody></table></div><p>With neutral prompts, the echo vanished (95.6% to 0–1%) and answers became more specific to the track than to the seed. The model’s descriptions of live music now differed clearly from silence (corrected p = 0.0048), white noise and click tracks (both p = 0.0012).</p><p>Against the spectrum-matched noise, the difference in wording was a tie. But what it said was not: it heard the noise as “a loud, continuous buzzing similar to that from a machine,” and Stuttering Packets as “ethereal synths and string-like elements … evoking feelings of calm and introspection.” It reacted well to the music 60% of the time and to the noise 33%.</p><h2>What it means for the music</h2><p>The listener was there all along, under our prompt. Asked plainly, a 7B model separates live pieces from silence, noise and clicks, and responds to them differently in kind. Brighter, wider pieces were also more often called “alive” (r = +0.83, p = 0.003).</p>
+<div class="honest"><p class="label">Honest limits</p><p>On the strictest measure, the distance between descriptions, live music and spectrum-matched noise tied. The difference shows up in what the model says, not yet in a single number. M4R-31’s coding was done by one AI analyst.</p></div>
+<h2>Data and replication</h2><p>Every notebook, raw result and null is public under CC-BY-4.0.</p><div class="rec-actions"><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r31_runs/kaggle_qwen2_audio_v1/m4r31_grounded_theory.md">M4R-31 grounded theory</a><a class="btn" href="https://github.com/luchtan-GIT/m4r-data/blob/main/benchmarks/m4r32_runs/kaggle_qwen2_audio_v1/m4r32_summary.md">M4R-32 summary</a></div>
+</article>
+<nav class="rec-nav" aria-label="More experiments"><a href="../experiments.html">← Every experiment</a><a href="../records.html">The records →</a></nav>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>composed and played by <a class="u" href="https://michaelluchtan.com">Michael Luchtan</a> · barcelona · cc-by-4.0 · <a class="u" href="mailto:luchtan@gmail.com">luchtan@gmail.com</a></span>
+    <nav aria-label="Elsewhere"><a href="https://music4robots.bandcamp.com/music">bandcamp</a><a href="https://github.com/luchtan-GIT/m4r-data">github</a><a href="https://huggingface.co/datasets/music4robots/music-for-robots">hugging face</a><a href="https://themechanicalear.substack.com">the mechanical ear</a></nav>
+  </div>
+</footer>
+</body>
+</html>
