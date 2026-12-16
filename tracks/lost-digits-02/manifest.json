@@ -13,10 +13,10 @@
   },
   "analysis": {
     "spectral": {
-      "centroid_mean_hz": null,
-      "centroid_std_hz": null,
-      "bandwidth_mean_hz": null,
-      "rolloff_85pct_hz": null
+      "centroid_mean_hz": 2516.9,
+      "centroid_std_hz": 964.6,
+      "bandwidth_mean_hz": 3806.6,
+      "rolloff_85pct_hz": 5294.2
     },
     "dynamics": {
       "rms_mean": 0.0329,
@@ -42,7 +42,13 @@
       "A#": 0.246,
       "B": 0.392
     },
-    "harmonic_percussive_ratio": null
+    "harmonic_percussive_ratio": null,
+    "compression_loss": {
+      "energy_above_16khz": 3e-06,
+      "energy_below_16khz": 0.152953,
+      "loss_ratio": 2.1e-05,
+      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+    }
   },
   "reviews": {
     "machine": {

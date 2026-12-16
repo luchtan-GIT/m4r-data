@@ -15,7 +15,26 @@
     "spectral_centroid_hz": 3719.7,
     "n_onsets": 144,
     "onset_rate_per_sec": 2.19,
-    "ioi_cv": 0.848
+    "ioi_cv": 0.848,
+    "spectral": {
+      "centroid_mean_hz": 3719.7,
+      "centroid_std_hz": 1862.1,
+      "bandwidth_mean_hz": 2212.6,
+      "rolloff_85pct_hz": 3124.0
+    },
+    "dynamics": {
+      "rms_mean": 0.08828,
+      "rms_max": 0.16322,
+      "dynamic_range_db": 40.8,
+      "n_onsets": 144,
+      "onset_rate_per_sec": 2.19
+    },
+    "compression_loss": {
+      "energy_above_16khz": 0.001199,
+      "energy_below_16khz": 27.490928,
+      "loss_ratio": 4.4e-05,
+      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+    }
   },
   "urls": {
     "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/shivering-timbers/audio.mp3"
