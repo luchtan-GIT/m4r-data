@@ -8,7 +8,8 @@
     "slug": "lost-digits-03",
     "duration_sec": 25.25,
     "tempo_bpm": null,
-    "key": "F#"
+    "key": "F#",
+    "album": "Lost Digits"
   },
   "analysis": {
     "spectral": {
@@ -71,6 +72,7 @@
   },
   "urls": {
     "youtube": "https://youtube.com/watch?v=t6BisAVJS5g",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/03/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/03/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/lost-digits"
   }
 }

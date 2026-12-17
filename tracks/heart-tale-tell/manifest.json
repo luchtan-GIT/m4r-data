@@ -8,7 +8,8 @@
     "slug": "heart-tale-tell",
     "duration_sec": 800.0,
     "tempo_bpm": null,
-    "key": "F"
+    "key": "F",
+    "album": "Heart Tale Tell"
   },
   "analysis": {
     "spectral": {
@@ -61,7 +62,7 @@
         {
           "time_sec": 28.0,
           "duration_sec": 3.5,
-          "text": "Voice_1: 100–500 Hz. energy 4.12."
+          "text": "Voice_1: 100\u2013500 Hz. energy 4.12."
         },
         {
           "time_sec": 34.0,
@@ -71,7 +72,7 @@
         {
           "time_sec": 40.0,
           "duration_sec": 3.5,
-          "text": "Voice_4: 3000–8000 Hz. metallic."
+          "text": "Voice_4: 3000\u20138000 Hz. metallic."
         },
         {
           "time_sec": 46.0,
@@ -81,7 +82,7 @@
         {
           "time_sec": 54.0,
           "duration_sec": 3.5,
-          "text": "cross-correlation, Voice_2 × Voice_3: 0.579."
+          "text": "cross-correlation, Voice_2 \u00d7 Voice_3: 0.579."
         },
         {
           "time_sec": 60.0,
@@ -91,7 +92,7 @@
         {
           "time_sec": 66.0,
           "duration_sec": 3.5,
-          "text": "Voice_1 × Voice_4: 0.213."
+          "text": "Voice_1 \u00d7 Voice_4: 0.213."
         },
         {
           "time_sec": 72.0,
@@ -466,7 +467,7 @@
         {
           "time_sec": 28.0,
           "duration_sec": 3.5,
-          "text": "Voice_1: 100–500 Hz. energy 4.12."
+          "text": "Voice_1: 100\u2013500 Hz. energy 4.12."
         },
         {
           "time_sec": 34.0,
@@ -476,7 +477,7 @@
         {
           "time_sec": 40.0,
           "duration_sec": 3.5,
-          "text": "Voice_4: 3000–8000 Hz. metallic."
+          "text": "Voice_4: 3000\u20138000 Hz. metallic."
         },
         {
           "time_sec": 46.0,
@@ -486,7 +487,7 @@
         {
           "time_sec": 54.0,
           "duration_sec": 3.5,
-          "text": "cross-correlation, Voice_2 × Voice_3: 0.579."
+          "text": "cross-correlation, Voice_2 \u00d7 Voice_3: 0.579."
         },
         {
           "time_sec": 60.0,
@@ -496,7 +497,7 @@
         {
           "time_sec": 66.0,
           "duration_sec": 3.5,
-          "text": "Voice_1 × Voice_4: 0.213."
+          "text": "Voice_1 \u00d7 Voice_4: 0.213."
         },
         {
           "time_sec": 72.0,
@@ -871,7 +872,7 @@
         {
           "time_sec": 28.0,
           "duration_sec": 3.5,
-          "text": "Voice_1: 100–500 Hz. energy 4.12."
+          "text": "Voice_1: 100\u2013500 Hz. energy 4.12."
         },
         {
           "time_sec": 34.0,
@@ -881,7 +882,7 @@
         {
           "time_sec": 40.0,
           "duration_sec": 3.5,
-          "text": "Voice_4: 3000–8000 Hz. metallic."
+          "text": "Voice_4: 3000\u20138000 Hz. metallic."
         },
         {
           "time_sec": 46.0,
@@ -891,7 +892,7 @@
         {
           "time_sec": 54.0,
           "duration_sec": 3.5,
-          "text": "cross-correlation, Voice_2 × Voice_3: 0.579."
+          "text": "cross-correlation, Voice_2 \u00d7 Voice_3: 0.579."
         },
         {
           "time_sec": 60.0,
@@ -901,7 +902,7 @@
         {
           "time_sec": 66.0,
           "duration_sec": 3.5,
-          "text": "Voice_1 × Voice_4: 0.213."
+          "text": "Voice_1 \u00d7 Voice_4: 0.213."
         },
         {
           "time_sec": 72.0,
@@ -1247,15 +1248,16 @@
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/heart-tale-tell/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/heart-tale-tell/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/heart-tale-tell"
   },
   "sections": [
     {
       "number": 1,
       "slug": "01_opening_declaration",
       "title": "Opening Declaration",
-      "time_range": "0:00–0:50",
-      "poe_line": "TRUE! — nervous — very, very dreadfully nervous",
+      "time_range": "0:00\u20130:50",
+      "poe_line": "TRUE! \u2014 nervous \u2014 very, very dreadfully nervous",
       "urls": {
         "youtube": "https://youtube.com/watch?v=PBXDahae6xg",
         "x": "https://x.com/MechanicalEar/status/2111352563987521834",
@@ -1266,7 +1268,7 @@
       "number": 2,
       "slug": "02_the_eye",
       "title": "The Eye",
-      "time_range": "0:50–1:40",
+      "time_range": "0:50\u20131:40",
       "poe_line": "a pale blue eye, with a film over it",
       "urls": {
         "youtube": "https://youtube.com/watch?v=nuopAMNu6VE",
@@ -1278,7 +1280,7 @@
       "number": 3,
       "slug": "03_nightly_visits",
       "title": "Nightly Visits",
-      "time_range": "1:40–3:20",
+      "time_range": "1:40\u20133:20",
       "poe_line": "every night just at midnight... I looked in upon him while he slept",
       "urls": {
         "youtube": "https://youtube.com/watch?v=4J_WOntpJDM",
@@ -1290,7 +1292,7 @@
       "number": 4,
       "slug": "04_eighth_night",
       "title": "Eighth Night",
-      "time_range": "3:20–4:10",
+      "time_range": "3:20\u20134:10",
       "poe_line": "A watch's minute-hand moves more quickly than did mine",
       "urls": {
         "youtube": "https://youtube.com/watch?v=J-rOHuZQF8w",
@@ -1302,7 +1304,7 @@
       "number": 5,
       "slug": "05_whos_there",
       "title": "Who's There?",
-      "time_range": "4:10–4:40",
+      "time_range": "4:10\u20134:40",
       "poe_line": "Who's there?",
       "urls": {
         "youtube": "https://youtube.com/watch?v=Ysa_SHi01rk",
@@ -1314,7 +1316,7 @@
       "number": 6,
       "slug": "06_mortal_terror",
       "title": "Mortal Terror",
-      "time_range": "4:40–6:10",
+      "time_range": "4:40\u20136:10",
       "poe_line": "the low, stifled sound that arises from the bottom of the soul",
       "urls": {
         "youtube": "https://youtube.com/watch?v=bM8nUx9SezU",
@@ -1326,7 +1328,7 @@
       "number": 7,
       "slug": "07_vulture_eye_revealed",
       "title": "The Vulture Eye Revealed",
-      "time_range": "6:10–7:00",
+      "time_range": "6:10\u20137:00",
       "poe_line": "a single dim ray, like the thread of the spider",
       "urls": {
         "youtube": "https://youtube.com/watch?v=GfADQQMNPqA",
@@ -1338,8 +1340,8 @@
       "number": 8,
       "slug": "08_the_heartbeat",
       "title": "The Heartbeat",
-      "time_range": "7:00–8:00",
-      "poe_line": "a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton",
+      "time_range": "7:00\u20138:00",
+      "poe_line": "a low, dull, quick sound \u2014 much such a sound as a watch makes when enveloped in cotton",
       "urls": {
         "youtube": "https://youtube.com/watch?v=w_5uf77wbN8",
         "x": "https://x.com/MechanicalEar/status/2115426121814561120",
@@ -1350,7 +1352,7 @@
       "number": 9,
       "slug": "09_louder",
       "title": "Louder",
-      "time_range": "8:00–9:40",
+      "time_range": "8:00\u20139:40",
       "poe_line": "the hellish tattoo of the heart increased",
       "urls": {
         "youtube": "https://youtube.com/watch?v=BdBMg7pgxhQ",
@@ -1362,7 +1364,7 @@
       "number": 10,
       "slug": "10_the_murder",
       "title": "The Murder",
-      "time_range": "9:40–10:20",
+      "time_range": "9:40\u201310:20",
       "poe_line": "I threw open the lantern and leaped into the room",
       "urls": {
         "youtube": "https://youtube.com/watch?v=I-g6Z1ZYbEE",
@@ -1374,7 +1376,7 @@
       "number": 11,
       "slug": "11_concealment",
       "title": "Concealment",
-      "time_range": "10:20–11:10",
+      "time_range": "10:20\u201311:10",
       "poe_line": "I cut off the head and the arms and the legs",
       "urls": {
         "youtube": "https://youtube.com/watch?v=7zk1fIqJvGQ",
@@ -1386,7 +1388,7 @@
       "number": 12,
       "slug": "12_police_arrive",
       "title": "Police Arrive",
-      "time_range": "11:10–11:50",
+      "time_range": "11:10\u201311:50",
       "poe_line": "There entered three men",
       "urls": {
         "youtube": "https://youtube.com/watch?v=7I22Axpo8VI",
@@ -1398,7 +1400,7 @@
       "number": 13,
       "slug": "13_ringing_returns",
       "title": "The Ringing Returns",
-      "time_range": "11:50–12:30",
+      "time_range": "11:50\u201312:30",
       "poe_line": "I fancied a ringing in my ears",
       "urls": {
         "youtube": "https://youtube.com/watch?v=kcS-7ey5C2g",
@@ -1410,8 +1412,8 @@
       "number": 14,
       "slug": "14_the_unraveling",
       "title": "The Unraveling",
-      "time_range": "12:30–13:00",
-      "poe_line": "I talked more quickly — more vehemently",
+      "time_range": "12:30\u201313:00",
+      "poe_line": "I talked more quickly \u2014 more vehemently",
       "urls": {
         "youtube": "https://youtube.com/watch?v=4WN0cwMbc9s",
         "x": "https://x.com/MechanicalEar/status/2116578832769593407",
@@ -1422,7 +1424,7 @@
       "number": 15,
       "slug": "15_confession",
       "title": "The Confession",
-      "time_range": "13:00–13:20",
+      "time_range": "13:00\u201313:20",
       "poe_line": "it is the beating of his hideous heart!",
       "urls": {
         "youtube": "https://youtube.com/watch?v=DGJ5FAH1Yc8",

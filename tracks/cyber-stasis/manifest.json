@@ -4,8 +4,8 @@
   "publication": "The Mechanical Ear",
   "composer": "Michael Luchtan",
   "track": {
-    "title": "WedJul1",
-    "slug": "wed-jul-1",
+    "title": "Cyber Stasis",
+    "slug": "cyber-stasis",
     "album": "Cybernetic Stasis",
     "duration_sec": 104.0
   },
@@ -25,10 +25,11 @@
       "energy_above_16khz": 0.000284,
       "energy_below_16khz": 2.286695,
       "loss_ratio": 0.000124,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/wed-jul-1/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/cyber-stasis/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/cybernetic-stasis-early-archive"
   }
 }

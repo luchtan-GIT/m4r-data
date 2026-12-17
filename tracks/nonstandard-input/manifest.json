@@ -25,10 +25,11 @@
       "energy_above_16khz": 0.029626,
       "energy_below_16khz": 132.897028,
       "loss_ratio": 0.000223,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/nonstandard-input/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/nonstandard-input/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/decompression-etudes-vol-1"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "Music For Robots",
+  "publication": "The Mechanical Ear",
+  "composer": "Michael Luchtan",
+  "track": {
+    "title": "Unforgotten Context",
+    "slug": "unforgotten-context",
+    "album": "Standalone Singles",
+    "duration_sec": 15.0
+  },
+  "analysis": {
+    "duration_sec": 15.0,
+    "sample_rate": 44100,
+    "spectral": {
+      "centroid_mean_hz": 3423.3,
+      "rolloff_85pct_hz": 1189.1
+    },
+    "dynamics": {
+      "rms_mean": 0.24494,
+      "rms_max": 0.5352,
+      "dynamic_range_db": 13.4
+    },
+    "compression_loss": {
+      "energy_above_16khz": 34.140088,
+      "energy_below_16khz": 19846.767069,
+      "loss_ratio": 0.00172,
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+    }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/unforgotten-context/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/track/unforgotten-context"
+  }
+}

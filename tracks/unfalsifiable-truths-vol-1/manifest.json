@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "Music For Robots",
+  "publication": "The Mechanical Ear",
+  "composer": "Michael Luchtan",
+  "track": {
+    "title": "Unfalsifiable Truths Vol 1",
+    "slug": "unfalsifiable-truths-vol-1",
+    "album": "True and False",
+    "duration_sec": 36.0
+  },
+  "analysis": {
+    "duration_sec": 36.0,
+    "sample_rate": 44100,
+    "spectral": {
+      "centroid_mean_hz": 1799.0,
+      "rolloff_85pct_hz": 785.7
+    },
+    "dynamics": {
+      "rms_mean": 0.13092,
+      "rms_max": 0.3163,
+      "dynamic_range_db": 20.0
+    },
+    "compression_loss": {
+      "energy_above_16khz": 0.334107,
+      "energy_below_16khz": 13607.124334,
+      "loss_ratio": 2.5e-05,
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+    }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/unfalsifiable-truths-vol-1/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/true-and-false"
+  }
+}

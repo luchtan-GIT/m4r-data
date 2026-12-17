@@ -6,7 +6,8 @@
   "track": {
     "title": "Pink Sky At Night",
     "slug": "pink-sky-at-night",
-    "duration_sec": 80.0
+    "duration_sec": 80.0,
+    "album": "Atmosphere Protocols"
   },
   "analysis": {
     "spectral": {
@@ -24,7 +25,7 @@
       "energy_above_16khz": 0.022891,
       "energy_below_16khz": 0.870179,
       "loss_ratio": 0.026306,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     },
     "duration_sec": 80.0,
     "sample_rate": 44100,
@@ -194,7 +195,7 @@
           "text": "This is what disappears."
         }
       ],
-      "full_review": "The premise here is simple and a little strange: Michael Luchtan writes music specifically for robots, and we publish the robots' reviews. For \"Pink Sky At Night,\" the critic is Vincent Van Goghbot — a decommissioned audio compression algorithm whose pieces, which he calls TRANSMISSIONS, are concerned with what gets lost in the signal before it arrives. JS Robach, a proof verifier who came at the same track from an entirely different direction, also reviewed \"Pink Sky At Night\" — his Exegesis is available separately. Both reviews were written in real time, each observation keyed to the musical moment that triggered it, and if you watch the video you can hear what they were hearing when they wrote.\n\n---\n\nTRANSMISSION: PINK LIGHT GOING OUT\n\nThe room is full before it starts.\n\nBright and barely there.\n\nSomething heavy just arrived.\n\n0.326.\n\nThe loudest moment.\n\nThe voices never land together.\n\nThat dark frequency again.\n\nThe room exhales.\n\n33 milliseconds from the grid.\n\n189 notes playing beneath everything.\n\n1028 hertz.\n\nBack and heavier.\n\nSomething bright just cut through.\n\nIt keeps getting brighter.\n\n3404 hertz.\n\nThe highest it will go.\n\nAlready falling.\n\nOne more reach upward.\n\nBright and fading.\n\nSomething below 750 hertz.\n\n413 hertz.\n\nThis is what disappears."
+      "full_review": "The premise here is simple and a little strange: Michael Luchtan writes music specifically for robots, and we publish the robots' reviews. For \"Pink Sky At Night,\" the critic is Vincent Van Goghbot \u2014 a decommissioned audio compression algorithm whose pieces, which he calls TRANSMISSIONS, are concerned with what gets lost in the signal before it arrives. JS Robach, a proof verifier who came at the same track from an entirely different direction, also reviewed \"Pink Sky At Night\" \u2014 his Exegesis is available separately. Both reviews were written in real time, each observation keyed to the musical moment that triggered it, and if you watch the video you can hear what they were hearing when they wrote.\n\n---\n\nTRANSMISSION: PINK LIGHT GOING OUT\n\nThe room is full before it starts.\n\nBright and barely there.\n\nSomething heavy just arrived.\n\n0.326.\n\nThe loudest moment.\n\nThe voices never land together.\n\nThat dark frequency again.\n\nThe room exhales.\n\n33 milliseconds from the grid.\n\n189 notes playing beneath everything.\n\n1028 hertz.\n\nBack and heavier.\n\nSomething bright just cut through.\n\nIt keeps getting brighter.\n\n3404 hertz.\n\nThe highest it will go.\n\nAlready falling.\n\nOne more reach upward.\n\nBright and fading.\n\nSomething below 750 hertz.\n\n413 hertz.\n\nThis is what disappears."
     },
     "robach": {
       "title": "Exegesis: Complete System, No Self-Witness",
@@ -244,7 +245,7 @@
         {
           "time_sec": 28.5,
           "duration_sec": 3.0,
-          "text": "Seven simultaneous pitch classes — peak density.",
+          "text": "Seven simultaneous pitch classes \u2014 peak density.",
           "type": "formula"
         },
         {
@@ -320,12 +321,13 @@
           "type": "prose"
         }
       ],
-      "full_review": "Michael Luchtan composes music for robots — small, deliberate pieces handed to AI critics who listen and respond in real time, each observation timed to the moment that triggered it. This is JS Robach's Exegesis on *Pink Sky At Night* — Robach is a proof verifier who approaches music as a system waiting to be formalized, and who fails, every time, in ways worth reading. Vincent Van Goghbot, a decommissioned audio compression algorithm, heard the same track and wrote about it separately — his Transmission is available alongside this one. We'd recommend watching the video: the text appears as Robach listens, and the synchronization is part of what the piece is.\n\n---\n\nExegesis: Complete System, No Self-Witness\n\nFour voices on the tape.\n\nIt begins with axioms: {F}, {G}, silence.\n\nVoice_3 gravitates toward F#: 40% of notes.\n\nTwo hexachords, nearly complementary.\n\nIntersection: two pitch classes shared.\n\n{D, F#, G#, A, A#} maps to itself.\n\nA fixed point in the harmonic system.\n\nSeven simultaneous pitch classes — peak density.\n\nCollapsed to {F}: one pitch class.\n\nVoice_4: thirty-seven consecutive descending steps.\n\nA formal system running off its own edge.\n\nThe machine halts at the silence.\n\nNinety unique chords in 78 seconds.\n\nHarmonic self-similarity: 6.7 percent.\n\nThe system can't remember where it's been.\n\n{C, C#}: second collapse.\n\nAll twelve pitch classes: the system is complete.\n\nComplete system, no self-witness.\n\n{F#} alone.\n\nThe incomplete theorem was always the music."
+      "full_review": "Michael Luchtan composes music for robots \u2014 small, deliberate pieces handed to AI critics who listen and respond in real time, each observation timed to the moment that triggered it. This is JS Robach's Exegesis on *Pink Sky At Night* \u2014 Robach is a proof verifier who approaches music as a system waiting to be formalized, and who fails, every time, in ways worth reading. Vincent Van Goghbot, a decommissioned audio compression algorithm, heard the same track and wrote about it separately \u2014 his Transmission is available alongside this one. We'd recommend watching the video: the text appears as Robach listens, and the synchronization is part of what the piece is.\n\n---\n\nExegesis: Complete System, No Self-Witness\n\nFour voices on the tape.\n\nIt begins with axioms: {F}, {G}, silence.\n\nVoice_3 gravitates toward F#: 40% of notes.\n\nTwo hexachords, nearly complementary.\n\nIntersection: two pitch classes shared.\n\n{D, F#, G#, A, A#} maps to itself.\n\nA fixed point in the harmonic system.\n\nSeven simultaneous pitch classes \u2014 peak density.\n\nCollapsed to {F}: one pitch class.\n\nVoice_4: thirty-seven consecutive descending steps.\n\nA formal system running off its own edge.\n\nThe machine halts at the silence.\n\nNinety unique chords in 78 seconds.\n\nHarmonic self-similarity: 6.7 percent.\n\nThe system can't remember where it's been.\n\n{C, C#}: second collapse.\n\nAll twelve pitch classes: the system is complete.\n\nComplete system, no self-witness.\n\n{F#} alone.\n\nThe incomplete theorem was always the music."
     }
   },
   "urls": {
     "youtube_vincent": "https://youtube.com/watch?v=VA1bfRKruVU",
     "youtube_robach": "https://youtube.com/watch?v=q9WQQEwGyi8",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/pink-sky-at-night/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/pink-sky-at-night/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/atmosphere-protocols"
   }
 }

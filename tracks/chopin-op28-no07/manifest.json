@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "Music For Robots",
+  "publication": "The Mechanical Ear",
+  "composer": "Michael Luchtan",
+  "track": {
+    "title": "Robotic Variations No. 1 \u2014 Chopin, Prelude in A major",
+    "slug": "chopin-op28-no07",
+    "album": "Robotic Variations",
+    "duration_sec": 442.39
+  },
+  "analysis": {
+    "duration_sec": 442.39,
+    "sample_rate": 44100,
+    "spectral": {
+      "centroid_mean_hz": 5511.1,
+      "rolloff_85pct_hz": 1770.6
+    },
+    "dynamics": {
+      "rms_mean": 0.08046,
+      "rms_max": 0.2748,
+      "dynamic_range_db": 14.7
+    },
+    "compression_loss": {
+      "energy_above_16khz": 26.080251,
+      "energy_below_16khz": 5240.404753,
+      "loss_ratio": 0.004977,
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+    }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/chopin-op28-no07/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/robotic-variations"
+  }
+}

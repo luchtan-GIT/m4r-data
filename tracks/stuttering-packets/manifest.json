@@ -7,7 +7,8 @@
     "title": "Stuttering Packets",
     "slug": "stuttering-packets",
     "duration_sec": 199.9,
-    "voices": 4
+    "voices": 4,
+    "album": "Standalone Singles"
   },
   "analysis": {
     "duration_sec": 199.9,
@@ -28,6 +29,7 @@
   },
   "urls": {
     "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3",
-    "youtube": "https://www.youtube.com/watch?v=VcRZJw2XTqk"
+    "youtube": "https://www.youtube.com/watch?v=VcRZJw2XTqk",
+    "bandcamp": "https://music4robots.bandcamp.com/track/stuttering-packets"
   }
 }
