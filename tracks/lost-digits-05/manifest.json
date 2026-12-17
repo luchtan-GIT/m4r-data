@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "Music For Robots",
+  "publication": "The Mechanical Ear",
+  "composer": "Michael Luchtan",
+  "track": {
+    "title": "Lost Digits 05",
+    "slug": "lost-digits-05",
+    "album": "Lost Digits",
+    "duration_sec": 19.84
+  },
+  "analysis": {
+    "duration_sec": 19.84,
+    "sample_rate": 44100,
+    "spectral": {
+      "centroid_mean_hz": 991.3,
+      "rolloff_85pct_hz": 781.3
+    },
+    "dynamics": {
+      "rms_mean": 0.11647,
+      "rms_max": 0.276,
+      "dynamic_range_db": 8.1
+    },
+    "compression_loss": {
+      "energy_above_16khz": 7.1e-05,
+      "energy_below_16khz": 5982.596346,
+      "loss_ratio": 0.0,
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
+    }
+  },
+  "urls": {
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-05/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/lost-digits"
+  }
+}

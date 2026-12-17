@@ -6,7 +6,7 @@
   "track": {
     "title": "Gnossienne 01",
     "slug": "gnossienne-01",
-    "album": "Robot Satie (Gnossiennes)",
+    "album": "Robotic Variations",
     "duration_sec": 114.0
   },
   "analysis": {
@@ -25,10 +25,11 @@
       "energy_above_16khz": 0.048612,
       "energy_below_16khz": 3.881434,
       "loss_ratio": 0.012524,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/gnossienne-01/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/gnossienne-01/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/robotic-variations"
   }
 }

@@ -8,7 +8,8 @@
     "slug": "lost-digits-04",
     "duration_sec": 28.625,
     "tempo_bpm": null,
-    "key": "F#"
+    "key": "F#",
+    "album": "Lost Digits"
   },
   "analysis": {
     "spectral": {
@@ -33,7 +34,7 @@
       "energy_above_16khz": 0.000468,
       "energy_below_16khz": 0.180876,
       "loss_ratio": 0.002588,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "reviews": {
@@ -44,6 +45,7 @@
   },
   "urls": {
     "youtube": "https://youtube.com/shorts/eJ7_iLNY8RA",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-04/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-04/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/lost-digits"
   }
 }

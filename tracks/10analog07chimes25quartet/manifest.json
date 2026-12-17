@@ -6,7 +6,7 @@
   "track": {
     "title": "10Analog07Chimes25Quartet",
     "slug": "10analog07chimes25quartet",
-    "album": "Cybernetic Stasis",
+    "album": "Binary Transmissions (1010M4R)",
     "duration_sec": 155.98
   },
   "analysis": {
@@ -25,10 +25,11 @@
       "energy_above_16khz": 7.8e-05,
       "energy_below_16khz": 0.212127,
       "loss_ratio": 0.00037,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/10analog07chimes25quartet/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/10analog07chimes25quartet/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/binary-transmissions-1010m4r"
   }
 }
