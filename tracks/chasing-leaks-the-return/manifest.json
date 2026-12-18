@@ -4,12 +4,13 @@
   "publication": "The Mechanical Ear",
   "composer": "Michael Luchtan",
   "track": {
-    "title": "Chasing Leaks — The Return",
+    "title": "Chasing Leaks \u2014 The Return",
     "slug": "chasing-leaks-the-return",
     "parent": "Chasing Leaks",
     "section": 7,
     "duration_sec": 20.0,
-    "tempo_bpm": 73.8
+    "tempo_bpm": 73.8,
+    "album": "Chasing Leaks"
   },
   "analysis": {
     "spectral": {
@@ -73,6 +74,7 @@
   },
   "urls": {
     "youtube_vincent": "https://youtube.com/watch?v=bIc1nmSDJPc",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/chasing-leaks-the-return/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/chasing-leaks-the-return/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/chasing-leaks"
   }
 }

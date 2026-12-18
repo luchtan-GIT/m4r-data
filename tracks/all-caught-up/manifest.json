@@ -8,7 +8,8 @@
     "slug": "all-caught-up",
     "duration_sec": 158.642,
     "tempo_bpm": 156.6,
-    "key": "B"
+    "key": "B",
+    "album": "All Caught Up (M4R-33)"
   },
   "analysis": {
     "spectral": {
@@ -50,6 +51,7 @@
   },
   "urls": {
     "youtube": "https://www.youtube.com/watch?v=OhqPvVlFwE8",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/all-caught-up-m4r-33"
   }
 }

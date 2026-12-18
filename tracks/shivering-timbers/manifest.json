@@ -6,7 +6,8 @@
     "title": "Shivering Timbers",
     "slug": "shivering-timbers",
     "duration_sec": 65.64,
-    "description": "5-voice live composition with 43 architectural automation lanes (531 points) built directly from M4R-16/17 findings: Zone A Sparse (0-18s), Zone B Rich Friction & 3 Silence Chasms (18-48s), Zone C Saturated Edge & Callback (48-65.6s)."
+    "description": "5-voice live composition with 43 architectural automation lanes (531 points) built directly from M4R-16/17 findings: Zone A Sparse (0-18s), Zone B Rich Friction & 3 Silence Chasms (18-48s), Zone C Saturated Edge & Callback (48-65.6s).",
+    "album": "Standalone Singles"
   },
   "analysis": {
     "duration_sec": 65.64,
@@ -33,10 +34,11 @@
       "energy_above_16khz": 0.001199,
       "energy_below_16khz": 27.490928,
       "loss_ratio": 4.4e-05,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/shivering-timbers/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/shivering-timbers/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/track/shivering-timbers"
   }
 }

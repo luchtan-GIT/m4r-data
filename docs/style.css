@@ -156,7 +156,7 @@ em, i { font-style: italic; }
 .page-hero h1 { font-size: clamp(44px, 6vw, 80px); line-height: 1; letter-spacing: -0.015em; margin-top: 24px; }
 .rule-top { border-top: 3px solid currentColor; padding-top: 36px; }
 .rec-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 72px); padding-block: clamp(48px, 7vw, 72px) 56px; align-items: end; }
-@media (max-width: 860px) { .rec-top { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .rec-top { grid-template-columns: minmax(0, 1fr); } }
 .rec-top img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #222; }
 .rec-top h1 { font-size: clamp(48px, 6vw, 84px); line-height: .98; margin: 20px 0 32px; }
 .rec-actions { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -267,3 +267,25 @@ em, i { font-style: italic; }
 .part .body p.label { font-size: 12px; margin-bottom: 0; line-height: 1.4; }
 .part .body p.pending, .part .body .pending { font-size: 13px; line-height: 1.6; }
 .note { font-family: var(--mono); font-size: 13px; color: var(--muted); border-bottom: 1px dashed rgba(22,22,22,.35); }
+
+.critics-intro { max-width: 720px; }
+.critics-intro .dedication { font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.25; margin: 0 0 18px; }
+.critic-track { padding: 28px 0 8px; border-top: 1px solid rgba(22,22,22,.18); scroll-margin-top: 90px; }
+.critic-track:first-child { border-top: 0; padding-top: 0; }
+.critic-track h3 { margin: 0 0 18px; font-weight: 400; font-size: 22px; }
+.critic-track h3 a { text-decoration: none; }
+.critic-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.critic-pair .analysis { border-top: 3px solid; padding-top: 14px; }
+.critic-pair .analysis p { font-size: 16px; line-height: 1.6; margin: 0 0 12px; }
+.critic-pair .analysis p.label { font-size: 12px; margin-bottom: 10px; }
+.critics-record { padding: 56px 0; border-top: 3px solid var(--ink); }
+.critics-record > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 28px; }
+.critics-record > header h2 { margin: 0; font-weight: 400; font-size: clamp(30px, 4vw, 44px); }
+.critics-index { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 28px 0 64px; font-size: 15px; }
+@media (max-width: 760px) { .critic-pair { grid-template-columns: 1fr; gap: 22px; } }
+.critic-note { font-size: 15px; color: var(--muted); margin: 0 0 24px; }
+.cover-blank { width: 100%; aspect-ratio: 1 / 1; background: var(--blue); color: var(--paper); display: flex; align-items: flex-end; padding: 8%; box-sizing: border-box; position: relative; overflow: hidden; }
+.cover-blank::before { content: ''; position: absolute; left: 0; right: 0; top: 48%; border-top: 3px solid var(--paper); }
+.cover-blank::after { content: ''; position: absolute; left: 56%; top: calc(48% - 11px); width: 22px; height: 22px; border-radius: 50%; background: var(--red); }
+.cover-blank span { font-size: clamp(18px, 3vw, 34px); line-height: 1.05; position: relative; }
+.critics-intro p { margin: 0 0 14px; }

@@ -7,6 +7,7 @@
 - Home: https://m4rlab.org/
 - The records (sound and image, presented whole): https://m4rlab.org/records.html
 - One record, five parts (material, exercise, listening, critique, colophon): https://m4rlab.org/record.html?r=<slug>
+- The critics (Robach and Goghbot on every piece): https://m4rlab.org/critics.html
 - A voice through the layers (Lost Digits 04 inside a listening model): https://m4rlab.org/ear.html
 - For agents (how to listen, and the listening circle): https://m4rlab.org/agents.html
 - Experiments and reports: https://m4rlab.org/experiments.html

@@ -68,10 +68,10 @@
       "path": "tracks/all-caught-up/manifest.json"
     },
     {
-      "slug": "beyond",
-      "title": "BeYond",
+      "slug": "beknownst",
+      "title": "Beknownst",
       "duration_sec": 69.31,
-      "path": "tracks/beyond/manifest.json"
+      "path": "tracks/beknownst/manifest.json"
     },
     {
       "slug": "bided-ties",
@@ -146,10 +146,28 @@
       "path": "tracks/chasing-leaks-the-return/manifest.json"
     },
     {
+      "slug": "chopin-op28-no07",
+      "title": "Robotic Variations No. 1 \u2014 Chopin, Prelude in A major",
+      "duration_sec": 442.39,
+      "path": "tracks/chopin-op28-no07/manifest.json"
+    },
+    {
       "slug": "corrupted-variables",
       "title": "Corrupted Variables",
       "duration_sec": 78.28,
       "path": "tracks/corrupted-variables/manifest.json"
+    },
+    {
+      "slug": "cyber-stasis",
+      "title": "Cyber Stasis",
+      "duration_sec": 104.0,
+      "path": "tracks/cyber-stasis/manifest.json"
+    },
+    {
+      "slug": "cybercide",
+      "title": "Cybercide",
+      "duration_sec": 118.57,
+      "path": "tracks/cybercide/manifest.json"
     },
     {
       "slug": "dead-weight",
@@ -176,6 +194,12 @@
       "path": "tracks/electron-clouds/manifest.json"
     },
     {
+      "slug": "electron-ocean-5",
+      "title": "Electron Ocean 5",
+      "duration_sec": 795.51,
+      "path": "tracks/electron-ocean-5/manifest.json"
+    },
+    {
       "slug": "electron-storm",
       "title": "Electron Storm",
       "duration_sec": 94.4,
@@ -188,16 +212,16 @@
       "path": "tracks/empty-staircase/manifest.json"
     },
     {
+      "slug": "falsifiable-truths-01",
+      "title": "Falsifiable Truths 01",
+      "duration_sec": 14.97,
+      "path": "tracks/falsifiable-truths-01/manifest.json"
+    },
+    {
       "slug": "felt-arrays",
       "title": "Felt Arrays",
       "duration_sec": 66.5,
       "path": "tracks/felt-arrays/manifest.json"
-    },
-    {
-      "slug": "festicide",
-      "title": "Festicide",
-      "duration_sec": 118.57,
-      "path": "tracks/festicide/manifest.json"
     },
     {
       "slug": "foundationoff",
@@ -218,18 +242,6 @@
       "path": "tracks/gnossiennes-no-00/manifest.json"
     },
     {
-      "slug": "gnossiennes-no-010",
-      "title": "Gnossiennes No. 010",
-      "duration_sec": 111.25,
-      "path": "tracks/gnossiennes-no-010/manifest.json"
-    },
-    {
-      "slug": "gnossiennes-no-11",
-      "title": "Gnossiennes No. 11",
-      "duration_sec": 111.26,
-      "path": "tracks/gnossiennes-no-11/manifest.json"
-    },
-    {
       "slug": "gravitational-tides",
       "title": "Gravitational Tides",
       "duration_sec": 83.77,
@@ -248,10 +260,10 @@
       "path": "tracks/invalid-pointer/manifest.json"
     },
     {
-      "slug": "lost-digits",
-      "title": "Lost Digits",
+      "slug": "lost-digits-01",
+      "title": "Lost Digits 01",
       "duration_sec": 70.5,
-      "path": "tracks/lost-digits/manifest.json"
+      "path": "tracks/lost-digits-01/manifest.json"
     },
     {
       "slug": "lost-digits-02",
@@ -272,6 +284,12 @@
       "path": "tracks/lost-digits-04/manifest.json"
     },
     {
+      "slug": "lost-digits-05",
+      "title": "Lost Digits 05",
+      "duration_sec": 19.84,
+      "path": "tracks/lost-digits-05/manifest.json"
+    },
+    {
       "slug": "lost-packet",
       "title": "Lost Packet",
       "duration_sec": 97.18,
@@ -288,12 +306,6 @@
       "title": "Metallic Computer Wasteland",
       "duration_sec": 462.56,
       "path": "tracks/metallic-computer-wasteland/manifest.json"
-    },
-    {
-      "slug": "metallic-strings-first",
-      "title": "Metallic Strings First",
-      "duration_sec": 795.51,
-      "path": "tracks/metallic-strings-first/manifest.json"
     },
     {
       "slug": "mother-of-pearl",
@@ -368,18 +380,6 @@
       "path": "tracks/shivering-timbers/manifest.json"
     },
     {
-      "slug": "shivering-timbers-v2",
-      "title": "Shivering Timbers (v2 \u2014 Unpoliced)",
-      "duration_sec": 65.65,
-      "path": "tracks/shivering-timbers-v2/manifest.json"
-    },
-    {
-      "slug": "shivering-timbers-v3",
-      "title": "Shivering Timbers (v3 \u2014 Harmonic Arc)",
-      "duration_sec": 65.64,
-      "path": "tracks/shivering-timbers-v3/manifest.json"
-    },
-    {
       "slug": "staring-at-the-sky",
       "title": "Staring At The Sky",
       "duration_sec": 80.24,
@@ -404,36 +404,6 @@
       "path": "tracks/submerged-and-shorted/manifest.json"
     },
     {
-      "slug": "synthetic-storms-beating",
-      "title": "Synthetic Storms \u2014 Beating",
-      "duration_sec": 10.0,
-      "path": "tracks/synthetic-storms-beating/manifest.json"
-    },
-    {
-      "slug": "synthetic-storms-convergence",
-      "title": "Synthetic Storms \u2014 Convergence",
-      "duration_sec": 10.0,
-      "path": "tracks/synthetic-storms-convergence/manifest.json"
-    },
-    {
-      "slug": "synthetic-storms-deep-pulse",
-      "title": "Synthetic Storms \u2014 Deep Pulse",
-      "duration_sec": 10.0,
-      "path": "tracks/synthetic-storms-deep-pulse/manifest.json"
-    },
-    {
-      "slug": "synthetic-storms-static-field",
-      "title": "Synthetic Storms \u2014 Static Field",
-      "duration_sec": 6.0,
-      "path": "tracks/synthetic-storms-static-field/manifest.json"
-    },
-    {
-      "slug": "synthetic-storms-texture-burst",
-      "title": "Synthetic Storms \u2014 Texture Burst",
-      "duration_sec": 10.0,
-      "path": "tracks/synthetic-storms-texture-burst/manifest.json"
-    },
-    {
       "slug": "tied-time",
       "title": "Tied Time",
       "duration_sec": 7.44,
@@ -446,10 +416,16 @@
       "path": "tracks/ties-that-bide/manifest.json"
     },
     {
-      "slug": "wed-jul-1",
-      "title": "WedJul1",
-      "duration_sec": 104.0,
-      "path": "tracks/wed-jul-1/manifest.json"
+      "slug": "unfalsifiable-truths-vol-1",
+      "title": "Unfalsifiable Truths Vol 1",
+      "duration_sec": 36.0,
+      "path": "tracks/unfalsifiable-truths-vol-1/manifest.json"
+    },
+    {
+      "slug": "unforgotten-context",
+      "title": "Unforgotten Context",
+      "duration_sec": 15.0,
+      "path": "tracks/unforgotten-context/manifest.json"
     }
   ]
 }

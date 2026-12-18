@@ -9,7 +9,8 @@
     "duration_sec": 8.5,
     "tempo_bpm": 147.7,
     "key": "D/D#",
-    "instrumentation": "Cracked Piano 11 + Digital String 3 + Glitter + HyperGlass Lead 4"
+    "instrumentation": "Cracked Piano 11 + Digital String 3 + Glitter + HyperGlass Lead 4",
+    "album": "Lost Digits"
   },
   "analysis": {
     "spectral": {
@@ -47,7 +48,7 @@
       "energy_above_16khz": 3e-06,
       "energy_below_16khz": 0.152953,
       "loss_ratio": 2.1e-05,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "reviews": {
@@ -57,28 +58,29 @@
         {
           "time_sec": 0.5,
           "duration_sec": 10.0,
-          "text": "Four voices enter a field 51 semitones wide. The Glitter bass detonates at pitch 28 — velocity 122, the loudest event in the signal. Everything above it trembles."
+          "text": "Four voices enter a field 51 semitones wide. The Glitter bass detonates at pitch 28 \u2014 velocity 122, the loudest event in the signal. Everything above it trembles."
         },
         {
           "time_sec": 2.5,
           "duration_sec": 10.0,
-          "text": "Cracked Piano spans 31 semitones in 14 notes. It reaches from the bass register up to G5 — the widest voice, searching across three octaves. Digital String mirrors it from below, locked between C3 and D4."
+          "text": "Cracked Piano spans 31 semitones in 14 notes. It reaches from the bass register up to G5 \u2014 the widest voice, searching across three octaves. Digital String mirrors it from below, locked between C3 and D4."
         },
         {
           "time_sec": 5.0,
           "duration_sec": 10.0,
-          "text": "HyperGlass Lead hovers in a tight 8-semitone band: E4 to C5. Velocity decaying from 40 to 14. A signal losing power. The Glitter bass fires again — pitch 29, one semitone higher. The only chromatic movement in the lowest register."
+          "text": "HyperGlass Lead hovers in a tight 8-semitone band: E4 to C5. Velocity decaying from 40 to 14. A signal losing power. The Glitter bass fires again \u2014 pitch 29, one semitone higher. The only chromatic movement in the lowest register."
         },
         {
           "time_sec": 7.0,
           "duration_sec": 10.0,
-          "text": "49 notes compressed into 8.5 seconds. D/D# dominant. Harmonic ratio 6.87:1 — almost no percussive boundary. Four digits, different magnitudes, same dissolution."
+          "text": "49 notes compressed into 8.5 seconds. D/D# dominant. Harmonic ratio 6.87:1 \u2014 almost no percussive boundary. Four digits, different magnitudes, same dissolution."
         }
       ]
     }
   },
   "urls": {
     "youtube": "https://youtube.com/watch?v=cI5w8Yt3zJg",
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-02/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-02/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/lost-digits"
   }
 }

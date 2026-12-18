@@ -6,7 +6,7 @@
   "track": {
     "title": "Mechanical Whales",
     "slug": "mechanical-whales",
-    "album": "1010M4R10011",
+    "album": "1010M4R100011",
     "duration_sec": 69.0
   },
   "analysis": {
@@ -25,10 +25,11 @@
       "energy_above_16khz": 1e-06,
       "energy_below_16khz": 17.430655,
       "loss_ratio": 0.0,
-      "note": "ratio of spectral energy above 16kHz to below — what a 128kbps encode would discard"
+      "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/mechanical-whales/audio.mp3"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/mechanical-whales/audio.mp3",
+    "bandcamp": "https://music4robots.bandcamp.com/album/1010m4r100011"
   }
 }
