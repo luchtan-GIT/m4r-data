@@ -6,30 +6,29 @@
   "track": {
     "title": "Capicua",
     "slug": "capicua",
-    "album": "Standalone Singles",
-    "duration_sec": 345.0
+    "album": "Cybernetic Stasis",
+    "duration_sec": 686.56
   },
   "analysis": {
-    "duration_sec": 345.0,
+    "duration_sec": 686.56,
     "sample_rate": 44100,
     "spectral": {
-      "centroid_mean_hz": 632.7,
-      "rolloff_85pct_hz": 560.0
+      "centroid_mean_hz": 837.0,
+      "rolloff_85pct_hz": 689.8
     },
     "dynamics": {
-      "rms_mean": 0.00544,
-      "rms_max": 0.05532,
-      "dynamic_range_db": 8.3
+      "rms_mean": 0.02267,
+      "rms_max": 0.10575,
+      "dynamic_range_db": 59.6
     },
     "compression_loss": {
       "energy_above_16khz": 0.0,
-      "energy_below_16khz": 0.59613,
-      "loss_ratio": 0.0,
+      "energy_below_16khz": 0.411558,
+      "loss_ratio": 1e-06,
       "note": "ratio of spectral energy above 16kHz to below \u2014 what a 128kbps encode would discard"
     }
   },
   "urls": {
-    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/capicua/audio.mp3",
-    "bandcamp": "https://music4robots.bandcamp.com/track/capicua"
+    "audio": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/capicua/audio.mp3"
   }
 }
