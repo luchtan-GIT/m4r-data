@@ -10,10 +10,17 @@
     if (parent) parent.appendChild(e);
     return e;
   }
+  /* A record's cover, or a plain field with its title while it has none. */
+  function cover(r, parent, lazy) {
+    if (r.cover) return el('img', { src: r.cover, alt: 'Cover of ' + r.title, loading: lazy ? 'lazy' : 'eager', width: 600, height: 600 }, parent);
+    var d = el('div', { class: 'cover-blank', role: 'img', 'aria-label': r.title }, parent);
+    el('span', {}, d).textContent = r.title;
+    return d;
+  }
   /* A record's cover and title, linking to its page. */
   function card(r) {
     var a = el('a', { class: 'cover-card', href: 'record.html?r=' + r.slug });
-    el('img', { src: r.cover, alt: 'Cover of ' + r.title, loading: 'lazy', width: 600, height: 600 }, a);
+    cover(r, a, true);
     el('span', { class: 't' }, a).textContent = r.title;
     el('span', { class: 'y' }, a).textContent = r.date;
     return a;
@@ -40,6 +47,27 @@
     if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { toast(msg); }, function () { toast(text); });
     else toast(text);
   }
+  /* Critic prose: paragraphs split on blank lines, *words* in italics. */
+  function prose(parent, text) {
+    (text || '').split(/\n\s*\n/).forEach(function (para) {
+      para = para.trim(); if (!para) return;
+      var p = el('p', {}, parent);
+      para.split(/(\*[^*\n]+\*)/).forEach(function (seg) {
+        if (/^\*[^*]+\*$/.test(seg)) el('em', {}, p).textContent = seg.slice(1, -1);
+        else if (seg) p.appendChild(document.createTextNode(seg.replace(/\n/g, ' ')));
+      });
+    });
+  }
+  /* The two critics on one track, side by side. */
+  function critics(t, parent) {
+    var wrap = el('div', { class: 'critic-pair' }, parent);
+    [['Robach', 'robach', '#2C4A8C'], ['Goghbot', 'goghbot', '#C9952B']].forEach(function (c) {
+      var a = el('article', { class: 'analysis', style: 'border-color:' + c[2] }, wrap);
+      el('p', { class: 'label' }, a).textContent = c[0];
+      prose(a, t.critiques[c[1]]);
+    });
+    return wrap;
+  }
   var player = new Audio(), playing = null;
   function stop() { if (!playing) return; player.pause(); playing.row.classList.remove('playing'); playing.btn.textContent = 'listen'; playing = null; }
   function toggle(slug, row, btn) {
@@ -50,5 +78,5 @@
   }
   player.addEventListener('ended', stop);
   function loadRecords() { return fetch('media/records.json').then(function (r) { return r.json(); }); }
-  w.M4R = { el: el, card: card, band: band, mmss: mmss, audioUrl: audioUrl, toast: toast, copy: copy, toggle: toggle, loadRecords: loadRecords };
+  w.M4R = { el: el, card: card, band: band, mmss: mmss, audioUrl: audioUrl, toast: toast, copy: copy, toggle: toggle, loadRecords: loadRecords, prose: prose, critics: critics, cover: cover };
 })(window);

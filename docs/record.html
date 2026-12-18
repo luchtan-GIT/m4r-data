@@ -16,7 +16,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
-    <nav class="nav" aria-label="Main"><a href="records.html" aria-current="page">records</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html">for agents</a><a href="./#collaborations">collaborations</a></nav>
+    <nav class="nav" aria-label="Main"><a href="records.html" aria-current="page">records</a><a href="critics.html">the critics</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html">for agents</a><a href="./#collaborations">collaborations</a></nav>
   </div>
 </header>
 <main class="wrap" id="rec"><p class="pending" style="margin-top:64px">Loading the record…</p></main>
@@ -48,7 +48,7 @@
     var i = Math.max(0, recs.findIndex(function (r) { return r.slug === slug; })), r = recs[i];
     main.textContent = ''; document.title = r.title + ' — M4R, music for robots';
     var top = E('section', { class: 'rec-top' }, main);
-    E('img', { src: r.cover, alt: 'Cover of ' + r.title, width: 600, height: 600 }, E('div', {}, top));
+    M4R.cover(r, E('div', {}, top), false);
     var info = E('div', {}, top);
     E('p', { class: 'label' }, info).textContent = 'record · ' + r.date;
     E('h1', {}, info).textContent = r.title;
@@ -75,13 +75,15 @@
     textPart('the exercise', r.exercise);
     var lb = textPart('the listening', r.listening);
     if (r.figure) { if (!lb) lb = part('the listening'); var f = E('figure', { class: 'rec-figure' }, lb); E('img', { src: r.figure.src, alt: r.figure.caption, loading: 'lazy' }, f); E('figcaption', {}, f).textContent = r.figure.caption; }
-    var written = (r.analyses || []).filter(function (x) { return x.text; });
-    if (written.length) {
-      var grid = E('div', { class: 'analyses' }, part('the critique'));
-      written.forEach(function (x, k) {
-        var d = E('article', { class: 'analysis', style: 'border-color:' + (k ? '#C9952B' : '#2C4A8C') }, grid);
-        E('p', { class: 'label' }, d).textContent = x.by;
-        clean(x.text).forEach(function (p) { E('p', {}, d).textContent = p; });
+    var heard = r.tracks.filter(function (t) { return t.critiques && (t.critiques.robach || t.critiques.goghbot); });
+    if (heard.length) {
+      var cb = part('the critics');
+      var intro = E('p', { class: 'critic-note' }, cb);
+      intro.innerHTML = 'Robach and Goghbot heard each piece in a fresh session. <a class="u" href="critics.html">About the critics</a>';
+      heard.forEach(function (t) {
+        var sec = E('div', { class: 'critic-track', id: t.slug }, cb);
+        if (heard.length > 1) E('h3', {}, sec).textContent = t.title;
+        M4R.critics(t, sec);
       });
     }
     textPart('colophon', r.colophon);
@@ -90,6 +92,7 @@
     E('a', { href: 'record.html?r=' + prev.slug }, nav).textContent = '← ' + prev.title;
     E('a', { href: 'records.html' }, nav).textContent = 'all records';
     E('a', { href: 'record.html?r=' + next.slug }, nav).textContent = next.title + ' →';
+    if (location.hash) { var tgt = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (tgt) tgt.scrollIntoView(); }
   }).catch(function () { main.textContent = 'This record could not be loaded.'; });
 })();
 </script>

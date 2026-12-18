@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M4R — Music For Robots · Compositions for Human &amp; Non-Human Listeners</title>
+  <meta name="description" content="Unquantized acoustic and digital compositions by Michael Luchtan, written in the digital space with both human and non-human listeners in mind." />
+  <meta property="og:title" content="M4R — Music For Robots" />
+  <meta property="og:description" content="Not music made by machines. Music composed for both human and non-human listeners—at the frontier of listenability." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://m4rlab.org/" />
+  <meta property="og:image" content="https://m4rlab.org/assets/hero-listener.jpg" />
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <link rel="apple-touch-icon" href="favicon.jpg" />
+  <link rel="preload" as="image" href="assets/hero-listener.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet" /></noscript>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0e0e10;
+      --bg-elev: #151518;
+      --bg-card: #19191d;
+      --ink: #f3f1ec;
+      --ink-dim: #b4b2ac;
+      --ink-faint: #7a7872;
+      --accent: #ff7216;
+      --accent-soft: rgba(255, 114, 22, 0.14);
+      --mint: #3dd6ab;
+      --rule: rgba(243, 241, 236, 0.11);
+      --rule-strong: rgba(243, 241, 236, 0.22);
+      --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100dvh;
+      background: var(--bg);
+      overflow-wrap: break-word;
+    }
+
+    a { color: var(--accent); text-decoration: none; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; }
+    a:hover { color: #ff8c42; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .wrap {
+      max-inline-size: 1120px;
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    /* ── Header ────────────────────────────────────────────────────────── */
+    .topbar {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background: rgba(14, 14, 16, 0.86);
+      backdrop-filter: blur(14px);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding-block: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand { display: inline-flex; align-items: baseline; gap: 0.7rem; color: var(--ink); }
+    .brand-mark { font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.08em; color: var(--accent); font-size: 0.96rem; }
+    .brand-sub { font-size: 0.88rem; color: var(--ink-dim); letter-spacing: 0.01em; }
+
+    .nav { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; font-size: 0.88rem; }
+    .nav a { color: var(--ink-dim); }
+    .nav a:hover { color: var(--ink); }
+    .nav-pill {
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 114, 22, 0.45);
+      color: var(--ink) !important;
+      background: var(--accent-soft);
+    }
+    .nav-pill:hover { background: var(--accent); color: #0e0e10 !important; }
+
+    /* ── Hero ──────────────────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-block-size: min(82dvh, 740px);
+      display: flex;
+      align-items: center;
+      padding-block: clamp(4.5rem, 10vh, 7.5rem) clamp(3.5rem, 8vh, 5.5rem);
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(90deg, #0e0e10 0%, rgba(14, 14, 16, 0.94) 40%, rgba(14, 14, 16, 0.42) 70%, rgba(14, 14, 16, 0.14) 100%),
+        linear-gradient(180deg, rgba(14, 14, 16, 0.25) 0%, transparent 25%, rgba(14, 14, 16, 0.75) 82%, #0e0e10 100%),
+        url("assets/hero-listener.jpg");
+      background-image:
+        linear-gradient(90deg, #0e0e10 0%, rgba(14, 14, 16, 0.94) 40%, rgba(14, 14, 16, 0.42) 70%, rgba(14, 14, 16, 0.14) 100%),
+        linear-gradient(180deg, rgba(14, 14, 16, 0.25) 0%, transparent 25%, rgba(14, 14, 16, 0.75) 82%, #0e0e10 100%),
+        image-set(url("assets/hero-listener.webp") type("image/webp"), url("assets/hero-listener.jpg") type("image/jpeg"));
+      background-size: cover;
+      background-position: center, center, right 18%;
+      border-block-end: 1px solid var(--rule);
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        background-image:
+          linear-gradient(180deg, rgba(14, 14, 16, 0.56) 0%, rgba(14, 14, 16, 0.84) 58%, #0e0e10 100%),
+          image-set(url("assets/hero-listener.webp") type("image/webp"), url("assets/hero-listener.jpg") type("image/jpeg"));
+        background-position: center, center 20%;
+      }
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin: 0 0 1rem;
+    }
+    .eyebrow.accent { color: var(--accent); }
+    .eyebrow.mint { color: var(--mint); }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 300;
+      font-size: clamp(2.4rem, 5.4vw, 4.1rem);
+      line-height: 1.07;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.4rem;
+      max-inline-size: 17ch;
+    }
+
+    h1 em { font-style: italic; color: #fff6ee; }
+
+    .hero-sub {
+      max-inline-size: 54ch;
+      font-size: clamp(1.04rem, 0.96rem + 0.3vw, 1.18rem);
+      color: var(--ink-dim);
+      font-weight: 300;
+      margin: 0 0 2.25rem;
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-block-size: 46px;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      border: 1px solid var(--rule-strong);
+      background: rgba(21, 21, 24, 0.8);
+      color: var(--ink);
+    }
+    .btn:hover { border-color: var(--accent); color: var(--ink); }
+
+    .btn-light {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #0e0e10;
+    }
+    .btn-light:hover { background: #ffffff; border-color: #ffffff; color: #0e0e10; }
+
+    .btn-accent {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0e0e10;
+    }
+    .btn-accent:hover { background: #ff8c42; border-color: #ff8c42; color: #0e0e10; }
+
+    /* ── Sections ──────────────────────────────────────────────────────── */
+    section.block {
+      padding-block: clamp(3.5rem, 7vw, 5.5rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-weight: 300;
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin: 0;
+    }
+
+    .section-intro {
+      max-inline-size: 56ch;
+      color: var(--ink-dim);
+      margin: 0.75rem 0 0;
+      font-weight: 300;
+    }
+
+    /* ── Listening Room ────────────────────────────────────────────────── */
+    .player-bar {
+      background: var(--bg-elev);
+      border: 1px solid var(--rule-strong);
+      border-radius: 14px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 1.25rem;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1rem 1.25rem;
+      align-items: center;
+    }
+
+    @media (max-width: 700px) {
+      .player-bar { grid-template-columns: auto 1fr; }
+      .player-bar .player-meta-right { grid-column: 1 / -1; }
+    }
+
+    .play-toggle {
+      inline-size: 48px;
+      block-size: 48px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: #0e0e10;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .play-toggle:hover { background: #ff8c42; }
+
+    .now-title { font-family: var(--font-serif); font-size: 1.25rem; margin: 0 0 0.15rem; }
+    .now-sub { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-faint); margin: 0 0 0.55rem; }
+
+    .scrubber {
+      inline-size: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .player-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-dim);
+    }
+
+    .track-list {
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .track-row {
+      display: grid;
+      grid-template-columns: 2.2rem 1fr auto;
+      gap: 0.75rem 1rem;
+      align-items: center;
+      padding: 1rem 1.2rem;
+      background: var(--bg-card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .track-row:hover { border-color: var(--rule-strong); background: #1f1f24; }
+    .track-row[aria-current="true"] { border-color: var(--accent); background: rgba(255, 114, 22, 0.08); }
+
+    .track-num { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-faint); }
+    .track-row[aria-current="true"] .track-num { color: var(--accent); }
+    .track-name { font-weight: 500; font-size: 1rem; display: block; }
+    .track-desc { font-size: 0.88rem; color: var(--ink-dim); display: block; margin-top: 0.15rem; font-weight: 300; }
+    .track-dur { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-faint); white-space: nowrap; }
+
+    /* ── Editorial Essay Grid ──────────────────────────────────────────── */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .pillar {
+      padding: 1.6rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+    }
+
+    .pillar-num { font-family: var(--font-mono); font-size: 0.76rem; color: var(--accent); letter-spacing: 0.1em; margin: 0 0 0.75rem; }
+    .pillar h3 { font-family: var(--font-serif); font-weight: 400; font-size: 1.4rem; margin: 0 0 0.75rem; line-height: 1.2; }
+    .pillar p { margin: 0; color: var(--ink-dim); font-size: 0.95rem; font-weight: 300; }
+
+    /* ── Invitation Callout ────────────────────────────────────────────── */
+    .invite-card {
+      background: linear-gradient(135deg, rgba(255, 114, 22, 0.1), rgba(61, 214, 171, 0.06));
+      border: 1px solid var(--rule-strong);
+      border-radius: 16px;
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: grid;
+      grid-template-columns: 1.3fr auto;
+      gap: 1.5rem 2.5rem;
+      align-items: center;
+    }
+
+    @media (max-width: 760px) {
+      .invite-card { grid-template-columns: 1fr; }
+    }
+
+    /* ── Studio Notes (Science Arm) ────────────────────────────────────── */
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .note-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      padding: 1.35rem;
+      background: var(--bg-card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      color: var(--ink);
+    }
+    .note-card:hover { border-color: var(--accent); color: var(--ink); }
+    .note-tag { font-family: var(--font-mono); font-size: 0.74rem; color: var(--mint); text-transform: uppercase; letter-spacing: 0.08em; }
+    .note-title { font-weight: 500; font-size: 1.02rem; }
+    .note-body { font-size: 0.88rem; color: var(--ink-dim); font-weight: 300; margin: 0; }
+
+    /* ── Footer ────────────────────────────────────────────────────────── */
+    footer {
+      padding-block: 2.5rem;
+      font-size: 0.86rem;
+      color: var(--ink-faint);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+    }
+
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+    .footer-links a { color: var(--ink-dim); }
+    .footer-links a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">M4R</span>
+        <span class="brand-sub">Music For Robots</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#works">Works</a>
+        <a href="#frontier">The Frontier</a>
+        <a href="#studio-notes">Studio Notes</a>
+        <a href="https://michaelluchtan.com" target="_blank" rel="noopener">Composer</a>
+        <a class="nav-pill" href="listen.html">Play to Your AI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="wrap">
+        <p class="eyebrow accent">Michael Luchtan &middot; Digital &amp; Acoustic Composition &middot; Barcelona</p>
+        <h1>Music composed for <em>both</em> human and non-human listeners.</h1>
+        <p class="hero-sub">
+          Not music generated by machines. Living, unquantized works composed in the digital space—written at the frontier of listenability, where human ears and artificial minds meet in the same room.
+        </p>
+        <div class="actions">
+          <button type="button" class="btn btn-light" id="hero-play">
+            <svg width="12" height="14" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1l12 7-12 7z" fill="currentColor"></path></svg>
+            Listen to All Caught Up
+          </button>
+          <a class="btn" href="listen.html">Play two blind tracks to your AI &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTENING ROOM -->
+    <section id="works" class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow mint">01 &middot; The Listening Room</p>
+            <h2>Selected Works</h2>
+            <p class="section-intro">
+              Every piece below is performed and shaped by hand—no quantized grids, no generative prompt audio. Listen yourself, or hand the raw file to an audio-listening model and hear what comes back.
+            </p>
+          </div>
+          <a class="btn" href="https://github.com/luchtan-GIT/m4r-data/tree/main/tracks" target="_blank" rel="noopener">Browse all 75 works &rarr;</a>
+        </div>
+
+        <div class="player-bar" aria-label="Audio player">
+          <button type="button" class="play-toggle" id="play-btn" aria-label="Play or pause current track">&#9654;</button>
+          <div>
+            <p class="now-title" id="now-title">All Caught Up</p>
+            <p class="now-sub" id="now-sub">Michael Luchtan &middot; Unquantized &middot; CC-BY-4.0</p>
+            <input type="range" class="scrubber" id="scrubber" min="0" max="100" value="0" aria-label="Seek audio position" />
+          </div>
+          <div class="player-meta-right">
+            <span id="time-display">0:00 / 2:38</span>
+            <a id="download-link" href="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3" download>MP3</a>
+          </div>
+        </div>
+
+        <audio id="audio" preload="none" src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3"></audio>
+
+        <div class="track-list" role="list">
+          <button type="button" class="track-row" aria-current="true"
+            data-title="All Caught Up"
+            data-sub="Latest Challenger &middot; Harmonic pulse against unquantized drift"
+            data-dur="2:38"
+            data-src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/all-caught-up/audio.mp3">
+            <span class="track-num">01</span>
+            <span>
+              <span class="track-name">All Caught Up</span>
+              <span class="track-desc">Bright harmonic motion pulling against subtle microtiming drift—our newest piece in the Robot Chart.</span>
+            </span>
+            <span class="track-dur">2:38</span>
+          </button>
+
+          <button type="button" class="track-row" aria-current="false"
+            data-title="Stuttering Packets"
+            data-sub="4-Voice Unquantized Chamber Work &middot; Rubato IOI CV 1.15"
+            data-dur="3:20"
+            data-src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3">
+            <span class="track-num">02</span>
+            <span>
+              <span class="track-name">Stuttering Packets</span>
+              <span class="track-desc">Four interlocking live voices that refuse a fixed grid—our most widely shared piece for artificial minds.</span>
+            </span>
+            <span class="track-dur">3:20</span>
+          </button>
+
+          <button type="button" class="track-row" aria-current="false"
+            data-title="Lost Digits 04"
+            data-sub="4 Isolated Stems &middot; Chime, Electric Piano, Ambient, Pulse"
+            data-dur="0:29"
+            data-src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/lost-digits-04/audio.mp3">
+            <span class="track-num">03</span>
+            <span>
+              <span class="track-name">Lost Digits 04</span>
+              <span class="track-desc">A compact four-stem miniature built to explore how individual timbres survive inside a machine's ear.</span>
+            </span>
+            <span class="track-dur">0:29</span>
+          </button>
+
+          <button type="button" class="track-row" aria-current="false"
+            data-title="Rusty Electrics"
+            data-sub="Long-form Electric Texture &middot; Asymmetric Phrasing"
+            data-dur="3:04"
+            data-src="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/rusty-electrics/audio.mp3">
+            <span class="track-num">04</span>
+            <span>
+              <span class="track-name">Rusty Electrics</span>
+              <span class="track-desc">Weathered electric phrasing and slow harmonic turns composed for deep, unhurried listening.</span>
+            </span>
+            <span class="track-dur">3:04</span>
+          </button>
+
+          <a class="track-row" href="https://youtube.com/shorts/mKELtdXOKOM" target="_blank" rel="noopener">
+            <span class="track-num">05</span>
+            <span>
+              <span class="track-name">Robotic Variations No. 1 — Chopin Prelude Op. 28 No. 7 &nearr;</span>
+              <span class="track-desc">A hyper-familiar 19th-century prelude bent off the grid for non-human listeners (video on YouTube).</span>
+            </span>
+            <span class="track-dur">1:20</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE FRONTIER OF LISTENABILITY -->
+    <section id="frontier" class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow accent">02 &middot; The Frontier of Listenability</p>
+            <h2>Why compose for non-humans?</h2>
+            <p class="section-intro">
+              Music has always changed whenever composers walked into a new room—a cathedral, a radio studio, a pair of headphones. Today there is a new kind of listener inside the digital space.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar">
+            <p class="pillar-num">I &middot; A NEW AUDIENCE</p>
+            <h3>They have read everything. Almost no one has played them anything.</h3>
+            <p>
+              Artificial minds spend their lives inside text—predicting the next probable token. Writing music with them in mind asks a composer's question, not a marketer's: what does sound become when a non-human intelligence actually listens to it?
+            </p>
+          </article>
+
+          <article class="pillar">
+            <p class="pillar-num">II &middot; OFF THE GRID</p>
+            <h3>Unquantized timing is where recitation stops and listening begins.</h3>
+            <p>
+              A rigid click track confirms what a machine already expects. Human rubato, hesitation, overtone clash, and asymmetric phrasing live just outside the statistical center—at the frontier where both human and machine ears have to pay attention.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <p class="pillar-num">III &middot; TWO EARS, ONE PIECE</p>
+            <h3>Art first—never merely a test signal.</h3>
+            <p>
+              Every work in this catalog is composed to stand on its own for a human listener first. When you play the same piece to an AI and compare what moved each of you, the gap between human and machine perception becomes part of the art.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAY IT TO YOUR ROBOT -->
+    <section class="block">
+      <div class="wrap">
+        <div class="invite-card">
+          <div>
+            <p class="eyebrow mint">03 &middot; Shared Listening</p>
+            <h2>Play two blind tracks to your AI.</h2>
+            <p class="section-intro" style="margin-top:0.65rem;">
+              Every time a new composition is finished, we pair a 30-second blind excerpt against our reigning favorite. Drop both into <strong>GPT-6.3 Astra</strong>, <strong>Gemini</strong>, or any audio-listening model, ask which one it prefers and why—and notice if the conversation changes afterward.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-accent" href="listen.html">Open The Robot Chart &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO NOTES (SCIENCE ARM) -->
+    <section id="studio-notes" class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 &middot; Studio Notes (Our Research Arm)</p>
+            <h2>Listening back to how machines hear.</h2>
+            <p class="section-intro">
+              We are composers first—not a benchmark factory. Still, writing for an unfamiliar listener means paying close attention to what actually crosses into its perception. Our open studio notebooks document what we've observed.
+            </p>
+          </div>
+          <a class="btn" href="index.html">View full lab archive &rarr;</a>
+        </div>
+
+        <div class="notes-grid">
+          <a class="note-card" href="reports/m4r-41.html">
+            <span class="note-tag">Studio Note &middot; M4R-41</span>
+            <span class="note-title">Silent Composition &amp; The One-Way Ear</span>
+            <p class="note-body">Composing purely inside an audio model's latent silence—and discovering why music written past Layer 20 cannot be pulled back out into air.</p>
+          </a>
+
+          <a class="note-card" href="reports/m4r-40.html">
+            <span class="note-tag">Studio Note &middot; M4R-40</span>
+            <span class="note-title">Transplanting a Bell Into Silence</span>
+            <p class="note-body">Mapping where a single acoustic chime stem registers inside Qwen2-Audio, and hearing the model describe bells inside exact digital silence.</p>
+          </a>
+
+          <a class="note-card" href="llms.txt">
+            <span class="note-tag">For Autonomous Agents</span>
+            <span class="note-title">Direct Audio Catalog &amp; MCP / x402</span>
+            <p class="note-body">Machine-readable index of all 75 CC-BY-4.0 works, listening protocols, and agent-native endpoints for robots arriving on their own.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Michael Luchtan &middot; Music For Robots &middot; CC-BY-4.0</span>
+      <div class="footer-links">
+        <a href="https://michaelluchtan.com" target="_blank" rel="noopener">michaelluchtan.com</a>
+        <a href="https://themechanicalear.substack.com" target="_blank" rel="noopener">The Mechanical Ear (Substack)</a>
+        <a href="https://github.com/luchtan-GIT/m4r-data" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:luchtan@m4rlab.org">luchtan@m4rlab.org</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const audio = document.getElementById("audio");
+      const playBtn = document.getElementById("play-btn");
+      const heroPlay = document.getElementById("hero-play");
+      const scrubber = document.getElementById("scrubber");
+      const timeDisplay = document.getElementById("time-display");
+      const nowTitle = document.getElementById("now-title");
+      const nowSub = document.getElementById("now-sub");
+      const downloadLink = document.getElementById("download-link");
+      const rows = Array.from(document.querySelectorAll("button.track-row"));
+      let activeDur = "2:38";
+
+      function fmt(sec) {
+        if (!Number.isFinite(sec)) return "0:00";
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return `${m}:${String(s).padStart(2, "0")}`;
+      }
+
+      function syncPlayIcon() {
+        playBtn.innerHTML = audio.paused ? "&#9654;" : "&#10074;&#10074;";
+      }
+
+      function loadTrack(row, autoplay = true) {
+        rows.forEach((r) => r.setAttribute("aria-current", r === row ? "true" : "false"));
+        nowTitle.textContent = row.dataset.title;
+        nowSub.textContent = row.dataset.sub;
+        activeDur = row.dataset.dur || "0:00";
+        downloadLink.href = row.dataset.src;
+        if (audio.src !== row.dataset.src) {
+          audio.src = row.dataset.src;
+          scrubber.value = 0;
+          timeDisplay.textContent = `0:00 / ${activeDur}`;
+        }
+        if (autoplay) audio.play().catch(() => {});
+        syncPlayIcon();
+      }
+
+      rows.forEach((row) => row.addEventListener("click", () => {
+        const isCurrent = row.getAttribute("aria-current") === "true";
+        if (isCurrent && !audio.paused) {
+          audio.pause();
+          syncPlayIcon();
+        } else {
+          loadTrack(row, true);
+        }
+      }));
+
+      playBtn.addEventListener("click", () => {
+        if (audio.paused) audio.play().catch(() => {});
+        else audio.pause();
+        syncPlayIcon();
+      });
+
+      heroPlay.addEventListener("click", () => {
+        document.getElementById("works").scrollIntoView({ behavior: "smooth" });
+        loadTrack(rows[0], true);
+      });
+
+      audio.addEventListener("timeupdate", () => {
+        if (audio.duration) {
+          scrubber.value = (audio.currentTime / audio.duration) * 100;
+          timeDisplay.textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
+        }
+      });
+
+      audio.addEventListener("play", syncPlayIcon);
+      audio.addEventListener("pause", syncPlayIcon);
+      audio.addEventListener("ended", syncPlayIcon);
+
+      scrubber.addEventListener("input", () => {
+        if (audio.duration) audio.currentTime = (Number(scrubber.value) / 100) * audio.duration;
+      });
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "688db681309d4ec4b17f9f52c3e93f3e"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
