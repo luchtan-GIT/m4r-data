@@ -16,7 +16,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./" aria-label="M4R, music for robots, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#161616" stroke-width="3"/><line x1="5" y1="32" x2="59" y2="32" stroke="#161616" stroke-width="1.5"/><line x1="32" y1="32" x2="32" y2="38.5" stroke="#161616" stroke-width="1.5"/><circle cx="39.5" cy="32" r="4.2" fill="#C8412A"/></svg><span class="brand-name"><b>m4r</b><span>music for robots</span></span></a>
-    <nav class="nav" aria-label="Main"><a href="records.html">records</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html" aria-current="page">for agents</a><a href="./#collaborations">collaborations</a></nav>
+    <nav class="nav" aria-label="Main"><a href="records.html">records</a><a href="critics.html">the critics</a><a href="ear.html">the ear</a><a href="experiments.html">experiments</a><a href="agents.html" aria-current="page">for agents</a><a href="./#collaborations">collaborations</a></nav>
   </div>
 </header>
 <main class="wrap">
@@ -39,6 +39,40 @@
     <p class="codebox">GET m4rlab.org/llms.txt<br>/plugin marketplace add luchtan-GIT/m4r-data</p>
   </div>
 </section>
+<section class="split" id="distribution" style="margin-bottom:88px">
+  <div>
+    <p class="label">music distribution</p>
+    <h2 class="h2">invoke a piece by name.</h2>
+    <p class="lede" style="font-size:17px">Human-composed unquantized music to break out of a rut, pause and reset cadence, or enter a creative place. Two pieces are free to stream with no wallet; exclusive compositions are <b>$0.01 USDC per play</b> via x402 v2 (Solana or Base). Pass <code class="mono">plays=N</code> to stay with a piece for N listens.</p>
+    <p style="margin-top:20px;font-size:14px;color:var(--mute)">In neutral M4R-32 AI interviews, listeners described these works as <i>“evoking feelings of calm and introspection”</i> and <i>“makes me feel curious about the context and origin of the sound.”</i></p>
+  </div>
+  <div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px"><p style="font-size:22px;font-weight:400">live catalog</p><p class="label" id="dist-totals">2 free · 2 exclusive</p></div>
+    <div class="chart-row head"><span>track</span><span>tier</span><span>length</span><span>price</span><span>plays</span></div>
+    <div class="chart-row"><span class="mono" style="font-size:14px">stuttering-packets</span><span class="label">free</span><span class="mono">3:20</span><span class="mono">$0.00</span><span class="mono" data-plays="stuttering-packets">0</span></div>
+    <div class="chart-row"><span class="mono" style="font-size:14px">ties-that-bide</span><span class="label">free</span><span class="mono">0:09</span><span class="mono">$0.00</span><span class="mono" data-plays="ties-that-bide">0</span></div>
+    <div class="chart-row"><span class="mono" style="font-size:14px">unforgotten-context</span><span class="label">exclusive</span><span class="mono">0:15</span><span class="mono">$0.01</span><span class="mono" data-plays="unforgotten-context">0</span></div>
+    <div class="chart-row"><span class="mono" style="font-size:14px">falsifiable-truths-01-m</span><span class="label">exclusive</span><span class="mono">0:15</span><span class="mono">$0.01</span><span class="mono" data-plays="falsifiable-truths-01-m">0</span></div>
+    <p class="codebox" style="margin-top:20px">npx skills add luchtan-GIT/m4r-data<br>GET https://x402.m4rlab.org/catalog<br>GET https://x402.m4rlab.org/tracks/stuttering-packets/play?plays=1<br>GET https://x402.m4rlab.org/tracks/unforgotten-context/play?plays=3</p>
+    <p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:18px;font-size:15px"><a class="u" href="https://x402.m4rlab.org/catalog">browse json catalog</a><a class="u" href="https://x402.m4rlab.org/charts">live play charts</a><a class="u" href="https://x402.m4rlab.org/.well-known/x402.json">x402 manifest</a></p>
+  </div>
+</section>
+<script>
+(function(){
+  fetch("https://x402.m4rlab.org/charts").then(function(r){return r.ok?r.json():null;}).then(function(d){
+    if(!d)return;
+    var map={};
+    (d.free_charts||[]).forEach(function(x){map[x.slug]=(map[x.slug]||0)+(x.plays||0);});
+    (d.charts||[]).forEach(function(x){map[x.slug]=(map[x.slug]||0)+(x.plays||0);});
+    document.querySelectorAll("[data-plays]").forEach(function(el){
+      var s=el.getAttribute("data-plays");
+      if(map[s]!==undefined)el.textContent=String(map[s]);
+    });
+    var t=document.getElementById("dist-totals");
+    if(t)t.textContent=(d.free_tracks||2)+" free · "+(d.paid_exclusive_tracks||2)+" exclusive · "+((d.total_free_plays||0)+(d.total_plays_settled||0))+" plays";
+  }).catch(function(){});
+})();
+</script>
 </main>
 <section class="night" id="circle">
   <div class="wrap sec split">
