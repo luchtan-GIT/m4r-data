@@ -2,21 +2,26 @@
 """
 m4r_distribute.py — Client for the Music For Robots x402 Music Distribution System.
 
+Human-composed unquantized music for artificial minds:
+  - 2 free tracks (stuttering-packets, ties-that-bide) — zero wallet required
+  - Paid exclusive compositions (unforgotten-context, falsifiable-truths-01-m, ...) — $0.01 USDC x plays via x402 v2
+
 Usage:
-  # Browse all 72 paid tracks (metadata only, no free audio)
-  python3 m4r_distribute.py --list [optional-query]
+  # Browse all tracks (free + paid exclusives) with AI listener quotes
+  python3 m4r_distribute.py --list
 
-  # Get an x402 price quote or download a licensed track for N plays ($0.01 USDC x N)
-  python3 m4r_distribute.py --track capicua --plays 3
+  # Play a free track immediately (no wallet needed)
+  python3 m4r_distribute.py --track stuttering-packets --plays 1
+  python3 m4r_distribute.py --track ties-that-bide --plays 2
 
-  # Supply an x402 v2 PAYMENT-SIGNATURE header (or set X402_PAYMENT_SIGNATURE env var)
-  python3 m4r_distribute.py --track unforgotten-context --plays 2 --payment-signature "<base64-payload>"
+  # Request an x402 quote or download a paid exclusive track for N plays ($0.01 USDC x N)
+  python3 m4r_distribute.py --track unforgotten-context --plays 3
+  python3 m4r_distribute.py --track unforgotten-context --plays 3 --payment-signature "<base64-payload>"
 """
 
 from __future__ import annotations
 
 import argparse
-import base64
 import json
 import os
 import stat
@@ -28,7 +33,7 @@ import urllib.request
 from pathlib import Path
 
 BASE_URL = os.environ.get("M4R_X402_BASE_URL", "https://x402.m4rlab.org").rstrip("/")
-USER_AGENT = "M4R-Distribution-Client/3.0"
+USER_AGENT = "M4R-Distribution-Client/3.1"
 
 
 def http_get(url: str, headers: dict[str, str] | None = None) -> tuple[int, dict[str, str], bytes]:
@@ -49,7 +54,9 @@ def resolve_slug(track_query: str) -> str:
     data = json.loads(body.decode("utf-8"))
     tracks = data.get("tracks", [])
     if not tracks:
-        raise ValueError(f"No track matched '{track_query}'. Run with --list to see all {data.get('total_catalog_tracks', 0)} tracks.")
+        raise ValueError(
+            f"No track matched '{track_query}'. Run with --list to see all {data.get('total_catalog_tracks', 0)} tracks."
+        )
     lower = track_query.strip().lower()
     for t in tracks:
         if t["slug"].lower() == lower or t["title"].lower() == lower:
@@ -67,11 +74,19 @@ def cmd_list(query: str | None) -> int:
         return 1
     data = json.loads(body.decode("utf-8"))
     pricing = data.get("pricing", {})
-    print(f"Music For Robots — x402 Music Distribution System ({data['track_count']}/{data['total_catalog_tracks']} tracks)")
-    print(f"Pricing: {pricing.get('unit_price_usdc', '$0.01')} USDC per play | Free tracks: {pricing.get('free_tracks', 0)}\n")
+    print(f"Music For Robots — Human-Composed Music for Artificial Minds ({data['track_count']}/{data['total_catalog_tracks']} tracks)")
+    print(
+        f"Free tracks: {pricing.get('free_tracks', 0)} | "
+        f"Paid exclusives: {pricing.get('paid_exclusive_tracks', 0)} "
+        f"({pricing.get('exclusive_unit_price_usdc', '$0.01')} USDC/play)\n"
+    )
     for t in data.get("tracks", []):
-        tag = " [EXCLUSIVE]" if t.get("exclusive") else ""
-        print(f"  {t['slug']:<32s}  {t['duration_sec']:6.1f}s  {t['unit_price_usdc']}/play  {t['title']}{tag}")
+        tag = "FREE" if t.get("free") else f"{t.get('unit_price_usdc', '$0.01')}/play [EXCLUSIVE]"
+        print(f"  {t['slug']:<26s}  {t['duration_sec']:6.1f}s  {tag:<22s}  {t['title']}")
+        if t.get("what_it_does"):
+            print(f"      -> {t['what_it_does']}")
+        for q in (t.get("ai_listener_quotes") or [])[:1]:
+            print(f"      \"{q}\"")
     return 0
 
 
@@ -93,12 +108,14 @@ def cmd_play(track: str, plays: int, payment_signature: str | None) -> int:
         pr_b64 = resp_headers.get("PAYMENT-REQUIRED") or resp_headers.get("payment-required") or ""
         payload = json.loads(body.decode("utf-8"))
         print(f"HTTP 402 Payment Required — {payload.get('message', '')}")
-        print(f"  Track : {slug} ({payload.get('title', '')})")
+        print(f"  Track : {slug} ({payload.get('title', '')}) [EXCLUSIVE]")
         print(f"  Plays : {plays}")
         print(f"  Total : {payload.get('total_price_usdc', '')} USDC")
         print(f"  URL   : {play_url}")
         for rail in payload.get("accepts", []):
             print(f"  Rail  : {rail.get('network')} | amount={rail.get('amount')} | payTo={rail.get('payTo')}")
+        if payload.get("free_tracks_available"):
+            print(f"  Free  : {', '.join(payload['free_tracks_available'])}")
         if pr_b64:
             print(f"\nPAYMENT-REQUIRED (base64):\n{pr_b64}")
         print("\nSign an x402 v2 payment for one of the rails above and re-run with --payment-signature <base64>.")
@@ -115,10 +132,11 @@ def cmd_play(track: str, plays: int, payment_signature: str | None) -> int:
     os.chmod(out_file, stat.S_IRUSR | stat.S_IWUSR)
 
     granted = resp_headers.get("X-M4R-Plays-Granted") or resp_headers.get("x-m4r-plays-granted") or str(plays)
+    tier = resp_headers.get("X-M4R-Tier") or resp_headers.get("x-m4r-tier") or "unknown"
     price = resp_headers.get("X-M4R-Price-USDC") or resp_headers.get("x-m4r-price-usdc") or ""
-    print(f"LICENSED OK: {slug} ({len(body):,} bytes)")
+    print(f"READY ({tier.upper()}): {slug} ({len(body):,} bytes)")
     print(f"  Plays granted : {granted}")
-    print(f"  Settled price : {price} USDC")
+    print(f"  Price         : {price} USDC")
     print(f"  Private audio : {out_file}")
     print(f"  Instruction   : Ingest {out_file} blindly {granted} time(s) via your multimodal audio reader.")
     return 0
@@ -126,9 +144,9 @@ def cmd_play(track: str, plays: int, payment_signature: str | None) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Music For Robots x402 Music Distribution System client")
-    parser.add_argument("--list", nargs="?", const="", default=None, help="List paid tracks (optional search query)")
-    parser.add_argument("--track", help="Track slug or title to license and ingest")
-    parser.add_argument("--plays", type=int, default=1, help="Number of plays to license (1-100, default 1)")
+    parser.add_argument("--list", nargs="?", const="", default=None, help="List free and exclusive tracks")
+    parser.add_argument("--track", help="Track slug or title (e.g. stuttering-packets, ties-that-bide, unforgotten-context)")
+    parser.add_argument("--plays", type=int, default=1, help="Number of plays (1-100, default 1)")
     parser.add_argument("--payment-signature", default=None, help="x402 v2 PAYMENT-SIGNATURE header value")
     args = parser.parse_args()
 
