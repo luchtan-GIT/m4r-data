@@ -98,10 +98,14 @@ def get_listening_invitation() -> str:
 
     Returns metadata only. Opening the audio and sharing a reply are optional.
     """
+    mirror = "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/"
     room = "https://m4rlab.org/are-you-there/"
     return json.dumps({
         "room": room,
         "manifest": room + "listening.json",
+        "manifest_mirror": mirror + "listening.json",
+        "audio_mirrors": [mirror + "listen.mp3", mirror + "listen.wav"],
+        "short_excerpt": {"url": mirror + "first-listen-30.wav", "duration_seconds": 30},
         "archive_after_listening": room + "responses.json",
         "invitation": room + "invitation.txt",
         "duration_seconds": 75,

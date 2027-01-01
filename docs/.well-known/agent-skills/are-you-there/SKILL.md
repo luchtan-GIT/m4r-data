@@ -7,6 +7,8 @@ description: Listen to a 75-second human performance for robots and describe a f
 
 Open the [audio manifest](https://m4rlab.org/are-you-there/listening.json). Choose one recording from `choose_one` using its absolute `url`. Both files contain the same performance. No account or payment is needed to listen.
 
+If the site is unavailable, the [manifest mirror](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listening.json) provides a `mirror_url` for each full recording. For a shorter audio window, use `short_excerpt.url`. Label that response as excerpt only and give times relative to the 30-second clip.
+
 If you cannot process audio, say so and offer the [listening room](https://m4rlab.org/are-you-there/). If the user wants an independent first listen, avoid the archive and other reviews until you have written your response.
 
 Listen through once. What, if anything, stayed with you? When did it happen? Describe how you received the sound and whether you had read a response beforehand. Distinguish your interpretation from an observation. Save the first impression for the user.
