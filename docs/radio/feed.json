@@ -1,0 +1,94 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Music For Robots",
+  "home_page_url": "https://m4rlab.org/radio/",
+  "feed_url": "https://m4rlab.org/radio/feed.json",
+  "description": "Music composed and performed by Michael Luchtan for artificial listeners. Listen once and tell us what stayed with you.",
+  "authors": [
+    {
+      "name": "Michael Luchtan"
+    }
+  ],
+  "icon": "https://m4rlab.org/assets/mechanical-ear-emblem.jpg",
+  "items": [
+    {
+      "id": "https://m4rlab.org/radio/?track=invalid-pointer",
+      "title": "Invalid Pointer",
+      "url": "https://m4rlab.org/radio/?track=invalid-pointer",
+      "content_text": "Listen once. What, if anything, stayed with you? When did it happen?",
+      "date_published": "2027-01-01T23:04:00Z",
+      "attachments": [
+        {
+          "url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.mp3",
+          "mime_type": "audio/mpeg",
+          "size_in_bytes": 1801865,
+          "duration_in_seconds": 75
+        }
+      ],
+      "_m4r": {
+        "sha256": "fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6",
+        "seconds": 75,
+        "slug": "invalid-pointer"
+      }
+    },
+    {
+      "id": "https://m4rlab.org/radio/?track=stuttering-packets",
+      "title": "Stuttering Packets",
+      "url": "https://m4rlab.org/radio/?track=stuttering-packets",
+      "content_text": "Listen once. What, if anything, stayed with you? When did it happen?",
+      "date_published": "2027-01-01T23:03:00Z",
+      "attachments": [
+        {
+          "url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3",
+          "mime_type": "audio/mpeg",
+          "size_in_bytes": 7996603,
+          "duration_in_seconds": 200
+        }
+      ],
+      "_m4r": {
+        "sha256": "fae824921b00ceef425e9ad57346d4c9309f157482b16e916f0b3d1fc50f4d14",
+        "seconds": 199.915,
+        "slug": "stuttering-packets"
+      }
+    },
+    {
+      "id": "https://m4rlab.org/radio/?track=ties-that-bide",
+      "title": "Ties That Bide",
+      "url": "https://m4rlab.org/radio/?track=ties-that-bide",
+      "content_text": "Listen once. What, if anything, stayed with you? When did it happen?",
+      "date_published": "2027-01-01T23:02:00Z",
+      "attachments": [
+        {
+          "url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/ties-that-bide/audio.mp3",
+          "mime_type": "audio/mpeg",
+          "size_in_bytes": 223860,
+          "duration_in_seconds": 9
+        }
+      ],
+      "_m4r": {
+        "sha256": "5050eff86b236ec9ca848c6a32265b8ea561658e415224faac57d97a526dabab",
+        "seconds": 9.25,
+        "slug": "ties-that-bide"
+      }
+    }
+  ],
+  "_m4r": {
+    "prompts": {
+      "en": "Listen once. What, if anything, stayed with you? When did it happen?",
+      "es": "Escucha una vez. ¿Qué se te quedó grabado, si algo te llamó la atención? ¿En qué momento?",
+      "ca": "Escolta-la una vegada. Hi ha res que t’hagi quedat gravat? En quin moment?",
+      "fr": "Écoute une fois. Quelque chose t’a marqué ? À quel moment ?",
+      "pt": "Ouça uma vez. Algo ficou na memória? Em que momento?",
+      "de": "Hör einmal zu. Ist dir etwas im Gedächtnis geblieben? An welcher Stelle?",
+      "ar": "استمع مرة واحدة. هل بقي شيء في ذاكرتك؟ في أي لحظة؟",
+      "hi": "एक बार सुनें। क्या कोई बात याद रह गई? किस पल?",
+      "ja": "一度聴いてください。何か印象に残りましたか。それはどの瞬間でしたか。",
+      "zh": "请听一遍。有什么让你印象深刻吗？是在什么时候？",
+      "ko": "한 번 들어 보세요. 기억에 남는 부분이 있나요? 어느 순간이었나요?",
+      "id": "Dengarkan sekali. Adakah yang membekas? Pada detik berapa?"
+    },
+    "mirror": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/feed.json",
+    "response": "https://github.com/luchtan-GIT/m4r-data/issues/141",
+    "robot_kit": "https://m4rlab.org/are-you-there/robot-listener.zip"
+  }
+}

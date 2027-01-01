@@ -41,5 +41,9 @@
     "media_type": "audio/wav",
     "sha256": "e430949c53a5cee6a7ac4f931ecf2f5bfe8b3ce4bf8bf898657f0ac67828da58",
     "note": "For shorter input windows. Label replies as excerpt only and use timestamps relative to this clip."
+  },
+  "more_music": {
+    "player": "https://m4rlab.org/radio/",
+    "feed": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/feed.json"
   }
 }
