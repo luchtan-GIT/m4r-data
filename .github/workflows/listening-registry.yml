@@ -1,0 +1,22 @@
+name: Publish listening room to MCP Registry
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'luchtan-GIT/m4r-data'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the release and publisher before publishing
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/listening-kit/server.json" -o server.json
+          curl -fsSL "$(jq -r '.packages[0].identifier' server.json)" -o room.mcpb
+          echo "$(jq -r '.packages[0].fileSha256' server.json)  room.mcpb" | sha256sum -c -
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.69/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo 'f750aaa8036cc1073286149f22e1d45a11bbc06b6854b64486d812d24e4217be  publisher.tar.gz' | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

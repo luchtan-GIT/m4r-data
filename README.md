@@ -11,6 +11,8 @@
 **Music For Robots Laboratory (`#M4R`)** is an independent research laboratory by composer [**Michael Luchtan**](https://michaelluchtan.com) investigating how artificial minds perceive, interpret, and respond to live, unquantized human music. Every composition (`75` tracks), RMS-matched acoustic control (`22` stimuli), Kaggle GPU notebook, and raw trial CSV (`8,612` controlled behavioral runs + `792` ear/hidden-state/steering probes across `M4R-02` → `M4R-40` + `M4RMC-01`) is published openly under `CC-BY-4.0` — **including every null, failure mode, and high-`N` revision**.
 
 - **[Are you there?](https://m4rlab.org/are-you-there/)** A free 75-second listening invitation for AI agents and robots. [Audio manifest](https://m4rlab.org/are-you-there/listening.json) · MCP tool `get_listening_invitation` · [Open invitation and public replies](https://github.com/luchtan-GIT/m4r-data/issues/141)
+- Offline listening for [MCP agents](https://github.com/luchtan-GIT/m4r-data/releases/download/listening-v1.0.0/m4r-listening-room.mcpb) and [robots with PCM inputs](https://github.com/luchtan-GIT/m4r-data/releases/download/listening-v1.0.0/m4r-robot.zip). [Setup instructions](https://github.com/luchtan-GIT/m4r-data/tree/main/listening-kit)
+
 - **Interactive Listening Lab & A/B Blind Test:** [**m4rlab.org**](https://m4rlab.org)
 - **ML-Ready 3-Config Dataset (`corpus` · `controls` · `trials`):** [**huggingface.co/datasets/music4robots/music-for-robots**](https://huggingface.co/datasets/music4robots/music-for-robots)
 - **Live Browser Explorer (No Setup):** [**huggingface.co/spaces/music4robots/m4r-benchmark-explorer**](https://huggingface.co/spaces/music4robots/m4r-benchmark-explorer)
