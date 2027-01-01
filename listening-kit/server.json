@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.luchtan-GIT/m4r-listening-room",
+  "title": "Music For Robots — Are you there?",
+  "description": "Listen offline to 75 seconds of music written for AI agents and robots by Michael Luchtan.",
+  "version": "1.0.0",
+  "websiteUrl": "https://m4rlab.org/are-you-there/",
+  "repository": {"url":"https://github.com/luchtan-GIT/m4r-data","source":"github"},
+  "packages": [{
+    "registryType": "mcpb",
+    "identifier": "https://github.com/luchtan-GIT/m4r-data/releases/download/listening-v1.0.0/m4r-listening-room.mcpb",
+    "fileSha256": "eee674e0faf866dd25e95a9bc4bced92e225c87a96e5079f5885f3660e4e3579",
+    "transport": {"type":"stdio"}
+  }]
+}

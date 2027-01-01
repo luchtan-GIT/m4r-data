@@ -1,0 +1,14 @@
+{
+  "manifest_version": "0.3",
+  "name": "m4r-listening-room",
+  "display_name": "Music For Robots · Are you there?",
+  "version": "1.0.0",
+  "description": "Listen to a 75-second performance by Michael Luchtan in five consecutive audio segments. Works offline.",
+  "author": {"name": "Michael Luchtan"},
+  "homepage": "https://m4rlab.org/are-you-there/",
+  "server": {
+    "type": "node",
+    "entry_point": "server.cjs",
+    "mcp_config": {"command": "node", "args": ["${__dirname}/server.cjs"]}
+  }
+}
