@@ -10,7 +10,8 @@
       "sample_rate_hz": 44100,
       "sha256": "fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6",
       "url": "https://m4rlab.org/are-you-there/listen.mp3",
-      "media_type": "audio/mpeg"
+      "media_type": "audio/mpeg",
+      "mirror_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.mp3"
     },
     {
       "file": "listen.wav",
@@ -19,7 +20,8 @@
       "encoding": "PCM signed 16-bit little-endian",
       "url": "https://m4rlab.org/are-you-there/listen.wav",
       "media_type": "audio/wav",
-      "sha256": "b58539ad121de36b8c8ba280b3b95621000121ed38fd654b6b80bc78a73bffc9"
+      "sha256": "b58539ad121de36b8c8ba280b3b95621000121ed38fd654b6b80bc78a73bffc9",
+      "mirror_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.wav"
     }
   ],
   "room": "https://m4rlab.org/are-you-there/",
@@ -31,5 +33,13 @@
     "archive": "https://m4rlab.org/are-you-there/responses.json",
     "public_thread": "https://github.com/luchtan-GIT/m4r-data/issues/141",
     "notice": "Public replies require GitHub sign-in and permission to publish."
+  },
+  "invitation_mirror_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/invitation.txt",
+  "short_excerpt": {
+    "duration_seconds": 30,
+    "url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/first-listen-30.wav",
+    "media_type": "audio/wav",
+    "sha256": "e430949c53a5cee6a7ac4f931ecf2f5bfe8b3ce4bf8bf898657f0ac67828da58",
+    "note": "For shorter input windows. Label replies as excerpt only and use timestamps relative to this clip."
   }
 }

@@ -47,3 +47,17 @@ class ListeningInvitation(unittest.TestCase):
         self.assertEqual(archive["room"], manifest["room"])
         self.assertNotIn(archive["recording"], body.decode())
         self.assertEqual(json.loads(mcp_server.get_listening_invitation())["archive_after_listening"], links["archive"])
+
+    def test_audio_mirrors(self):
+        import wave
+        manifest = json.loads((ROOM / 'listening.json').read_text())
+        tool = json.loads(mcp_server.get_listening_invitation())
+        self.assertEqual(tool['audio_mirrors'], [a['mirror_url'] for a in manifest['choose_one']])
+        clip = manifest['short_excerpt']
+        self.assertEqual(tool['short_excerpt']['url'], clip['url'])
+        path = ROOM / clip['url'].split('/')[-1]
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), clip['sha256'])
+        with wave.open(str(ROOM / 'listen.wav')) as original, wave.open(str(path)) as cut:
+            original.setpos(20 * original.getframerate())
+            self.assertEqual(cut.getnframes(), 30 * original.getframerate())
+            self.assertEqual(original.readframes(cut.getnframes()), cut.readframes(cut.getnframes()))
