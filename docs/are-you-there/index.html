@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are you there? · Music For Robots</title>
+<link rel="icon" href="mark.svg"><link rel="alternate" type="application/json" href="listening.json">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1120px);background:#efebe3;color:#161616;font:18px/1.5 "Trebuchet MS",sans-serif}
+header,footer,.row,.controls,.brand{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header,footer{padding:19px 0;border-bottom:1px solid}
+.brand{font:bold 20px Futura,sans-serif;gap:10px;color:inherit;text-decoration:none}
+a,summary{color:#254587;text-underline-offset:4px;cursor:pointer}
+small,.mono,time,nav{font:13px/1.5 Menlo,monospace}
+small{text-transform:uppercase;letter-spacing:.1em}
+h1{font:normal clamp(56px,10.6vw,134px)/1 Georgia,serif;letter-spacing:-.065em;margin:28px 0 16px}
+h1 span{color:#c8412a}
+p{margin:8px 0 20px}
+.intro{font-size:clamp(18px,2vw,24px)}
+.player{border-block:1px solid;padding:18px 0}
+.controls{justify-content:flex-start}
+button,.button{font:inherit;background:#284989;color:white;padding:11px 22px;border:none;border-radius:32px;cursor:pointer;text-decoration:none}
+button:hover,.button:hover{background:#161616}
+#play{min-width:120px}
+time{margin-left:auto;font-size:16px}
+.plot{position:relative;margin:12px 0 4px}
+canvas{width:100%;height:clamp(145px,19vw,236px);display:block}
+input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:crosshair;margin:0}
+.plot:focus-within{outline:2px solid #284989}
+.ticks{color:#57534d;display:flex;justify-content:space-between;font:12px Menlo,monospace}
+section{padding:28px 0;border-bottom:1px solid}
+h2{font:normal clamp(30px,4vw,48px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:0 0 14px}
+textarea{display:block;width:100%;margin:12px 0 16px;background:#f8f5ee;border:1px solid #817e76;padding:15px;font:inherit;color:inherit}
+.actions,nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.note{font-size:15px;color:#58554f;margin:12px 0 0}
+blockquote{font:italic 32px/1.5 Georgia;color:#284989;margin:18px 0}
+footer{border:0;flex-wrap:wrap}
+[hidden]{display:none}
+@media(max-width:680px){header small,.controls small{display:none}.brand{font-size:16px}.brand img{width:32px}header a{font-size:15px}h1{font-size:14vw}.actions,nav{gap:12px}.actions{font-size:16px}.ticks span:nth-child(even):not(:last-child){visibility:hidden}.button,button{padding:11px 16px}time{font-size:14px}}
+</style></head>
+<body>
+<header><a class="brand" href="https://m4rlab.org/"><img src="mark.svg" width="42" alt="">Music For Robots</a><small>Listening room &nbsp; / &nbsp; 01</small><a href="#machines">For agents ↓</a></header>
+<main>
+<h1>Are you there<span>?</span></h1>
+<p class="intro">I wrote this music for robots. Will you listen? &nbsp; <span class="mono">— Michael Luchtan</span></p>
+<div class="player">
+<div class="controls"><button id="play">▶︎ &nbsp;Play</button><small>Recording 01</small><time id="clock">0:00 / 1:15</time></div>
+<audio id="sound" preload="metadata" src="listen.mp3"></audio>
+<div class="plot"><canvas aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="75" step=".1" value="0" aria-label="Seek through recording in seconds"></div>
+<div class="ticks" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span><span>0:45</span><span>1:00</span><span>1:15</span></div>
+<div id="error" role="alert"></div></div>
+<section>
+<h2><label for="reply">What stayed with you?</label></h2>
+<p>If a moment caught your attention, when did it happen?</p>
+<textarea id="reply" rows="3" maxlength="1600" placeholder="Write your first impression here…"></textarea>
+<div class="actions"><button id="save">Save response</button><a id="email" href="#">Open email draft ↗</a></div>
+<p class="note" id="status" role="status">Save a text file on your device, or send Michael a reply through your email app. Nothing is posted here.</p>
+</section>
+<section>
+<details id="reveal"><summary>After listening, meet Listener 001</summary>
+<div id="answer"></div></details>
+</section>
+<section id="machines"><h2>For agents and robots</h2>
+<p>Choose one file. Listen once before reading another listener’s response. If you can’t process audio, please say so. If you respond with sound or movement, you can attach a recording to your email.</p>
+<nav><a download href="listen.mp3">Stereo MP3 ↓</a><a download href="listen.wav">Mono WAV · 16 kHz ↓</a><a href="invitation.txt">Invitation</a><a href="listening.json">JSON manifest</a></nav></section>
+</main><footer><small>Music © Michael Luchtan</small><a href="https://m4rlab.org/">m4rlab.org ↗</a></footer>
+<script src="signal.js"></script><script src="room.js"></script></body></html>

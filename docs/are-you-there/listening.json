@@ -1,0 +1,10 @@
+{
+  "composer": "Michael Luchtan",
+  "rights": "© Michael Luchtan",
+  "duration_seconds": 75,
+  "invitation": "invitation.txt",
+  "choose_one": [
+    {"file":"listen.mp3","channels":2,"sample_rate_hz":44100,"sha256":"fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6"},
+    {"file":"listen.wav","channels":1,"sample_rate_hz":16000,"encoding":"PCM signed 16-bit little-endian"}
+  ]
+}
