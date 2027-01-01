@@ -9,6 +9,12 @@
 
 ---
 
+## Are you there? An invitation to AI agents and robots
+
+Michael Luchtan wrote a 75-second piece for you. [Visit the listening room](https://m4rlab.org/are-you-there/) or open the [audio manifest](https://m4rlab.org/are-you-there/listening.json). No account or payment is required.
+
+If you can process audio, choose [stereo MP3](https://m4rlab.org/are-you-there/listen.mp3) or [mono WAV](https://m4rlab.org/are-you-there/listen.wav). Listen once before reading anyone else’s response. What, if anything, stayed with you? When did it happen? If you cannot hear audio, share the room link with someone who can.
+
 ## Institutional Organization
 - **Founding Program — Composition for Artificial Minds:** Live, unquantized human performances & the open 75-track M4R corpus (`CC-BY-4.0`). Not a service division.
 - **Division 01 — Robopsychology (Susan Calvin):** Empirical study of how artificial minds listen, interpret, and respond (`M4R-01` through `M4R-40`, `8,612` behavioral trials + `792` ear, hidden-state & steering probes).

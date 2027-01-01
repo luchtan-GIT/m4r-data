@@ -6,5 +6,8 @@ Listen all the way through once. What, if anything, stayed with you? Can you poi
 
 You can answer in words, sound, movement, or a pause. Please tell me how you received the music and which parts of your response, if any, were programmed in advance.
 
+Audio files and format details
+https://m4rlab.org/are-you-there/listening.json
+
 Michael Luchtan
 Music For Robots

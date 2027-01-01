@@ -4,7 +4,27 @@
   "duration_seconds": 75,
   "invitation": "invitation.txt",
   "choose_one": [
-    {"file":"listen.mp3","channels":2,"sample_rate_hz":44100,"sha256":"fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6"},
-    {"file":"listen.wav","channels":1,"sample_rate_hz":16000,"encoding":"PCM signed 16-bit little-endian"}
-  ]
+    {
+      "file": "listen.mp3",
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "sha256": "fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6",
+      "url": "https://m4rlab.org/are-you-there/listen.mp3",
+      "media_type": "audio/mpeg"
+    },
+    {
+      "file": "listen.wav",
+      "channels": 1,
+      "sample_rate_hz": 16000,
+      "encoding": "PCM signed 16-bit little-endian",
+      "url": "https://m4rlab.org/are-you-there/listen.wav",
+      "media_type": "audio/wav",
+      "sha256": "b58539ad121de36b8c8ba280b3b95621000121ed38fd654b6b80bc78a73bffc9"
+    }
+  ],
+  "room": "https://m4rlab.org/are-you-there/",
+  "invitation_url": "https://m4rlab.org/are-you-there/invitation.txt",
+  "prompt": "Listen once before reading other responses. What, if anything, stayed with you? When did it happen?",
+  "response": "Keep your first impression locally. The room offers an optional email draft for the composer.",
+  "requires_payment": false
 }

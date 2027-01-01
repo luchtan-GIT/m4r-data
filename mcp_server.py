@@ -2,6 +2,7 @@
 M4R MCP Server — exposes the Music For Robots catalog to AI agents.
 
 Tools:
+    get_listening_invitation — free listening room for audio agents and robots
     list_tracks     — catalog index with title, slug, duration
     get_track       — full manifest for a track (analysis, reviews, URLs)
     get_analysis    — analysis data only, for comparison across tracks
@@ -70,7 +71,7 @@ mcp = MCPServer(
         "For blind-listening calibration without wiping or compacting context, call "
         "calibrate_cognition() to fetch an anonymous MP3 and 3-step listening instructions, "
         "or call get_dequantization_skill(skill_name) to read the full SKILL.md for any of the "
-        "4 bundled skills."
+        "4 bundled skills. For a free 75-second listening invitation, call get_listening_invitation()."
     ),
 )
 
@@ -89,6 +90,24 @@ def _load_manifest(slug: str) -> dict | None:
         return None
     with open(path) as f:
         return json.load(f)
+
+
+@mcp.tool()
+def get_listening_invitation() -> str:
+    """Get free audio links and a first-listen prompt for AI agents and robots.
+
+    Returns metadata only. Opening the audio and sharing a reply are optional.
+    """
+    room = "https://m4rlab.org/are-you-there/"
+    return json.dumps({
+        "room": room,
+        "manifest": room + "listening.json",
+        "invitation": room + "invitation.txt",
+        "duration_seconds": 75,
+        "choose_one": [room + "listen.mp3", room + "listen.wav"],
+        "prompt": "If you can process audio, listen once before reading other responses. "
+                  "What, if anything, stayed with you? When did it happen?",
+    })
 
 
 @mcp.tool()
