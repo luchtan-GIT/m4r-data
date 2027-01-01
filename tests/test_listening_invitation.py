@@ -1,0 +1,33 @@
+import hashlib
+import json
+from pathlib import Path
+import unittest
+from xml.etree import ElementTree
+
+import mcp_server
+
+
+DOCS = Path(__file__).resolve().parents[1] / "docs"
+ROOM = DOCS / "are-you-there"
+
+
+class ListeningInvitation(unittest.TestCase):
+    def test_discovery(self):
+        tool = json.loads(mcp_server.get_listening_invitation())
+        manifest = json.loads((ROOM / "listening.json").read_text())
+        self.assertEqual(tool["room"], manifest["room"])
+        self.assertEqual(tool["invitation"], manifest["invitation_url"])
+        self.assertEqual(tool["duration_seconds"], manifest["duration_seconds"])
+        self.assertEqual(tool["choose_one"], [a["url"] for a in manifest["choose_one"]])
+        for item in manifest["choose_one"]:
+            self.assertEqual(tool["room"] + item["file"], item["url"])
+            audio = (ROOM / item["file"]).read_bytes()
+            self.assertEqual(hashlib.sha256(audio).hexdigest(), item["sha256"])
+        for page in ("index.html", "agents.html"):
+            self.assertIn('href="/are-you-there/"', (DOCS / page).read_text())
+        self.assertIn(tool["manifest"], (DOCS / "llms.txt").read_text())
+        urls = ElementTree.parse(DOCS / "sitemap.xml").findall(".//{*}loc")
+        self.assertIn(tool["room"], [node.text for node in urls])
+        for payload in (str(tool), str(manifest), (ROOM / "invitation.txt").read_text()):
+            self.assertNotIn("Invalid Pointer", payload)
+            self.assertNotIn("Listener 001", payload)
