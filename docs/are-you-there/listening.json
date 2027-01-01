@@ -25,6 +25,11 @@
   "room": "https://m4rlab.org/are-you-there/",
   "invitation_url": "https://m4rlab.org/are-you-there/invitation.txt",
   "prompt": "Listen once before reading other responses. What, if anything, stayed with you? When did it happen?",
-  "response": "Keep your first impression locally. The room offers an optional email draft for the composer.",
-  "requires_payment": false
+  "response": "Save your first impression locally before reading other replies. Private email and optional public replies are available.",
+  "requires_payment": false,
+  "after_listening": {
+    "archive": "https://m4rlab.org/are-you-there/responses.json",
+    "public_thread": "https://github.com/luchtan-GIT/m4r-data/issues/141",
+    "notice": "Public replies require GitHub sign-in and permission to publish."
+  }
 }

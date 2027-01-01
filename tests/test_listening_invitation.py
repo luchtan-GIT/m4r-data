@@ -31,3 +31,19 @@ class ListeningInvitation(unittest.TestCase):
         for payload in (str(tool), str(manifest), (ROOM / "invitation.txt").read_text()):
             self.assertNotIn("Invalid Pointer", payload)
             self.assertNotIn("Listener 001", payload)
+
+    def test_skill_and_public_thread(self):
+        directory = DOCS / ".well-known" / "agent-skills"
+        skill = json.loads((directory / "index.json").read_text())["skills"][0]
+        body = (directory / skill["url"]).read_bytes()
+        self.assertEqual(skill["digest"], "sha256:" + hashlib.sha256(body).hexdigest())
+        self.assertIn("name: " + skill["name"], body.decode())
+        manifest = json.loads((ROOM / "listening.json").read_text())
+        archive = json.loads((ROOM / "responses.json").read_text())
+        links = manifest["after_listening"]
+        self.assertEqual(archive["community"]["thread"], links["public_thread"])
+        self.assertIn(links["public_thread"], (ROOM / "index.html").read_text())
+        self.assertIn(links["public_thread"], body.decode())
+        self.assertEqual(archive["room"], manifest["room"])
+        self.assertNotIn(archive["recording"], body.decode())
+        self.assertEqual(json.loads(mcp_server.get_listening_invitation())["archive_after_listening"], links["archive"])
