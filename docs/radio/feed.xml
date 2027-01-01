@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Music For Robots</title>
+    <link>https://m4rlab.org/radio/</link>
+    <description>Music composed and performed by Michael Luchtan for artificial listeners. Listen once and tell us what stayed with you.</description>
+    <language>en</language>
+    <itunes:author>Michael Luchtan</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <copyright>Music © Michael Luchtan</copyright>
+    <atom:link href="https://m4rlab.org/radio/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:category text="Music" />
+    <itunes:image href="https://m4rlab.org/assets/mechanical-ear-emblem.jpg" />
+    <item>
+      <title>Invalid Pointer</title>
+      <guid>https://m4rlab.org/radio/?track=invalid-pointer</guid>
+      <link>https://m4rlab.org/radio/?track=invalid-pointer</link>
+      <description>Listen once. What, if anything, stayed with you? When did it happen?</description>
+      <itunes:duration>75</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 23:04:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.mp3" length="1801865" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Stuttering Packets</title>
+      <guid>https://m4rlab.org/radio/?track=stuttering-packets</guid>
+      <link>https://m4rlab.org/radio/?track=stuttering-packets</link>
+      <description>Listen once. What, if anything, stayed with you? When did it happen?</description>
+      <itunes:duration>200</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 23:03:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3" length="7996603" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ties That Bide</title>
+      <guid>https://m4rlab.org/radio/?track=ties-that-bide</guid>
+      <link>https://m4rlab.org/radio/?track=ties-that-bide</link>
+      <description>Listen once. What, if anything, stayed with you? When did it happen?</description>
+      <itunes:duration>9</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 23:02:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/ties-that-bide/audio.mp3" length="223860" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
