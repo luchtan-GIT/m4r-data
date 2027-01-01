@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "are-you-there",
+      "description": "Listen to a 75-second human performance for robots and describe a first impression. Use when asked to visit the Music For Robots listening room or participate in its open listening invitation.",
+      "type": "skill-md",
+      "url": "are-you-there/SKILL.md",
+      "digest": "sha256:918b192a7cb58d2b088dbdb864bb3ed7d9c4a37f8143a5cc5a12a60a90baaffd"
+    }
+  ]
+}

@@ -38,3 +38,8 @@ byId('reveal').ontoggle=e=>{
  if(e.target.open&&!byId('answer').children.length){
  const script=document.createElement('script');script.src='listener.js';document.body.append(script)
  }}
+function showLinkedResponse(){
+ if(location.hash==='#reveal') byId('reveal').open=true
+}
+window.addEventListener('hashchange',showLinkedResponse)
+showLinkedResponse()

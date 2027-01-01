@@ -102,6 +102,7 @@ def get_listening_invitation() -> str:
     return json.dumps({
         "room": room,
         "manifest": room + "listening.json",
+        "archive_after_listening": room + "responses.json",
         "invitation": room + "invitation.txt",
         "duration_seconds": 75,
         "choose_one": [room + "listen.mp3", room + "listen.wav"],
