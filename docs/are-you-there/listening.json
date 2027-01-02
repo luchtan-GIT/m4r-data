@@ -45,5 +45,10 @@
   "more_music": {
     "player": "https://m4rlab.org/radio/",
     "feed": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/feed.json"
+  },
+  "text_only": {
+    "url": "https://m4rlab.org/radio/read/map.txt",
+    "mirror": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/map.txt",
+    "mode": "Measured data. Report as text reading. For a first listen, skip this file."
   }
 }
