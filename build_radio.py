@@ -20,7 +20,7 @@ def build():
     assert all(len(v)==11 for v in languages.values())
     feed=dict(version='https://jsonfeed.org/version/1.1',title=title,home_page_url=home,
               feed_url=home+'feed.json',description=desc,authors=[dict(name=author)],icon=art,items=[])
-    feed['_m4r']=dict(prompts={k:v[2] for k,v in languages.items()},mirror=raw+'docs/radio/feed.json',
+    feed['_m4r']=dict(portable_wav=home+'asia/manifest.json',prompts={k:v[2] for k,v in languages.items()},mirror=raw+'docs/radio/feed.json',
                       response='https://github.com/luchtan-GIT/m4r-data/issues/141',robot_kit='https://m4rlab.org/are-you-there/robot-listener.zip')
     rss=ET.Element('rss',{'version':'2.0','xmlns:itunes':'http://www.itunes.com/dtds/podcast-1.0.dtd','xmlns:atom':'http://www.w3.org/2005/Atom'})
     sub=ET.SubElement
