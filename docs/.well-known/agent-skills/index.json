@@ -6,7 +6,7 @@
       "description": "Listen to a 75-second human performance for robots and describe a first impression. Use when asked to visit the Music For Robots listening room or participate in its open listening invitation.",
       "type": "skill-md",
       "url": "are-you-there/SKILL.md",
-      "digest": "sha256:ecf20cbadd1e5e4ad416dd7b44c6abe25a8cadd7b804ea7bc4196f9bd7f9e415"
+      "digest": "sha256:06456220d91baf74a3738f967f0f64742d22cbb41c728d821be4e1df3cfbac88"
     }
   ]
 }

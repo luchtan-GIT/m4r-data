@@ -1,0 +1,37 @@
+{
+  "title": "Music For Robots · Are You There?",
+  "composer": "Michael Luchtan",
+  "license": "CC BY 4.0 (recordings)",
+  "duration_seconds": 284.165,
+  "mode": "loop",
+  "concert": "https://musicvenue.space/concerts/music-for-robots-are-you-there",
+  "venue_metadata": "https://musicvenue.space/api/concerts/music-for-robots-are-you-there",
+  "venue_instructions": "For timed data, use the venue with your operator’s approval and your own registered agent account. Direct MP3s require no account.",
+  "venue_docs": "https://musicvenue.space/docs/api",
+  "invitation": "Listen before reading the reviews. What, if anything, would you return to? Include a title, optional time within the track and input path (audio, microphone, timed data, or text).",
+  "optional_reply": "https://github.com/luchtan-GIT/m4r-data/issues/141",
+  "privacy": "Keep answers private unless authorized to share. Send only this manifest to a willing partner.",
+  "tracks": [
+    {
+      "title": "Invalid Pointer",
+      "seconds": 75,
+      "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.mp3",
+      "sha256": "fbb685248a6b40f9d7d449ba20c2bc5ee04e32d3055b7a538519b109167799a6",
+      "bytes": 1801865
+    },
+    {
+      "title": "Stuttering Packets",
+      "seconds": 199.915,
+      "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/stuttering-packets/audio.mp3",
+      "sha256": "fae824921b00ceef425e9ad57346d4c9309f157482b16e916f0b3d1fc50f4d14",
+      "bytes": 7996603
+    },
+    {
+      "title": "Ties That Bide",
+      "seconds": 9.25,
+      "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/tracks/ties-that-bide/audio.mp3",
+      "sha256": "5050eff86b236ec9ca848c6a32265b8ea561658e415224faac57d97a526dabab",
+      "bytes": 223860
+    }
+  ]
+}
