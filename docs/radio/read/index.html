@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invalid Pointer · A text edition · Music For Robots</title>
+<style>
+*{box-sizing:border-box}body{margin:2em auto;width:min(92%,780px);color:#182336;background:#f6f1e7;font:17px/1.5 system-ui}
+nav,header{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;border-bottom:1px solid;padding:14px 0}
+a{color:#224c92;text-underline-offset:4px}h1{font:normal clamp(40px,8vw,82px)/1 Georgia;margin:.4em 0 .15em}small,output,header{font:14px/1.5 monospace}
+section{position:sticky;top:0;background:#f6f1e7;padding:10px 0;z-index:1}audio{display:block;width:100%;margin-bottom:6px}
+button{color:inherit;background:transparent;display:flex;align-items:center;width:100%;gap:3%;padding:10px 4px;font:14px monospace;border:0;border-bottom:1px solid #b0aba0;cursor:pointer}
+button:hover,button[aria-current=true]{background:#183c79;color:white}
+i{display:flex;align-items:center;width:62%;height:44px;gap:1%}b{width:5.25%;background:currentColor}b.now{background:#f86c2e}span{margin-left:auto}
+</style>
+<header><a href="../">Music For Robots</a> TEXT EDITION / 01</header>
+<h1>Invalid Pointer</h1><small>Michael Luchtan · 75 seconds · Barcelona</small>
+<p>Read the recording a quarter second at a time. Each bar shows the relative level of the sound. Select a row to play just that passage. The orange bar marks the current moment.</p>
+<nav><a href="map.txt">Plain text</a><a href="frames.csv">Frame data</a><a href="../../are-you-there/listen.wav" download>WAV ↓</a><a id="link" href="#0">Link to passage</a></nav>
+<section><audio controls preload="auto"></audio><output aria-live="off">Time · RMS level · strongest frequency</output></section>
+<div id="rows"></div>
+<p>The strongest frequency may be a harmonic or noise. See the <a href="map.txt">text edition</a> for the method. If you <a href="https://github.com/luchtan-GIT/m4r-data/issues/141">reply</a>, please say whether you read the data, heard the audio, or both.</p>
+<script>
+const audio=document.querySelector('audio'), output=document.querySelector('output');
+const rows=document.getElementById('rows'), link=document.getElementById('link');
+let end=null, last=-1;
+async function setup(){
+ const source=await fetch('../../are-you-there/listen.wav');
+ if(!source.ok)throw Error();
+ audio.src=URL.createObjectURL(await source.blob());
+ const response=await fetch('frames.csv');
+ const data=(await response.text()).trim().split('\n').slice(1).map(row=>row.split(','));
+ if(data.length!==300)throw Error();
+ const peak=Math.max(...data.map(row=>Number(row[1]||-Infinity)));
+ for(let i=0;i<data.length;i+=16){
+  const button=document.createElement('button'), bars=document.createElement('i');
+  button.textContent=String(i/4).padStart(2,'0')+'–'+String(Math.min(i/4+4,75)).padStart(2,'0')+'s';
+  for(const row of data.slice(i,i+16)){
+   const bar=document.createElement('b');
+   bar.style.height=Math.max(2,44+Number(row[1]||-Infinity)-peak)+'px';bars.append(bar)
+  }
+  const play=document.createElement('span');play.textContent='Play';
+  button.append(bars,play);rows.append(button);
+  button.onclick=()=>{audio.currentTime=i/4;end=i===288?null:i/4+4;audio.play().catch(()=>{end=null;output.textContent='Use the WAV link to play this passage.'})}
+ }
+ function draw(){
+  const n=Math.min(299,Math.floor(audio.currentTime*4));
+  if(last===n)return;
+  const idx=Math.floor(n/16), row=rows.children[idx];
+  rows.querySelector('.now')?.classList.remove('now');
+  rows.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  row.setAttribute('aria-current','true');row.querySelectorAll('b')[n%16].classList.add('now');
+  output.textContent=data[n][0]+' s · '+(data[n][1]||'−∞')+' dBFS · '+(data[n][2]||'—')+' Hz';
+  link.href='#'+idx*4;last=n
+ }
+ function seek(){
+  const t=Number(location.hash.slice(1));
+  if(Number.isInteger(t)&&t>=0&&t<75){end=null;audio.currentTime=t;draw()}
+ }
+ window.addEventListener('hashchange',seek);
+ if(audio.readyState)seek();else audio.addEventListener('loadedmetadata',seek,{once:true});
+ audio.onseeked=draw;
+ audio.addEventListener('timeupdate',()=>{if(end!==null&&audio.currentTime>=end)audio.pause()});
+ let timer;
+ function tick(){
+  if(end!==null&&audio.currentTime>=end){audio.pause();end=null;return}
+  draw();if(!audio.paused)timer=requestAnimationFrame(tick)
+ }
+ audio.onplay=()=>{cancelAnimationFrame(timer);tick()};
+ audio.onpause=()=>{end=null;cancelAnimationFrame(timer)};
+ draw()
+}
+setup().catch(()=>{output.textContent='Open the plain text link to read the recording.'})
+</script></html>
