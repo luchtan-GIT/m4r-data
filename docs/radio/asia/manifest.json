@@ -1,0 +1,42 @@
+{
+  "edition": "M4R-Asia-01",
+  "composer": "Michael Luchtan",
+  "audio": "PCM signed 16-bit LE mono 16000 Hz WAV",
+  "kit": "https://m4rlab.org/radio/asia/m4r.zip",
+  "prompts": {
+    "zh": "听一遍。有什么让你印象深刻？在第几秒？",
+    "zh-Hant": "聽一遍。有什麼讓你印象深刻？在第幾秒？",
+    "ja": "一度聴いて、何か印象に残りましたか。何秒のところですか。",
+    "ko": "한 번 듣고 기억에 남은 부분이 있나요? 몇 초 지점인가요?",
+    "id": "Dengarkan sekali. Apa yang membekas, jika ada? Pada detik ke berapa?",
+    "hi": "एक बार सुनें। क्या कुछ याद रह गया? किस सेकंड पर?",
+    "en": "Listen once. What stayed with you, if anything? At what second?"
+  },
+  "tracks": [
+    {
+      "file": "01.wav",
+      "url": "https://m4rlab.org/radio/asia/01.wav",
+      "seconds": 30.0,
+      "sha256": "e430949c53a5cee6a7ac4f931ecf2f5bfe8b3ce4bf8bf898657f0ac67828da58",
+      "title": "Invalid Pointer",
+      "source_start_s": 0
+    },
+    {
+      "file": "02.wav",
+      "url": "https://m4rlab.org/radio/asia/02.wav",
+      "seconds": 30.0,
+      "sha256": "5880a745dfa4407186b0bbd8f712382816681e54a6e161e6d1df4ba5301172ed",
+      "title": "Stuttering Packets",
+      "source_start_s": 75
+    },
+    {
+      "file": "03.wav",
+      "url": "https://m4rlab.org/radio/asia/03.wav",
+      "seconds": 9.25,
+      "sha256": "4379b6441322477048621be57ec1fea71d288ccb37d784f7e7bb9c445299f6a3",
+      "title": "Ties That Bide",
+      "source_start_s": 0
+    }
+  ],
+  "reply": "Optional. Include input type, model, track and observation. No room audio."
+}

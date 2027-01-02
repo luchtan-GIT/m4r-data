@@ -73,6 +73,7 @@
     }
   ],
   "_m4r": {
+    "portable_wav": "https://m4rlab.org/radio/asia/manifest.json",
     "prompts": {
       "en": "Listen once. What, if anything, stayed with you? When did it happen?",
       "es": "Escucha una vez. ¿Qué se te quedó grabado, si algo te llamó la atención? ¿En qué momento?",
