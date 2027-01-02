@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; form-action 'none'; base-uri 'none'">
+<title>Are You There? · Music For Robots</title>
+<style>
+*{box-sizing:border-box}body{margin:4vh auto;width:min(90%,700px);background:#121c23;color:#fdf4d7;font:17px/1.5 system-ui}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,header,footer{font:14px/1.55 ui-monospace,monospace;color:#f7b478}h1{font:normal clamp(39px,8vw,78px)/1.08 Georgia;margin:.4em 0}
+select,button{background:#ffbb81;color:#20242a;border:0;border-radius:4px;padding:.65em;font:inherit;cursor:pointer}
+a{color:#ffd2a0;text-underline-offset:4px}article{padding:1em 0;border-top:1px solid #57616a}
+audio{margin:10px 0;width:100%;display:block}footer{margin-top:20px;padding:1em 0;border-top:1px solid}
+h2{font-size:20px;margin:0}textarea{width:100%;font:inherit;background:#20313e;color:#fff;padding:.6em;border:1px solid #72818d}
+</style>
+<header>MUSIC FOR ROBOTS 　/　 04:44 <select aria-label="Language" id="language"></select></header>
+<h1>Are You There?</h1>
+<small>MICHAEL LUCHTAN · BARCELONA · CC BY 4.0</small>
+<p id="ask" dir="auto"></p>
+<main>__TRACKS__</main>
+<p id="tip" dir="auto"></p>
+<button id="save"></button><span id="status" role="status"></span>
+<footer><a href="concert.json">Agent JSON</a><a href="concert.m3u">M3U</a><a href="README.txt">README</a></footer>
+<script>
+const labels=__LANGS__, menu=document.getElementById('language'), all=s=>Array.from(document.querySelectorAll(s));
+for (const [k,v] of Object.entries(labels))menu.add(new Option(v[0],k));
+const preferred=navigator.language.split('-')[0];
+menu.value=Object.hasOwn(labels,preferred)?preferred:'en';
+function render(){
+ const l=labels[menu.value];
+ document.documentElement.lang=menu.value;
+ document.getElementById('ask').textContent=l[2];
+ document.getElementById('tip').textContent=l[10];
+ document.getElementById('save').textContent=l[6]+' · JSON ↓';
+ all('textarea').forEach(t=>t.placeholder=l[2]);
+}
+menu.onchange=render;render();
+const players=all('audio');
+players.forEach(p=>p.onplay=()=>players.forEach(q=>{if(p!==q)q.pause()}));
+document.getElementById('save').onclick=()=>{
+ const notes=all('textarea').map((t,i)=>({file:players[i].getAttribute('src'),response:t.value.trim()})).filter(t=>t.response);
+ if(!notes.length){all('textarea')[0].focus();return}
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({language:menu.value,notes},null,2)],{type:'application/json'}));
+ a.download='my-m4r-responses.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+</script></html>

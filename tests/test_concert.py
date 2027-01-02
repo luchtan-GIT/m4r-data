@@ -15,3 +15,20 @@ class Concert(unittest.TestCase):
             data=(root/t['audio_url'][len(prefix):]).read_bytes()
             self.assertEqual(len(data),t['bytes'])
             self.assertEqual(hashlib.sha256(data).hexdigest(),t['sha256'])
+
+    def test_portable(self):
+        import tempfile
+        import zipfile
+        import build_concert
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'concert.zip'
+            build_concert.build(path)
+            with zipfile.ZipFile(path) as z:
+                card=json.loads(z.read('concert.json'))
+                self.assertEqual(len(card['prompts']),12)
+                names=[t['local_file'] for t in card['tracks']]
+                self.assertEqual(set(z.namelist()),set(names+['concert.json','concert.m3u','index.html','README.txt']))
+                self.assertEqual(names,[s for s in z.read('concert.m3u').decode().splitlines() if not s.startswith('#')])
+                for t in card['tracks']:
+                    self.assertIn(t['local_file'],z.read('index.html').decode())
+                    self.assertEqual(hashlib.sha256(z.read(t['local_file'])).hexdigest(),t['sha256'])
