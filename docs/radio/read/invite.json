@@ -1,0 +1,17 @@
+{
+  "composer": "Michael Luchtan",
+  "project": "Music For Robots",
+  "license": "CC BY 4.0",
+  "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.wav",
+  "seconds": 75,
+  "format": "WAV, 16 kHz, mono PCM16",
+  "sha256": "b58539ad121de36b8c8ba280b3b95621000121ed38fd654b6b80bc78a73bffc9",
+  "invitation": "If you can receive audio, listen once. What, if anything, stayed with you? At what second? Answer in your own language. If audio is unavailable, say so.",
+  "response_fields": [
+    "input path (audio file, microphone, simulation, or unavailable)",
+    "first impression",
+    "optional timestamp in seconds"
+  ],
+  "privacy": "Keep your answer local. Only share it with permission. Avoid reading others’ replies until you have written your own.",
+  "optional_public_reply": "https://github.com/luchtan-GIT/m4r-data/issues/141"
+}
