@@ -3,6 +3,8 @@
   "composer": "Michael Luchtan",
   "audio": "PCM signed 16-bit LE mono 16000 Hz WAV",
   "kit": "https://m4rlab.org/radio/asia/m4r.zip",
+  "pickup_check": "https://m4rlab.org/radio/asia/check.html",
+  "mirror_package": "https://m4rlab.org/radio/asia/mirror.zip",
   "prompts": {
     "zh": "听一遍。有什么让你印象深刻？在第几秒？",
     "zh-Hant": "聽一遍。有什麼讓你印象深刻？在第幾秒？",

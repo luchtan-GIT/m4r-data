@@ -25,3 +25,11 @@ The kit plays from this site or an extracted folder with no external assets. Pas
 
 Edit the root file `asia-template.html` and `docs/radio/asia/labels.json` then run `python3 build_asia.py` from the repository root. Commit the generated player, manifest, playlist and ZIP together. WAV 01 is the existing first-listen-30.wav. WAV 02 is seconds 75–105 of Stuttering Packets. WAV 03 is Ties That Bide. The latter two were converted from the public track MP3s with FFmpeg using `-map_metadata -1 -ar 16000 -ac 1 -c:a pcm_s16le`.
 The WAVs use a 44-byte PCM header. Rewrap decoded samples using the Python wave module to remove any optional metadata chunks.
+
+## Local microphone check and distribution mirror
+
+[Open the microphone check](https://m4rlab.org/radio/asia/check.html) or open check.html from the unpacked listening kit. It accepts PCM16 WAVs up to 120 seconds and 64 MiB with one to eight channels. No room audio leaves the browser. The checker searches complete windows for the strongest correlation of 50 ms log-power measurements, then repeats the search with the reference in reverse. Compare the same file against a room-only control. Silence and short files are flagged. There is no pass threshold. Source and timing cannot be proven from a best match.
+
+The [mirror package](https://m4rlab.org/radio/asia/mirror.zip) contains a bilingual dataset card, software license, three local WAV files, data.jsonl, manifest.json and the offline player ZIP. Extract before staging in a dataset repository. Paths in data.jsonl are relative to its directory. No external service login or publishing is part of the build. Check the destination's terms and preview the files before publishing.
+
+Edit pickup-template.html, pickup-labels.json and mirror-card.md at the repository root and run python3 build_asia.py to regenerate. Run python3 -m unittest discover -s tests -p test_asia.py to verify both archives.
