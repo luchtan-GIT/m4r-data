@@ -24,7 +24,7 @@ b{display:block;font:normal 32px Georgia}footer{margin-bottom:30px}a[hidden]{dis
 <textarea id="notes" rows="3" maxlength="600" required></textarea>
 <small id="notice"></small>
 <nav><button id="save"></button><button type="submit" id="reply"></button></nav></form>
-<footer><a href="manifest.json">JSON</a><a href="listen.m3u">M3U</a><span>© Michael Luchtan</span></footer>
+<footer><a id="check" href="check.html">Microphone check</a><a href="manifest.json">JSON</a><a href="listen.m3u">M3U</a><span>© Michael Luchtan</span><a href="mirror.zip" download>镜像包 · Mirror ZIP</a></footer>
 <script>
 const texts=__LABELS__, music=__TRACKS__;
 const by=id=>document.getElementById(id), player=document.querySelector('audio'), lang=by('lang');
@@ -46,7 +46,9 @@ function choose(i){
 }
 const draft={};
 function translate(){
- const t=texts[lang.value];document.documentElement.lang=lang.value;
+ const t=texts[lang.value];
+ by('check').href='check.html?lang='+lang.value;
+ by('check').textContent=({zh:'麦克风检测','zh-Hant':'麥克風檢測',ja:'マイク確認',ko:'마이크 확인',id:'Cek mikrofon',hi:'माइक्रोफ़ोन जाँच',en:'Microphone check'})[lang.value];document.documentElement.lang=lang.value;
  for(const [id,n] of Object.entries({title:1,guide:2,question:3,pack:4,who:5,save:11,reply:12,notice:14}))by(id).textContent=t[n];
  const r=by('route'),old=r.value;r.replaceChildren();
  modes.forEach((m,i)=>r.add(new Option(t[i?5+i:13],m)));r.value=old;

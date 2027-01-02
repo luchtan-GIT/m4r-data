@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M4R · Microphone check</title>
+<style>
+*{box-sizing:border-box}body{max-width:740px;width:92%;margin:2em auto;color:#18314d;background:#f4efe5;font:18px/1.5 system-ui}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid;padding-bottom:1em;flex-wrap:wrap}
+h1{font:normal clamp(32px,6vw,54px)/1.2 Georgia,serif}select,input{font:inherit;max-width:100%;padding:.4em;border:1px solid;border-radius:8px}table{width:100%;font-size:clamp(13px,3vw,17px);border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #8794a2;padding:.65em .18em}th:first-child,td:first-child{text-align:left}output{display:block;color:#9c381e;margin:1em 0}small{display:block;margin:1em 0}footer{margin-top:2em}
+</style>
+<header>Music For Robots <select id="lang" aria-label="Language"></select></header>
+<h1></h1><p></p><label><input id="wav" type="file" accept=".wav,audio/wav"></label>
+<small>PCM 16-bit · 8–96 kHz · 1–8 ch · ≤ 120 s · ≤ 64 MiB</small>
+<output role="status"></output><table hidden><thead><tr></tr></thead><tbody></tbody></table>
+<p id="meaning"></p><footer>Michael Luchtan · M4R Asia 01</footer>
+<script>
+const refs=__REFS__;
+const words=__WORDS__;
+const el=s=>document.querySelector(s),lang=el('#lang'),wav=el('#wav');
+for(const [code,t] of Object.entries(words)) lang.add(new Option(t[0],code));
+const preferred=new URLSearchParams(location.search).get('lang')||navigator.language;
+lang.value=Object.hasOwn(words,preferred)?preferred:/^zh-(TW|HK|MO|Hant)/i.test(preferred)?'zh-Hant':Object.hasOwn(words,preferred.split('-')[0])?preferred.split('-')[0]:'en';
+let state=0,rows=[];
+function paint(){
+ const t=words[lang.value];document.documentElement.lang=lang.value;
+ el('h1').textContent=t[1];el('p').textContent=t[2];el('#meaning').textContent=t[3];
+ el('output').textContent=state?t[state]:'';
+ el('table').hidden=!rows.length;el('tr').replaceChildren();el('tbody').replaceChildren();
+ for(const h of t.slice(4,8)){const th=document.createElement('th');th.textContent=h;el('tr').append(th)}
+ for(const row of rows){const tr=el('tbody').insertRow();for(const v of row)tr.insertCell().textContent=v}
+}
+function envelope(buffer){
+ const d=new DataView(buffer);
+ const tag=i=>String.fromCharCode(...new Uint8Array(buffer,i,4));
+ const u=i=>d.getUint32(i,true),s=i=>d.getUint16(i,true);
+ if(tag(0)!=='RIFF'||tag(8)!=='WAVE'||u(4)+8!==buffer.byteLength)throw Error();
+ let rate,ch,ptr,n;
+ for(let i=12;i+8<=buffer.byteLength;){
+  const len=u(i+4),start=i+8;
+  if(start+len>buffer.byteLength)throw Error();
+  if(tag(i)==='fmt '){
+   if(len<16||s(start)!==1||s(start+14)!==16)throw Error();
+   ch=s(start+2);rate=u(start+4);
+   if(ch<1||ch>8||rate<8000||rate>96000||s(start+12)!==ch*2)throw Error()
+  }
+  if(tag(i)==='data'){ptr=start;n=len}
+  i=start+len+(len%2)
+ }
+ if(!rate||!n||n%(2*ch)||n>rate*ch*240)throw Error();
+ const levels=[];
+ for(let i=0,frame=1; ;frame++){
+  const stop=Math.round(rate*frame/20)*ch;
+  if(stop*2>n)break;
+  let sum=0;const count=stop-i;
+  for(;i<stop;i++)sum+=d.getInt16(ptr+2*i,true)**2;
+  levels.push(sum/count)
+ }
+ const floor=Math.max(1,Math.max(...levels)*1e-5);
+ return levels.map(v=>10*Math.log10(Math.max(floor,v)))
+}
+function compare(x,ref){
+ const n=ref.length, mean=ref.reduce((a,b)=>a+b)/n;
+ const y=ref.map(v=>v-mean),norm=Math.sqrt(y.reduce((a,b)=>a+b*b,0));
+ let best=-Infinity,reverse=-Infinity,index;
+ for(let i=0;i+n<=x.length;i++){
+  let sum=0,square=0,forward=0,back=0;
+  for(let j=0;j<n;j++){
+   const v=x[i+j];sum+=v;square+=v*v;forward+=v*y[j];back+=v*y[n-j-1]
+  }
+  const variance=square-sum*sum/n;
+  if(variance<1e-6)continue;
+  const scale=Math.sqrt(variance)*norm;
+  if(forward/scale>best){best=forward/scale;index=i}
+  reverse=Math.max(reverse,back/scale)
+ }
+ return index===undefined?null:[best.toFixed(3),reverse.toFixed(3),(index/20).toFixed(2)]
+}
+wav.onchange=async()=>{
+ const file=wav.files[0];rows=[];state=0;paint();if(!file)return;
+ wav.disabled=true;
+ try{
+  if(file.size>64*1024*1024)throw Error();
+  const levels=envelope(await file.arrayBuffer());
+  if(levels.length<185)state=9;
+  else if(Math.max(...levels)-Math.min(...levels)<1e-6)state=10;
+  else for(const [name,ref] of Object.entries(refs)){
+   if(ref.length<=levels.length)rows.push([name,...(compare(levels,ref)||['—','—','—'])])
+  }
+ }catch{state=8}
+ finally{wav.value='';wav.disabled=false;paint()}
+};
+lang.onchange=paint;paint();
+</script></html>

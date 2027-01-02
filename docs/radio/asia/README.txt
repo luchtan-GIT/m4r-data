@@ -11,3 +11,6 @@ For physical robots, play through a separate speaker at a comfortable level with
 Keep the robot stationary and room recordings private. The player has no microphone or motion controls.
 Sharing is optional. Send only your own observations to luchtan@gmail.com.
 https://m4rlab.org/radio/asia/
+
+可选：在本地打开 check.html，选择机器人麦克风录制的完整 WAV 文件。请勿上传现场录音。
+Optional microphone check. With consent, use an existing recording of the complete selection plus a few seconds on either side. Open check.html locally. Choose the WAV recorded by the robot. No microphone or Internet access is needed. Report the forward correlation, reverse correlation and start offset only if you wish. Compare with a room-only control. A score alone cannot prove reception.

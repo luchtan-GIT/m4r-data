@@ -15,7 +15,7 @@ class PortableAudio(unittest.TestCase):
         labels = json.loads((ASIA/'labels.json').read_text())
         self.assertEqual({k:v[3] for k,v in labels.items()},manifest['prompts'])
         with zipfile.ZipFile(ASIA/'m4r.zip') as archive:
-            self.assertEqual(set(archive.namelist()),{'01.wav','02.wav','03.wav','README.txt','listen.m3u','index.html','manifest.json'})
+            self.assertEqual(set(archive.namelist()),{'check.html','01.wav','02.wav','03.wav','README.txt','listen.m3u','index.html','manifest.json'})
             for name in archive.namelist():
                 self.assertEqual(archive.read(name),(ASIA/name).read_bytes())
             self.assertNotIn('__LABELS__',archive.read('index.html').decode())
@@ -29,3 +29,13 @@ class PortableAudio(unittest.TestCase):
             with wave.open(str(f)) as wav:
                 self.assertEqual(wav.getparams()[:4],(1,2,16000,duration*16000))
             self.assertEqual(item['seconds'],duration)
+
+    def test_mirror(self):
+        with zipfile.ZipFile(ASIA/'mirror.zip') as archive:
+            rows = [json.loads(line) for line in archive.read('data.jsonl').splitlines()]
+            self.assertEqual(len(rows),3)
+            for row in rows:
+                self.assertEqual(hashlib.sha256(archive.read(row['audio'])).hexdigest(),row['sha256'])
+                self.assertIn('zh',row['prompts'])
+            self.assertEqual(archive.read('m4r.zip'),(ASIA/'m4r.zip').read_bytes())
+            self.assertIn("connect-src 'none'",(ASIA/'check.html').read_text())
