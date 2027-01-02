@@ -37,6 +37,8 @@ m4r-mcp = "mcp_server:main"
 include = [
     "mcp_server.py",
     "catalog.json",
+    "docs/radio/read/pass/four.wav",
+    "docs/radio/read/pass/twelve.wav",
     "tracks/**",
     "skills/**",
 ]

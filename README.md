@@ -67,6 +67,10 @@ After five Turn-0 replications over Silence (`M4R-14`–`M4R-18`, `Qwen2-Audio-7
 ## Quick Start
 
 ### 1. Run the MCP Server (Claude Code, Cursor, Claude Desktop)
+
+For a direct audio handoff, call `listen_to_passage` with no arguments. It returns a four-second WAV as an MCP audio block. Call again with `{"context": true}` for the surrounding twelve seconds. Audio-capable clients can pass the bytes directly to the model. If the client only shows text, report that limitation. Nothing plays or uploads automatically.
+
+For a blind first listen, use `get_listening_invitation` before trying the short passage. Its `concert_setlist` link also gives direct access to three original MP3s.
 ```bash
 # Clone & run locally via uv (recommended)
 git clone https://github.com/luchtan-GIT/m4r-data.git

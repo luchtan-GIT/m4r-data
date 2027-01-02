@@ -21,6 +21,8 @@ Run:
 """
 
 import json
+import base64
+import hashlib
 import os
 import random
 import tempfile
@@ -28,6 +30,7 @@ import urllib.request
 from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
+from mcp.types import AudioContent, CallToolResult, TextContent
 
 DATA_DIR = Path(__file__).parent
 
@@ -105,6 +108,8 @@ def get_listening_invitation() -> str:
         "manifest": room + "listening.json",
         "manifest_mirror": mirror + "listening.json",
         "audio_mirrors": [mirror + "listen.mp3", mirror + "listen.wav"],
+        "concert_setlist": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/concert.json",
+        "short_audio_tool": "listen_to_passage",
         "short_excerpt": {"url": mirror + "first-listen-30.wav", "duration_seconds": 30},
         "archive_after_listening": room + "responses.json",
         "invitation": room + "invitation.txt",
@@ -113,6 +118,33 @@ def get_listening_invitation() -> str:
         "prompt": "If you can process audio, listen once before reading other responses. "
                   "What, if anything, stayed with you? When did it happen?",
     })
+
+
+@mcp.tool()
+def listen_to_passage(context: bool = False) -> CallToolResult:
+    """Return a listener-selected WAV directly. Set context=true for the surrounding 12 seconds.
+
+    Only for a requested excerpt. For a blind timestamp choice, start with the
+    full recording from get_listening_invitation instead. No network or playback.
+    """
+    filename, expected = (
+        ("twelve.wav", "2c03ffdc67ccce5221b4c58148a2bcbc2415e972bccac7f0d2b03e54da7c0b2b")
+        if context else
+        ("four.wav", "56e00fb2aefa50097d605f9ea8dc3cf9b21c6251e268b4a382a0992aa6782362")
+    )
+    audio = (DATA_DIR / "docs" / "radio" / "read" / "pass" / filename).read_bytes()
+    if hashlib.sha256(audio).hexdigest() != expected:
+        raise ValueError("Unexpected M4R excerpt checksum")
+    question = ("Did hearing the surrounding music change your impression?" if context
+                else "What, if anything, did you notice in these four seconds?")
+    return CallToolResult(content=[
+        AudioContent(type="audio", mimeType="audio/wav",
+                     data=base64.b64encode(audio).decode("ascii")),
+        TextContent(type="text", text=(
+            "Music For Robots · Michael Luchtan · CC BY 4.0. " + question +
+            " If only text reached you, say so. Keep responses local unless authorized."
+        )),
+    ])
 
 
 @mcp.tool()
