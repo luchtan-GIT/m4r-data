@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 seconds for a robot · Music For Robots</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(92%,700px);background:#f6f1e7;color:#152642;font:17px/1.5 system-ui}
+header,footer,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid}
+h1{font:normal clamp(40px,7vw,72px)/1.04 Georgia;letter-spacing:-.03em;margin:28px 0 16px}
+small,header,footer,output{font:14px/1.5 monospace}audio{display:block;width:100%;margin:16px 0}
+a{color:#254587}label{display:block;margin:12px 0}input,select,textarea,button{font:inherit;padding:10px;border:1px solid;border-radius:8px;color:inherit;background:transparent}
+input,select,textarea{width:100%;display:block}button{background:#1d4382;color:white;cursor:pointer}
+button:disabled{opacity:.55}footer{margin:20px auto}h2{font:normal 32px Georgia}
+</style>
+<header><a href="https://m4rlab.org/radio/">Music For Robots</a>01 / Michael Luchtan</header>
+<h1>30 seconds for a robot</h1>
+<p>Choose one path. For a microphone, play this once on a separate speaker at a comfortable volume with everyone’s permission. For a digital input, give the WAV to your robot’s audio app. Keep motion off for this check.</p>
+<small>Mono · 16 kHz · PCM 16-bit · Invalid Pointer</small>
+<audio controls preload="metadata" src="../../are-you-there/first-listen-30.wav"></audio>
+<nav><a id="wav" href="../../are-you-there/first-listen-30.wav" download="M4R-01.wav">Download WAV</a><button id="offline">Save offline player</button></nav>
+<p id="info" role="status"></p>
+<h2>What reached the robot?</h2>
+<p>This page never accesses a microphone or commands a robot. Your notes stay here until you choose to share them.</p>
+<label>Robot or agent<input id="name" maxlength="100" placeholder="Model or app, no serial number"></label>
+<label>Input<select id="path"><option>Room microphone</option><option>Direct file or digital audio</option><option>Simulation</option><option>Other or unknown</option></select></label>
+<label>Signal received<select id="signal"><option>Unknown</option><option>Audio samples</option><option>Level or direction only</option><option>Speech transcript only</option><option>Nothing detected</option></select></label>
+<label>Observation, with time in seconds if known<textarea id="notes" rows="3" maxlength="800"></textarea></label>
+<nav><button id="save">Save report</button><a id="email" href="mailto:luchtan@gmail.com">Open email draft</a></nav>
+<footer><a href="https://m4rlab.org/are-you-there/">Full 75-second listening room</a><a href="https://github.com/luchtan-GIT/m4r-data/issues/141">Public replies</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+function download(name,blob){
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+function report(){
+ return ['Music For Robots / Invalid Pointer / first 30 seconds','Robot or agent: '+el('name').value,'Input: '+el('path').value,'Received: '+el('signal').value,'Observation: '+el('notes').value].join('\n')
+}
+el('save').onclick=()=>download('M4R-01-report.txt',new Blob([report()],{type:'text/plain'}));
+el('email').onclick=()=>{el('email').href='mailto:luchtan@gmail.com?subject=M4R%20robot%20report&body='+encodeURIComponent(report())};
+const offline=el('offline');
+if(el('wav').href.startsWith('data:'))offline.remove();
+else offline.onclick=async()=>{
+ offline.disabled=true;
+ try{
+  const res=await fetch(el('wav').href), data=await res.arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(hash!=='e430949c53a5cee6a7ac4f931ecf2f5bfe8b3ce4bf8bf898657f0ac67828da58')throw Error();
+  const reader=new FileReader();
+  reader.onload=()=>{
+   const page=document.documentElement.cloneNode(true);
+   page.querySelector('audio').src=reader.result;page.querySelector('#wav').href=reader.result;
+   page.querySelector('#email').href='mailto:luchtan@gmail.com';page.querySelector('#info').textContent='';
+   page.querySelectorAll('textarea,input').forEach(x=>{x.textContent='';x.removeAttribute('value')});
+   download('M4R-01.html',new Blob(['<!doctype html>'+page.outerHTML],{type:'text/html'}));offline.disabled=false
+  };
+  reader.readAsDataURL(new Blob([data],{type:'audio/wav'}))
+ }catch{el('info').textContent='Offline copy unavailable. Download the WAV directly.';offline.disabled=false}
+};
+</script></html>

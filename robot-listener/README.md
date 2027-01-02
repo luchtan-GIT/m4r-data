@@ -1,5 +1,7 @@
 # Can your robot pick up a piece written for it?
 
+[30-second offline player and report form](https://m4rlab.org/radio/robot/) · For a manual check only. The microphone kit below uses the full 75-second recording.
+
 [Download the microphone kit](https://m4rlab.org/are-you-there/robot-listener.zip) · [Play the 75-second performance](https://m4rlab.org/are-you-there/)
 
 Try this with a Reachy Mini or a ROS 2 microphone. The listener compares the changing loudness at the microphone with the performance. It never commands movement. It keeps short-term power measurements in memory and prints a summary. It writes no microphone recordings and uploads no results. The robot SDK may transport media between the robot and its host.
