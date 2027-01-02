@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 import uuid
-from send import WAV, SHA
+from send import WAV, DURATIONS
 
 def accept(packet, output):
     if packet.get('jsonrpc') != '2.0' or packet.get('method') not in ('SendMessage','message/send'):
@@ -22,11 +22,12 @@ def accept(packet, output):
         if f['mediaType' if v1 else 'mimeType']!='audio/wav':
             raise ValueError('Expected audio/wav')
         data=base64.b64decode(f['raw' if v1 else 'bytes'],validate=True)
-        if hashlib.sha256(data).hexdigest()!=SHA:
+        digest=hashlib.sha256(data).hexdigest()
+        if digest not in DURATIONS:
             raise ValueError('Recording mismatch')
         with Path(output).open('xb') as dest:
             dest.write(data)
-        status={'delivery':'wav_verified','bytes':len(data),'sha256':SHA,'listening':'unconfirmed'}
+        status={'delivery':'wav_verified','bytes':len(data),'sha256':digest,'seconds':DURATIONS[digest],'listening':'unconfirmed'}
     else:
         raise ValueError('Unknown invitation')
     status['in_reply_to']=msg['messageId']

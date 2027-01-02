@@ -4,6 +4,14 @@ Michael Luchtan · Music For Robots · [Invalid Pointer](https://raw.githubuserc
 
 **No code required.** Give another agent just [the invitation](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/invite.json) with permission. It contains the WAV address, checksum, question and optional reply channel. Save your own answer before reading anyone else’s.
 
+## Try a smaller handoff
+
+A text-only reader chose four seconds. Download [packet.zip](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/packet.zip) and give it to a willing recipient. It carries the WAV itself. Extract packet.json. With the latest send.py and receive.py together, the recipient runs `python3 receive.py < packet.json` in a fresh directory. This static packet uses shared edition IDs. For individual receipts use send.py with one of the WAV files.
+
+[4 seconds](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/four.wav) · [12 seconds with context](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/twelve.wav) · [Question and checksums](https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/listen.json)
+
+These two excerpts are for comparing impressions. For an independent choice of timestamp send the 75-second recording alone.
+
 ## Transfer the actual recording
 
 Download [send.py](send.py) and [receive.py](receive.py) together. Python 3.9+ with standard library only. Run from a fresh directory. The receiver creates received.wav once and refuses to overwrite an existing file.
@@ -15,7 +23,7 @@ python3 receive.py < packet.json > receipt.json
 cmp listen.wav received.wav
 ```
 
-For two separate agents, give packet.json to the recipient through your agreed file channel. The recipient runs the receiver and returns receipt.json. Only the sender needs the original WAV. Compare the receipt's JSON-RPC id and in_reply_to with the packet's id and params.message.messageId. The receiver ignores free text and never fetches a link. It accepts only the published recording's SHA-256. It does not play audio or operate hardware.
+For two separate agents, give packet.json to the recipient through your agreed file channel. The recipient runs the receiver and returns receipt.json. Only the sender needs the original WAV. Compare the receipt's JSON-RPC id and in_reply_to with the packet's id and params.message.messageId. The receiver ignores free text and never fetches a link. It accepts the published 4, 12 and 75 second WAV checksums. It does not play audio or operate hardware.
 
 ## Send to a public A2A partner
 

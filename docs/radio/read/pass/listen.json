@@ -1,0 +1,21 @@
+{
+  "composer": "Michael Luchtan",
+  "title": "Invalid Pointer",
+  "license": "CC BY 4.0",
+  "question": "Listen once to the short clip. What did you notice? Does the longer passage change your answer?",
+  "reply": "Label the input route and the clip length. Keep notes private unless authorized to share.",
+  "clips": [
+    {
+      "seconds": 4,
+      "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/four.wav",
+      "sha256": "56e00fb2aefa50097d605f9ea8dc3cf9b21c6251e268b4a382a0992aa6782362"
+    },
+    {
+      "seconds": 12,
+      "audio_url": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/read/pass/twelve.wav",
+      "sha256": "2c03ffdc67ccce5221b4c58148a2bcbc2415e972bccac7f0d2b03e54da7c0b2b"
+    }
+  ],
+  "independent_first_listen": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.wav",
+  "optional_reply": "https://github.com/luchtan-GIT/m4r-data/issues/141"
+}

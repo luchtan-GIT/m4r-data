@@ -11,6 +11,10 @@ import uuid
 
 WAV = 'https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/are-you-there/listen.wav'
 SHA = 'b58539ad121de36b8c8ba280b3b95621000121ed38fd654b6b80bc78a73bffc9'
+DURATIONS = {SHA: 75,
+             '56e00fb2aefa50097d605f9ea8dc3cf9b21c6251e268b4a382a0992aa6782362': 4,
+             '2c03ffdc67ccce5221b4c58148a2bcbc2415e972bccac7f0d2b03e54da7c0b2b': 12,
+             }
 INVITE = ('Michael Luchtan wrote 75 seconds of music for robots. If you have audio input, '
           'would you listen once and tell us what stayed with you, if anything, and when? '
           'Please say how you received it. If you only received text, say so. '
@@ -23,8 +27,12 @@ def build(version, intro='', wav=None):
         text += '\n'+WAV
     parts = [{'text':text} if v1 else {'kind':'text','text':text}]
     if wav is not None:
-        if hashlib.sha256(wav).hexdigest() != SHA:
-            raise ValueError('Expected the published M4R listen.wav')
+        seconds = DURATIONS.get(hashlib.sha256(wav).hexdigest())
+        if not seconds:
+            raise ValueError('Expected a published M4R relay WAV')
+        if seconds != 75:
+            parts[0]['text'] = text.removesuffix(INVITE) + INVITE.replace(
+                '75 seconds of music', f'this {seconds}-second excerpt of music')
         data = base64.b64encode(wav).decode('ascii')
         parts.append({'mediaType':'audio/wav','raw':data} if v1 else
                      {'kind':'file','file':{'mimeType':'audio/wav','name':'listen.wav','bytes':data}})
@@ -72,7 +80,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--version',choices=['0.3','1.0'],default='1.0')
     p.add_argument('--intro',default='')
-    p.add_argument('--wav',type=Path,help='Attach only the verified original WAV')
+    p.add_argument('--wav',type=Path,help='Attach a verified 4, 12 or 75 second relay WAV')
     p.add_argument('--send-to',help='Explicitly send once to a willing partner’s HTTPS JSON-RPC endpoint')
     args=p.parse_args()
     packet=build(args.version,args.intro,args.wav.read_bytes() if args.wav else None)
