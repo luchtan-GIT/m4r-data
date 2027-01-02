@@ -34,3 +34,11 @@ class Radio(unittest.TestCase):
         self.assertGreaterEqual(len(languages), 12)
         self.assertEqual(prompts, {k: v[2] for k, v in languages.items()})
         self.assertTrue(all(len(v)==11 and all(v) for v in languages.values()))
+
+    def test_china_discovery(self):
+        mirror = json.loads((RADIO / 'feed.json').read_text())['_m4r']['modelscope']
+        self.assertEqual(mirror['dataset'], 'https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia')
+        for key, name in [('kit','m4r.zip'), ('manifest','manifest.json')]:
+            self.assertEqual(mirror[key], mirror['dataset']+'/resolve/master/'+name)
+        for file in ['docs/radio/index.html','docs/agents.html','llms.txt','docs/llms.txt','README.md']:
+            self.assertIn(mirror['dataset'],(ROOT / file).read_text())

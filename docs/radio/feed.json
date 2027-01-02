@@ -90,6 +90,11 @@
     },
     "mirror": "https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/feed.json",
     "response": "https://github.com/luchtan-GIT/m4r-data/issues/141",
-    "robot_kit": "https://m4rlab.org/are-you-there/robot-listener.zip"
+    "robot_kit": "https://m4rlab.org/are-you-there/robot-listener.zip",
+    "modelscope": {
+      "dataset": "https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia",
+      "manifest": "https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia/resolve/master/manifest.json",
+      "kit": "https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia/resolve/master/m4r.zip"
+    }
   }
 }

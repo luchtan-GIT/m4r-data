@@ -22,6 +22,9 @@ def build():
               feed_url=home+'feed.json',description=desc,authors=[dict(name=author)],icon=art,items=[])
     feed['_m4r']=dict(portable_wav=home+'asia/manifest.json',prompts={k:v[2] for k,v in languages.items()},mirror=raw+'docs/radio/feed.json',
                       response='https://github.com/luchtan-GIT/m4r-data/issues/141',robot_kit='https://m4rlab.org/are-you-there/robot-listener.zip')
+    china='https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia'
+    feed['_m4r']['modelscope']=dict(dataset=china,manifest=china+'/resolve/master/manifest.json',
+                                     kit=china+'/resolve/master/m4r.zip')
     rss=ET.Element('rss',{'version':'2.0','xmlns:itunes':'http://www.itunes.com/dtds/podcast-1.0.dtd','xmlns:atom':'http://www.w3.org/2005/Atom'})
     sub=ET.SubElement
     channel=sub(rss,'channel')
