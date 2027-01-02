@@ -11,6 +11,8 @@
     <atom:link href="https://m4rlab.org/radio/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:category text="Music" />
     <itunes:image href="https://m4rlab.org/assets/mechanical-ear-emblem.jpg" />
+    <atom:link href="https://raw.githubusercontent.com/luchtan-GIT/m4r-data/main/docs/radio/concert.json" rel="related" type="application/json" />
+    <atom:link href="https://github.com/luchtan-GIT/m4r-data/releases/download/concert-v1.0.0/M4R-concert.zip" rel="related" type="application/zip" />
     <item>
       <title>Invalid Pointer</title>
       <guid>https://m4rlab.org/radio/?track=invalid-pointer</guid>

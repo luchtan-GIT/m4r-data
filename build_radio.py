@@ -22,6 +22,11 @@ def build():
               feed_url=home+'feed.json',description=desc,authors=[dict(name=author)],icon=art,items=[])
     feed['_m4r']=dict(portable_wav=home+'asia/manifest.json',prompts={k:v[2] for k,v in languages.items()},mirror=raw+'docs/radio/feed.json',
                       response='https://github.com/luchtan-GIT/m4r-data/issues/141',robot_kit='https://m4rlab.org/are-you-there/robot-listener.zip')
+    concert=json.loads((folder/'concert.json').read_text())
+    feed['_m4r']['concert']=dict(venue=concert['concert'],setlist=raw+'docs/radio/concert.json',
+                                   archive='https://github.com/luchtan-GIT/m4r-data/releases/download/concert-v1.0.0/M4R-concert.zip',
+                                   archive_sha256='0a6ca756471e9669832eec76da97cd1a69665f6781f37cf214f3fd12fd179539',
+                                   relay=raw+'docs/radio/read/pass/listen.json')
     china='https://www.modelscope.cn/datasets/vangoghbot/music-for-robots-asia'
     feed['_m4r']['modelscope']=dict(dataset=china,manifest=china+'/resolve/master/manifest.json',
                                      kit=china+'/resolve/master/m4r.zip')
@@ -33,6 +38,8 @@ def build():
     sub(channel,'atom:link',href=home+'feed.xml',rel='self',type='application/rss+xml')
     sub(channel,'itunes:category',text='Music')
     sub(channel,'itunes:image',href=art)
+    sub(channel,'atom:link',href=feed['_m4r']['concert']['setlist'],rel='related',type='application/json')
+    sub(channel,'atom:link',href=feed['_m4r']['concert']['archive'],rel='related',type='application/zip')
     playlist=['#EXTM3U']
     for track in tracks:
         file=track['file']
