@@ -32,3 +32,12 @@ class Concert(unittest.TestCase):
                 for t in card['tracks']:
                     self.assertIn(t['local_file'],z.read('index.html').decode())
                     self.assertEqual(hashlib.sha256(z.read(t['local_file'])).hexdigest(),t['sha256'])
+
+    def test_discovery(self):
+        from xml.etree import ElementTree as ET
+        radio=Path(__file__).resolve().parents[1]/'docs/radio'
+        entry=json.loads((radio/'feed.json').read_text())['_m4r']['concert']
+        self.assertEqual(entry['venue'],json.loads((radio/'concert.json').read_text())['concert'])
+        self.assertRegex(entry['archive_sha256'],r'^[0-9a-f]{64}$')
+        links=ET.parse(radio/'feed.xml').findall('channel/{http://www.w3.org/2005/Atom}link')
+        self.assertEqual({x.attrib['href'] for x in links if x.attrib['rel']=='related'}, {entry['archive'],entry['setlist']})
